@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:45:33Z",
+  "updatedAt": "2026-11-28T19:15:31Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -38,7 +38,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Claude Code sabotage: preliminary benchmarking",
-      "summary": "217 comments on Hacker News.",
+      "summary": "227 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 642,
-          "comments": 217,
-          "observedAt": "2026-11-28T18:45:33Z"
+          "points": 681,
+          "comments": 227,
+          "observedAt": "2026-11-28T19:15:31Z"
         }
       ],
       "featured": false
@@ -59,7 +59,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "320 comments on Hacker News.",
+      "summary": "324 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -70,9 +70,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
-          "points": 437,
-          "comments": 320,
-          "observedAt": "2026-11-28T18:45:33Z"
+          "points": 439,
+          "comments": 324,
+          "observedAt": "2026-11-28T19:15:31Z"
         }
       ],
       "featured": false
@@ -138,9 +138,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
-          "points": 513,
+          "points": 515,
           "comments": 321,
-          "observedAt": "2026-11-28T18:45:33Z"
+          "observedAt": "2026-11-28T19:15:31Z"
         }
       ],
       "featured": false
@@ -334,9 +334,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50609685",
-          "points": 1186,
+          "points": 1187,
           "comments": 388,
-          "observedAt": "2026-11-28T04:17:55Z"
+          "observedAt": "2026-11-28T19:15:31Z"
         }
       ],
       "featured": false
