@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:45:19Z",
+  "updatedAt": "2026-11-28T21:15:08Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -38,7 +38,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Claude Code sabotage: preliminary benchmarking",
-      "summary": "270 comments on Hacker News.",
+      "summary": "282 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 802,
-          "comments": 270,
-          "observedAt": "2026-11-28T20:45:19Z"
+          "points": 830,
+          "comments": 282,
+          "observedAt": "2026-11-28T21:15:08Z"
         }
       ],
       "featured": false
@@ -59,7 +59,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "330 comments on Hacker News.",
+      "summary": "332 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -71,8 +71,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 444,
-          "comments": 330,
-          "observedAt": "2026-11-28T20:45:19Z"
+          "comments": 332,
+          "observedAt": "2026-11-28T21:15:08Z"
         }
       ],
       "featured": false
