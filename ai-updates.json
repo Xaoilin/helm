@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:15:01Z",
+  "updatedAt": "2026-11-28T15:44:59Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -36,9 +36,30 @@
       "featured": false
     },
     {
+      "id": "82d791fb8b445f867df4",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "summary": "114 comments on Hacker News.",
+      "publishedAt": "2026-11-28T10:37:40Z",
+      "category": "coding",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50676390",
+          "points": 326,
+          "comments": 114,
+          "observedAt": "2026-11-28T15:44:59Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "299 comments on Hacker News.",
+      "summary": "300 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -49,9 +70,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
-          "points": 427,
-          "comments": 299,
-          "observedAt": "2026-11-28T15:15:01Z"
+          "points": 430,
+          "comments": 300,
+          "observedAt": "2026-11-28T15:44:59Z"
         }
       ],
       "featured": false
@@ -117,9 +138,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
-          "points": 484,
+          "points": 486,
           "comments": 308,
-          "observedAt": "2026-11-28T15:15:01Z"
+          "observedAt": "2026-11-28T15:44:59Z"
         }
       ],
       "featured": false
@@ -198,9 +219,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50634658",
-          "points": 356,
+          "points": 357,
           "comments": 97,
-          "observedAt": "2026-11-26T20:17:20Z"
+          "observedAt": "2026-11-28T15:44:59Z"
         }
       ],
       "featured": false
@@ -484,19 +505,6 @@
       "source": {
         "label": "Hugging Face",
         "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "3d2697b636d74b834fc0",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-11-26T05:05:36Z",
-      "category": "research",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
       },
       "discussions": [],
       "featured": false
