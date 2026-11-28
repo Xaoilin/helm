@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:45:06Z",
+  "updatedAt": "2026-11-28T23:15:12Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -38,7 +38,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "310 comments on Hacker News.",
+      "summary": "326 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 864,
-          "comments": 310,
-          "observedAt": "2026-11-28T22:45:06Z"
+          "points": 876,
+          "comments": 326,
+          "observedAt": "2026-11-28T23:15:12Z"
         }
       ],
       "featured": false
@@ -59,7 +59,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "341 comments on Hacker News.",
+      "summary": "343 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -70,9 +70,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
-          "points": 445,
-          "comments": 341,
-          "observedAt": "2026-11-28T22:45:06Z"
+          "points": 447,
+          "comments": 343,
+          "observedAt": "2026-11-28T23:15:12Z"
         }
       ],
       "featured": false
@@ -138,9 +138,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
-          "points": 527,
+          "points": 528,
           "comments": 329,
-          "observedAt": "2026-11-28T22:45:06Z"
+          "observedAt": "2026-11-28T23:15:12Z"
         }
       ],
       "featured": false
