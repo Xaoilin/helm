@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:57:20Z",
+  "updatedAt": "2026-11-29T01:17:49Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -38,7 +38,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "345 comments on Hacker News.",
+      "summary": "347 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 901,
-          "comments": 345,
-          "observedAt": "2026-11-29T00:57:20Z"
+          "points": 910,
+          "comments": 347,
+          "observedAt": "2026-11-29T01:17:49Z"
         }
       ],
       "featured": false
@@ -70,9 +70,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
-          "points": 448,
+          "points": 450,
           "comments": 344,
-          "observedAt": "2026-11-29T00:39:58Z"
+          "observedAt": "2026-11-29T01:17:49Z"
         }
       ],
       "featured": false
@@ -127,7 +127,7 @@
     {
       "id": "fb8bde07edc4fdf07d67",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "331 comments on Hacker News.",
+      "summary": "332 comments on Hacker News.",
       "publishedAt": "2026-11-25T15:16:53Z",
       "category": "models",
       "source": {
@@ -138,9 +138,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
-          "points": 530,
-          "comments": 331,
-          "observedAt": "2026-11-29T00:39:58Z"
+          "points": 532,
+          "comments": 332,
+          "observedAt": "2026-11-29T01:17:49Z"
         }
       ],
       "featured": false
