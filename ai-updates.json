@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:17:19Z",
+  "updatedAt": "2026-11-29T16:45:01Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676752",
-          "points": 314,
+          "points": 315,
           "comments": 97,
-          "observedAt": "2026-11-29T14:45:19Z"
+          "observedAt": "2026-11-29T16:45:01Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 973,
+          "points": 974,
           "comments": 388,
-          "observedAt": "2026-11-29T16:17:19Z"
+          "observedAt": "2026-11-29T16:45:01Z"
         }
       ],
       "featured": false
@@ -80,7 +80,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "359 comments on Hacker News.",
+      "summary": "360 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -92,8 +92,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 460,
-          "comments": 359,
-          "observedAt": "2026-11-29T16:17:19Z"
+          "comments": 360,
+          "observedAt": "2026-11-29T16:45:01Z"
         }
       ],
       "featured": false
@@ -148,7 +148,7 @@
     {
       "id": "fb8bde07edc4fdf07d67",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "341 comments on Hacker News.",
+      "summary": "342 comments on Hacker News.",
       "publishedAt": "2026-11-25T15:16:53Z",
       "category": "models",
       "source": {
@@ -160,8 +160,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
           "points": 543,
-          "comments": 341,
-          "observedAt": "2026-11-29T16:17:19Z"
+          "comments": 342,
+          "observedAt": "2026-11-29T16:45:01Z"
         }
       ],
       "featured": false
