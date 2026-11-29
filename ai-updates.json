@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T17:44:53Z",
+  "updatedAt": "2026-11-29T18:44:59Z",
   "stories": [
     {
       "id": "699839fb3828135a7bab",
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "97 comments on Hacker News.",
+      "summary": "98 comments on Hacker News.",
       "publishedAt": "2026-11-28T11:57:04Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676752",
-          "points": 315,
-          "comments": 97,
-          "observedAt": "2026-11-29T16:45:01Z"
+          "points": 316,
+          "comments": 98,
+          "observedAt": "2026-11-29T18:44:59Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 975,
+          "points": 976,
           "comments": 390,
-          "observedAt": "2026-11-29T17:44:53Z"
+          "observedAt": "2026-11-29T18:44:59Z"
         }
       ],
       "featured": false
@@ -91,9 +91,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
-          "points": 460,
+          "points": 461,
           "comments": 360,
-          "observedAt": "2026-11-29T16:45:01Z"
+          "observedAt": "2026-11-29T18:44:59Z"
         }
       ],
       "featured": false
