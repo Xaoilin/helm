@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:44:59Z",
+  "updatedAt": "2026-11-29T19:15:31Z",
   "stories": [
     {
       "id": "699839fb3828135a7bab",
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 976,
+          "points": 978,
           "comments": 390,
-          "observedAt": "2026-11-29T18:44:59Z"
+          "observedAt": "2026-11-29T19:15:31Z"
         }
       ],
       "featured": false
@@ -80,7 +80,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "360 comments on Hacker News.",
+      "summary": "361 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -92,8 +92,29 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 461,
-          "comments": 360,
-          "observedAt": "2026-11-29T18:44:59Z"
+          "comments": 361,
+          "observedAt": "2026-11-29T19:15:31Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "40cb249974695259a745",
+      "title": "AMD-specific fork of llama.cpp",
+      "summary": "110 comments on Hacker News.",
+      "publishedAt": "2026-11-26T17:11:29Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://devnull.land/amd-specific-llama-cpp"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50657265",
+          "points": 446,
+          "comments": 110,
+          "observedAt": "2026-11-29T06:24:26Z"
         }
       ],
       "featured": false
@@ -120,27 +141,6 @@
           "label": "X · @OpenAI",
           "url": "https://x.com/OpenAI/status/2122750124543926515",
           "preview": "OpenAI frames the launch around efficiency and performance on real work, and shares a launch video."
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "40cb249974695259a745",
-      "title": "AMD-specific fork of llama.cpp",
-      "summary": "110 comments on Hacker News.",
-      "publishedAt": "2026-11-26T17:11:29Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://devnull.land/amd-specific-llama-cpp"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50657265",
-          "points": 446,
-          "comments": 110,
-          "observedAt": "2026-11-29T06:24:26Z"
         }
       ],
       "featured": false
