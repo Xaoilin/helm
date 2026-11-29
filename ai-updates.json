@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-11-29T16:45:01Z",
+  "updatedAt": "2026-11-29T17:15:34Z",
   "stories": [
-    {
-      "id": "fd9bebbff7e692862dad",
-      "title": "Introducing Gemini 4 Neon",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-11-18T21:35:43Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50552424",
-          "points": 1071,
-          "comments": 777,
-          "observedAt": "2026-11-24T22:15:02Z"
-        }
-      ],
-      "featured": false
-    },
     {
       "id": "699839fb3828135a7bab",
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -44,6 +23,27 @@
       "featured": false
     },
     {
+      "id": "fd9bebbff7e692862dad",
+      "title": "Introducing Gemini 4 Neon",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-11-18T21:35:43Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50552424",
+          "points": 1071,
+          "comments": 777,
+          "observedAt": "2026-11-24T22:15:02Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
       "summary": "388 comments on Hacker News.",
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 974,
+          "points": 975,
           "comments": 388,
-          "observedAt": "2026-11-29T16:45:01Z"
+          "observedAt": "2026-11-29T17:15:34Z"
         }
       ],
       "featured": false
