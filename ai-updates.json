@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:44:56Z",
+  "updatedAt": "2026-11-29T16:17:19Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 972,
+          "points": 973,
           "comments": 388,
-          "observedAt": "2026-11-29T15:44:56Z"
+          "observedAt": "2026-11-29T16:17:19Z"
         }
       ],
       "featured": false
@@ -80,7 +80,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "357 comments on Hacker News.",
+      "summary": "359 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -92,8 +92,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 460,
-          "comments": 357,
-          "observedAt": "2026-11-29T14:45:19Z"
+          "comments": 359,
+          "observedAt": "2026-11-29T16:17:19Z"
         }
       ],
       "featured": false
@@ -159,9 +159,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
-          "points": 542,
+          "points": 543,
           "comments": 341,
-          "observedAt": "2026-11-29T15:15:27Z"
+          "observedAt": "2026-11-29T16:17:19Z"
         }
       ],
       "featured": false
