@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:45:45Z",
+  "updatedAt": "2026-11-29T13:14:51Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -25,7 +25,7 @@
     {
       "id": "699839fb3828135a7bab",
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "94 comments on Hacker News.",
+      "summary": "95 comments on Hacker News.",
       "publishedAt": "2026-11-28T11:57:04Z",
       "category": "research",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676752",
-          "points": 309,
-          "comments": 94,
-          "observedAt": "2026-11-29T12:21:22Z"
+          "points": 311,
+          "comments": 95,
+          "observedAt": "2026-11-29T13:14:51Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 969,
+          "points": 970,
           "comments": 386,
-          "observedAt": "2026-11-29T12:45:45Z"
+          "observedAt": "2026-11-29T13:14:51Z"
         }
       ],
       "featured": false
@@ -80,7 +80,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "353 comments on Hacker News.",
+      "summary": "354 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -92,8 +92,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 459,
-          "comments": 353,
-          "observedAt": "2026-11-29T12:21:22Z"
+          "comments": 354,
+          "observedAt": "2026-11-29T13:14:51Z"
         }
       ],
       "featured": false
