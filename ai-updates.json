@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T19:15:31Z",
+  "updatedAt": "2026-11-29T19:45:09Z",
   "stories": [
     {
       "id": "699839fb3828135a7bab",
@@ -18,6 +18,27 @@
           "points": 316,
           "comments": 98,
           "observedAt": "2026-11-29T18:44:59Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "82d791fb8b445f867df4",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "390 comments on Hacker News.",
+      "publishedAt": "2026-11-28T10:37:40Z",
+      "category": "coding",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50676390",
+          "points": 979,
+          "comments": 390,
+          "observedAt": "2026-11-29T19:45:09Z"
         }
       ],
       "featured": false
@@ -44,27 +65,6 @@
       "featured": false
     },
     {
-      "id": "82d791fb8b445f867df4",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "390 comments on Hacker News.",
-      "publishedAt": "2026-11-28T10:37:40Z",
-      "category": "coding",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 978,
-          "comments": 390,
-          "observedAt": "2026-11-29T19:15:31Z"
-        }
-      ],
-      "featured": false
-    },
-    {
       "id": "0191a8cf5007a7e305ee",
       "title": "The Gemini app is now available on lower-memory Android devices.",
       "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app…",
@@ -80,7 +80,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "361 comments on Hacker News.",
+      "summary": "362 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -92,8 +92,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 461,
-          "comments": 361,
-          "observedAt": "2026-11-29T19:15:31Z"
+          "comments": 362,
+          "observedAt": "2026-11-29T19:45:09Z"
         }
       ],
       "featured": false
