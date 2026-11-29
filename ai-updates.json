@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:15:04Z",
+  "updatedAt": "2026-11-29T11:45:18Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -18,6 +18,27 @@
           "points": 1071,
           "comments": 777,
           "observedAt": "2026-11-24T22:15:02Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "699839fb3828135a7bab",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "94 comments on Hacker News.",
+      "publishedAt": "2026-11-28T11:57:04Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50676752",
+          "points": 308,
+          "comments": 94,
+          "observedAt": "2026-11-29T11:45:18Z"
         }
       ],
       "featured": false
@@ -59,7 +80,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "352 comments on Hacker News.",
+      "summary": "353 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -71,8 +92,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 458,
-          "comments": 352,
-          "observedAt": "2026-11-29T11:15:04Z"
+          "comments": 353,
+          "observedAt": "2026-11-29T11:45:18Z"
         }
       ],
       "featured": false
@@ -127,7 +148,7 @@
     {
       "id": "fb8bde07edc4fdf07d67",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "340 comments on Hacker News.",
+      "summary": "341 comments on Hacker News.",
       "publishedAt": "2026-11-25T15:16:53Z",
       "category": "models",
       "source": {
@@ -139,8 +160,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
           "points": 540,
-          "comments": 340,
-          "observedAt": "2026-11-29T11:15:04Z"
+          "comments": 341,
+          "observedAt": "2026-11-29T11:45:18Z"
         }
       ],
       "featured": false
@@ -494,19 +515,6 @@
           "observedAt": "2026-11-26T16:18:22Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "a734da9d3a1d876054f8",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-11-26T11:37:17Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
