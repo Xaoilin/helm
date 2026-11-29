@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:15:46Z",
+  "updatedAt": "2026-11-29T22:45:12Z",
   "stories": [
     {
       "id": "699839fb3828135a7bab",
@@ -25,7 +25,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "390 comments on Hacker News.",
+      "summary": "391 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -37,8 +37,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
           "points": 979,
-          "comments": 390,
-          "observedAt": "2026-11-29T19:45:09Z"
+          "comments": 391,
+          "observedAt": "2026-11-29T22:45:12Z"
         }
       ],
       "featured": false
