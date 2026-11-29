@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:17:14Z",
+  "updatedAt": "2026-11-29T05:45:45Z",
   "stories": [
     {
       "id": "fd9bebbff7e692862dad",
@@ -23,22 +23,9 @@
       "featured": false
     },
     {
-      "id": "0191a8cf5007a7e305ee",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app…",
-      "publishedAt": "2026-11-18T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "365 comments on Hacker News.",
+      "summary": "370 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -49,11 +36,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 949,
-          "comments": 365,
-          "observedAt": "2026-11-29T05:17:14Z"
+          "points": 952,
+          "comments": 370,
+          "observedAt": "2026-11-29T05:45:45Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "0191a8cf5007a7e305ee",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app…",
+      "publishedAt": "2026-11-18T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -127,7 +127,7 @@
     {
       "id": "fb8bde07edc4fdf07d67",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "338 comments on Hacker News.",
+      "summary": "339 comments on Hacker News.",
       "publishedAt": "2026-11-25T15:16:53Z",
       "category": "models",
       "source": {
@@ -138,9 +138,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
-          "points": 536,
-          "comments": 338,
-          "observedAt": "2026-11-29T04:19:46Z"
+          "points": 537,
+          "comments": 339,
+          "observedAt": "2026-11-29T05:45:45Z"
         }
       ],
       "featured": false
