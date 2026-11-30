@@ -60,6 +60,7 @@ const mocks = vi.hoisted(() => ({
     tasks: [],
     loaded: true,
     addTask: vi.fn().mockReturnValue('task-1'),
+    saveTaskDraft: vi.fn().mockResolvedValue(undefined),
     updateTask: vi.fn(),
     removeTask: vi.fn(),
   },
@@ -130,6 +131,7 @@ describe('editor draft recovery', () => {
     mocks.trips.createTripPlan.mockClear();
     mocks.tasks.tasks = [];
     mocks.tasks.addTask.mockClear();
+    mocks.tasks.saveTaskDraft.mockClear();
     mocks.gamification.updateGamification.mockClear();
     mocks.shell.navigate.mockClear();
   });
@@ -157,23 +159,23 @@ describe('editor draft recovery', () => {
     render(<TasksSurface />);
     fireEvent.click(screen.getByRole('button', { name: '+ Add Task' }));
 
-    expectDraftToStayOpen('Add Task', screen.getByRole('textbox', { name: 'Title' }), 'Write report');
+    expectDraftToStayOpen('Create task', screen.getByRole('textbox', { name: 'Task title' }), 'Write report');
   });
 
-  it('allows clean dismissal and preserves task save behavior', () => {
+  it('allows clean dismissal and waits for the quick task save', async () => {
     render(<TasksSurface />);
     fireEvent.click(screen.getByRole('button', { name: '+ Add Task' }));
     const confirm = vi.spyOn(window, 'confirm');
 
-    fireEvent.keyDown(screen.getByRole('textbox', { name: 'Title' }), { key: 'Escape' });
-    expect(screen.queryByRole('dialog', { name: 'Add Task' })).not.toBeInTheDocument();
+    fireEvent.keyDown(screen.getByRole('textbox', { name: 'Task title' }), { key: 'Escape' });
+    expect(screen.queryByRole('dialog', { name: 'Create task' })).not.toBeInTheDocument();
     expect(confirm).not.toHaveBeenCalled();
 
     fireEvent.click(screen.getByRole('button', { name: '+ Add Task' }));
-    fireEvent.change(screen.getByRole('textbox', { name: 'Title' }), { target: { value: 'Write report' } });
-    fireEvent.click(screen.getByRole('button', { name: 'Add' }));
-    expect(mocks.tasks.addTask).toHaveBeenCalledWith(expect.objectContaining({ title: 'Write report' }));
-    expect(screen.queryByRole('dialog', { name: 'Add Task' })).not.toBeInTheDocument();
+    fireEvent.change(screen.getByRole('textbox', { name: 'Task title' }), { target: { value: 'Write report' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Create task', exact: true }));
+    expect(mocks.tasks.saveTaskDraft).toHaveBeenCalledWith(expect.any(String), expect.objectContaining({ title: 'Write report' }));
+    await waitFor(() => expect(screen.queryByRole('dialog', { name: 'Create task' })).not.toBeInTheDocument());
   });
 
   it('preserves Secret save semantics and blocks dismissal while saving', async () => {

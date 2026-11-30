@@ -77,7 +77,7 @@ for (const width of [390, 1440]) {
     await openApp(page);
     const editors = [
       { surface: 'Trips', open: /Plan Trip/, name: 'Plan trip', field: 'Trip Name' },
-      { surface: 'Tasks', open: /Add Task/, name: 'Add Task', field: 'Title' },
+      { surface: 'Tasks', open: /Add Task/, name: 'Create task', field: 'Task title' },
     ];
     const scrollEvidence = [];
     for (const editor of editors) {
@@ -101,9 +101,9 @@ for (const width of [390, 1440]) {
         await confirmation;
         await expect(field).toHaveValue('Retain this synthetic draft');
       }
-      const fields = dialog.getByRole('region', { name: 'Editor fields' });
-      const size = await fields.evaluate(element => ({ client: element.clientHeight, scroll: element.scrollHeight }));
-      if (width === 390) {
+      if (width === 390 && editor.surface === 'Trips') {
+        const fields = dialog.getByRole('region', { name: 'Editor fields' });
+        const size = await fields.evaluate(element => ({ client: element.clientHeight, scroll: element.scrollHeight }));
         expect(size.scroll).toBeGreaterThan(size.client);
         await field.focus();
         const before = await field.boundingBox();

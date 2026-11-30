@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { useDialog } from '../../hooks/useDialog';
-import { canSaveTaskForm } from '../../services/taskModel';
+import { areTaskSubtasksEqual, canSaveTaskForm } from '../../services/taskModel';
 import type { Task, TaskSubtask } from '../../types/domain';
 import TaskSubtasksEditor from './TaskSubtasksEditor';
 import './quick-task-dialog.css';
@@ -29,6 +29,7 @@ interface SpeechWindow extends Window {
 
 interface QuickTaskDialogProps {
   editingTask?: Pick<Task, 'title' | 'subtasks'>;
+  confirmDiscard?: boolean;
   onSave: (title: string, subtasks: TaskSubtask[]) => Promise<void>;
   onClose: () => void;
 }
@@ -39,7 +40,7 @@ const DICTATION_TIMEOUT_MS = 20_000;
 const DICTATION_FINISH_TIMEOUT_MS = 3_000;
 const KEYBOARD_FALLBACK = 'Use your keyboard microphone or type the title.';
 
-export default function QuickTaskDialog({ editingTask, onSave, onClose }: QuickTaskDialogProps) {
+export default function QuickTaskDialog({ editingTask, confirmDiscard = false, onSave, onClose }: QuickTaskDialogProps) {
   const headingId = useId();
   const titleId = useId();
   const titleInput = useRef<HTMLInputElement>(null);
@@ -52,7 +53,10 @@ export default function QuickTaskDialog({ editingTask, onSave, onClose }: QuickT
   const [dictation, setDictation] = useState<Dictation>('idle');
   const [dictationHint, setDictationHint] = useState('');
   const canSave = canSaveTaskForm({ category: 'task', title, subtasks });
-  const { dialogRef, requestClose } = useDialog({ open: true, onClose, busy: saving });
+  const dirty = confirmDiscard && (
+    title !== (editingTask?.title ?? '') || !areTaskSubtasksEqual(subtasks, editingTask?.subtasks ?? [])
+  );
+  const { dialogRef, requestClose } = useDialog({ open: true, onClose, busy: saving, dirty });
 
   const abortDictation = useCallback(() => {
     window.clearTimeout(recognitionTimeout.current);
