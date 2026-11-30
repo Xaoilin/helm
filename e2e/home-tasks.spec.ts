@@ -34,12 +34,12 @@ test('Home lists open tasks and keeps the title until the planner confirms creat
   await openApp(page);
 
   const tasks = page.getByRole('region', { name: 'Tasks', exact: true });
-  const rows = tasks.getByRole('listitem');
+  const rows = tasks.locator('.nc-task-row');
   await expect(rows).toHaveText([
     /Call the dentist.*Overdue/u,
     /Review the travel options.*Due today/u,
     /Book car service.*Due tomorrow/u,
-    'Buy stamps',
+    /Buy stamps.*Edit/u,
   ]);
   await tasks.scrollIntoViewIfNeeded();
   await page.screenshot({ path: testInfo.outputPath('home-tasks-320.png') });
@@ -81,6 +81,106 @@ test('Home lists open tasks and keeps the title until the planner confirms creat
   await openCreate.click();
   await title.fill(longTitle);
   await page.screenshot({ path: testInfo.outputPath('quick-task-1440.png') });
+});
+
+test('subtasks created on Home can be edited in both task views', async ({ page, scenario }, testInfo) => {
+  const parentTitle = 'Prepare for the trip';
+  const longChild = 'Check the itinerary and print the travel documents ' + 'reference-'.repeat(7);
+  const control = await scenario({ now: TEST_NOW_ISO });
+  await page.setViewportSize({ width: 320, height: 700 });
+  await openApp(page);
+
+  await page.getByRole('button', { name: 'Create task', exact: true }).click();
+  const create = page.getByRole('dialog', { name: 'Create task' });
+  await expect(create.getByRole('textbox')).toHaveCount(1);
+  await create.getByRole('textbox', { name: 'Task title' }).fill(parentTitle);
+  const addChild = create.getByRole('button', { name: 'Add child' });
+  const createTask = create.getByRole('button', { name: 'Create task' });
+  await addChild.click();
+  const firstChild = create.getByRole('textbox', { name: 'Child 1 title' });
+  await expect(firstChild).toBeFocused();
+  await expect(createTask).toBeDisabled();
+  await firstChild.fill(longChild);
+  await addChild.click();
+  await create.getByRole('textbox', { name: 'Child 2 title' }).fill('Book a taxi');
+  await expect(createTask).toBeEnabled();
+  await page.screenshot({ path: testInfo.outputPath('create-subtasks-320.png') });
+  await createTask.click();
+  await expect(create).toHaveCount(0);
+
+  const home = page.getByRole('region', { name: 'Tasks', exact: true });
+  const children = home.getByRole('list', { name: `Child tasks for ${parentTitle}` });
+  await expect(children.getByRole('listitem')).toHaveCount(2);
+  await expect(children.getByText(longChild, { exact: true })).toBeVisible();
+  await expect(children.getByText('Book a taxi', { exact: true })).toBeVisible();
+  await home.scrollIntoViewIfNeeded();
+  await page.screenshot({ path: testInfo.outputPath('open-subtasks-320.png') });
+  await page.reload();
+  await expect(children.getByText(longChild, { exact: true })).toBeVisible();
+
+  const editName = `Edit "${parentTitle}"`;
+  await home.getByRole('button', { name: editName, exact: true }).click();
+  const edit = page.getByRole('dialog', { name: 'Edit task', exact: true });
+  await edit.getByRole('checkbox', { name: 'Complete child 1' }).check();
+  await edit.getByRole('textbox', { name: 'Child 1 title' }).fill('Print itinerary');
+  await edit.getByRole('button', { name: 'Remove child 2' }).click();
+  await page.screenshot({ path: testInfo.outputPath('edit-subtasks-320.png') });
+  await edit.getByRole('button', { name: 'Save changes' }).click();
+  await expect(edit).toHaveCount(0);
+  await expect(children.getByRole('listitem')).toHaveCount(1);
+  await expect(children.getByText('Print itinerary', { exact: true })).toBeVisible();
+  await expect(children.getByText('Completed', { exact: true })).toHaveCount(1);
+  const saved = control.services.planner.tasks.find(task => task.title === parentTitle);
+  expect(saved).toMatchObject({ completed: false, subtasks: [{ title: 'Print itinerary', completed: true }] });
+
+  await home.getByRole('button', { name: 'Open tasks' }).click();
+  await page.setViewportSize({ width: 1440, height: 900 });
+  const allTasks = page.getByRole('main', { name: 'tasks surface' });
+  await allTasks.getByRole('button', { name: editName, exact: true }).click();
+  const fullEditor = allTasks.getByRole('dialog', { name: 'Edit Task', exact: true });
+  await expect(fullEditor.getByRole('checkbox', { name: 'Complete child 1' })).toBeChecked();
+  await fullEditor.getByRole('button', { name: 'Add child' }).click();
+  await fullEditor.getByRole('textbox', { name: 'Child 2 title' }).fill('Pack the charger');
+  await page.screenshot({ path: testInfo.outputPath('edit-subtasks-1440.png') });
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.screenshot({ path: testInfo.outputPath('full-editor-subtasks-320.png') });
+  await fullEditor.getByRole('button', { name: 'Save' }).click();
+  await expect(fullEditor).toHaveCount(0);
+  expect(saved?.subtasks).toEqual([
+    expect.objectContaining({ title: 'Print itinerary', completed: true }),
+    expect.objectContaining({ title: 'Pack the charger', completed: false }),
+  ]);
+
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.getByRole('button', { name: 'Navigate to Dashboard', exact: true }).click();
+  await expect(children.getByText('Pack the charger', { exact: true })).toBeVisible();
+  await home.getByRole('button', { name: editName, exact: true }).click();
+  await edit.getByRole('button', { name: 'Remove child 2' }).click();
+  await edit.getByRole('button', { name: 'Remove child 1' }).click();
+  await edit.getByRole('button', { name: 'Save changes' }).click();
+  await expect(edit).toHaveCount(0);
+  await expect(children).toHaveCount(0);
+  expect(saved?.subtasks).toBeUndefined();
+});
+
+test('editing a stale task keeps the child draft and preserves the newer planner record', async ({ page, scenario }) => {
+  const title = 'Book a table';
+  const control = await scenario({ now: TEST_NOW_ISO, stores: { tasks: [makeTask({ title })] } });
+  await openApp(page);
+  const home = page.getByRole('region', { name: 'Tasks', exact: true });
+  const openEditor = home.getByRole('button', { name: `Edit "${title}"`, exact: true });
+  await openEditor.click();
+  const edit = page.getByRole('dialog', { name: 'Edit task', exact: true });
+  await edit.getByRole('button', { name: 'Add child' }).click();
+  const child = edit.getByRole('textbox', { name: 'Child 1 title' });
+  await child.fill('Check the menu');
+  const stored = control.services.planner.tasks[0];
+  Object.assign(stored, { description: 'New note from another tab', updatedAt: TEST_NOW_ISO });
+  await edit.getByRole('button', { name: 'Save changes' }).click();
+  await expect(edit.getByRole('alert')).toContainText('This task changed elsewhere');
+  await expect(child).toHaveValue('Check the menu');
+  expect(stored.description).toBe('New note from another tab');
+  expect(stored.subtasks).toBeUndefined();
 });
 
 test('the microphone fills the editable title and falls back to keyboard dictation', async ({ page, scenario }) => {
