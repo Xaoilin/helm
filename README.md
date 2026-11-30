@@ -16,6 +16,11 @@ The browser is the complete Sabah One runtime. Account data stays online in the 
 
 Open the deployed GitHub Pages URL in a supported browser and sign in with Supabase Auth. If a browser notification permission is denied or unavailable, the same prayer reminder remains available as an in-app banner while the page is open. Closing the page ends reminder observation; the product does not promise operating-system background delivery.
 
+## Mobile forms
+
+Long forms scroll above their action buttons. Use Tab to move through fields
+and Escape to close the editor. Closing returns keyboard focus to its opener.
+
 ## Project Map
 
 - [AGENTS.md](AGENTS.md): short project instructions

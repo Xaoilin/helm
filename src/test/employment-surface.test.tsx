@@ -40,6 +40,9 @@ describe('Employment surface', () => {
     mocks.employment.addApplication.mockClear();
     mocks.employment.updateApplication.mockClear();
     mocks.employment.removeApplication.mockClear();
+    // The shared dialog checks rendered visibility; jsdom does not perform layout.
+    vi.spyOn(HTMLElement.prototype, 'getClientRects')
+      .mockReturnValue([{ width: 10, height: 10 }] as unknown as DOMRectList);
     vi.spyOn(window, 'requestAnimationFrame').mockImplementation(callback => {
       callback(0);
       return 1;
@@ -166,7 +169,7 @@ describe('Employment surface', () => {
   it('focuses the add editor, closes with Escape, and restores the trigger', () => {
     render(<EmploymentSurface />);
     const trigger = screen.getByRole('button', { name: '+ Add opportunity' });
-
+    trigger.focus();
     fireEvent.click(trigger);
     const company = screen.getByRole('textbox', { name: 'Company' });
     expect(company).toHaveFocus();

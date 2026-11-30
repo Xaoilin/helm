@@ -1,3 +1,5 @@
+import ColourChoices from '../components/ui/ColourChoices';
+import EditorDialog from '../components/ui/EditorDialog';
 import { useViewPreference } from '../store/ViewPreferencesContext';
 import { useState, useMemo } from 'react';
 import { useFinanceContext } from "../store/contexts/FinanceContext";
@@ -131,7 +133,7 @@ export default function FinanceSurface() {
         <button className={`btn btn-sm ${txType === 'income' ? 'active income' : ''}`} onClick={() => { setTxType('income'); setTxCategory('salary'); }}>Income</button>
       </div>
       <div className="finance-amount-wrap">
-        <span className="finance-pound">\u00a3</span>
+        <span className="finance-pound">£</span>
         <input
           className="finance-amount-input"
           type="number" step="0.01" min="0"
@@ -421,80 +423,70 @@ export default function FinanceSurface() {
 
       {/* Account Modal */}
       {showAccForm && (
-        <div className="modal-overlay" onClick={() => setShowAccForm(false)}>
-          <div className="modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={editingAcc ? 'Edit Account' : 'Add Account'}>
-            <h2>{editingAcc ? 'Edit Account' : 'Add Account'}</h2>
-            <div className="form-group">
-              <label htmlFor="fin-acc-name">Account Name</label>
-              <input id="fin-acc-name" className="form-input" value={accName} onChange={e => setAccName(e.target.value)} placeholder="e.g., Barclays Current" autoFocus />
-            </div>
-            <div className="form-group">
-              <label htmlFor="fin-acc-type">Type</label>
-              <select id="fin-acc-type" className="form-select" value={accType} onChange={e => setAccType(e.target.value as FinanceAccountType)}>
-                {ACCOUNT_TYPES.map(t => <option key={t.value} value={t.value}>{t.icon} {t.label}</option>)}
-              </select>
-            </div>
-            <div className="form-group">
-              <label htmlFor="fin-acc-balance">{editingAcc ? 'Current Balance' : 'Starting Balance'} (\u00a3)</label>
-              <input id="fin-acc-balance" className="form-input" type="number" step="0.01" value={accBalance} onChange={e => setAccBalance(e.target.value)} placeholder="0.00" />
-            </div>
-            <div className="form-group">
-              <label>Color</label>
-              <div style={{ display: 'flex', gap: 6 }}>
-                {ACCOUNT_COLORS.map(c => (
-                  <button key={c} type="button" onClick={() => setAccColor(c)} style={{ width: 24, height: 24, borderRadius: 4, background: c, border: accColor === c ? '2px solid #fff' : '2px solid transparent', cursor: 'pointer', padding: 0 }} />
-                ))}
-              </div>
-            </div>
-            <div className="modal-actions">
+        <EditorDialog
+          title={editingAcc ? 'Edit Account' : 'Add Account'}
+          onClose={() => setShowAccForm(false)}
+          initialFocus="#fin-acc-name"
+          actions={() => (
+            <>
               <button className="btn btn-secondary" onClick={() => setShowAccForm(false)}>Cancel</button>
               <button className="btn btn-primary" onClick={saveAcc} disabled={!accName.trim()}>{editingAcc ? 'Save' : 'Add'}</button>
-            </div>
+            </>
+          )}
+        >
+          <div className="form-group">
+            <label htmlFor="fin-acc-name">Account Name</label>
+            <input id="fin-acc-name" className="form-input" value={accName} onChange={e => setAccName(e.target.value)} placeholder="e.g., Barclays Current" />
           </div>
-        </div>
+          <div className="form-group">
+            <label htmlFor="fin-acc-type">Type</label>
+            <select id="fin-acc-type" className="form-select" value={accType} onChange={e => setAccType(e.target.value as FinanceAccountType)}>
+              {ACCOUNT_TYPES.map(t => <option key={t.value} value={t.value}>{t.icon} {t.label}</option>)}
+            </select>
+          </div>
+          <div className="form-group">
+            <label htmlFor="fin-acc-balance">{editingAcc ? 'Current Balance' : 'Starting Balance'} (£)</label>
+            <input id="fin-acc-balance" className="form-input" type="number" step="0.01" value={accBalance} onChange={e => setAccBalance(e.target.value)} placeholder="0.00" />
+          </div>
+          <ColourChoices colors={ACCOUNT_COLORS} value={accColor} onChange={setAccColor} />
+        </EditorDialog>
       )}
 
       {/* Budget Modal */}
       {showBudgetForm && (
-        <div className="modal-overlay" onClick={() => setShowBudgetForm(false)}>
-          <div className="modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label="Add Budget">
-            <h2>Add Monthly Budget</h2>
-            <div className="form-group">
-              <label htmlFor="fin-budget-cat">Category</label>
-              <select id="fin-budget-cat" className="form-select" value={budgetCat} onChange={e => setBudgetCat(e.target.value as ExpenseCategory)}>
-                {EXPENSE_CATEGORIES.map(c => <option key={c.value} value={c.value}>{c.icon} {c.label}</option>)}
-              </select>
-            </div>
-            <div className="form-group">
-              <label htmlFor="fin-budget-limit">Monthly Limit (\u00a3)</label>
-              <input id="fin-budget-limit" className="form-input" type="number" step="0.01" value={budgetLimit} onChange={e => setBudgetLimit(e.target.value)} placeholder="500.00" autoFocus />
-            </div>
-            <div className="modal-actions">
+        <EditorDialog
+          title="Add Monthly Budget"
+          onClose={() => setShowBudgetForm(false)}
+          initialFocus="#fin-budget-limit"
+          label="Add Budget"
+          actions={() => (
+            <>
               <button className="btn btn-secondary" onClick={() => setShowBudgetForm(false)}>Cancel</button>
               <button className="btn btn-primary" onClick={() => { if (budgetLimit) { finance.addFinanceBudget({ category: budgetCat, monthlyLimit: parseToPence(budgetLimit) }); setShowBudgetForm(false); setBudgetLimit(''); } }} disabled={!budgetLimit}>Add</button>
-            </div>
+            </>
+          )}
+        >
+          <div className="form-group">
+            <label htmlFor="fin-budget-cat">Category</label>
+            <select id="fin-budget-cat" className="form-select" value={budgetCat} onChange={e => setBudgetCat(e.target.value as ExpenseCategory)}>
+              {EXPENSE_CATEGORIES.map(c => <option key={c.value} value={c.value}>{c.icon} {c.label}</option>)}
+            </select>
           </div>
-        </div>
+          <div className="form-group">
+            <label htmlFor="fin-budget-limit">Monthly Limit (£)</label>
+            <input id="fin-budget-limit" className="form-input" type="number" step="0.01" value={budgetLimit} onChange={e => setBudgetLimit(e.target.value)} placeholder="500.00" />
+          </div>
+        </EditorDialog>
       )}
 
       {/* Goal Modal */}
       {showGoalForm && (
-        <div className="modal-overlay" onClick={() => setShowGoalForm(false)}>
-          <div className="modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label="Add Savings Goal">
-            <h2>Add Savings Goal</h2>
-            <div className="form-group">
-              <label htmlFor="fin-goal-name">Goal Name</label>
-              <input id="fin-goal-name" className="form-input" value={goalName} onChange={e => setGoalName(e.target.value)} placeholder="e.g., Emergency Fund" autoFocus />
-            </div>
-            <div className="form-group">
-              <label htmlFor="fin-goal-target">Target Amount (\u00a3)</label>
-              <input id="fin-goal-target" className="form-input" type="number" step="0.01" value={goalTarget} onChange={e => setGoalTarget(e.target.value)} placeholder="10000.00" />
-            </div>
-            <div className="form-group">
-              <label htmlFor="fin-goal-current">Current Amount (\u00a3)</label>
-              <input id="fin-goal-current" className="form-input" type="number" step="0.01" value={goalCurrent} onChange={e => setGoalCurrent(e.target.value)} placeholder="0.00" />
-            </div>
-            <div className="modal-actions">
+        <EditorDialog
+          title="Add Savings Goal"
+          onClose={() => setShowGoalForm(false)}
+          initialFocus="#fin-goal-name"
+          actions={() => (
+            <>
               <button className="btn btn-secondary" onClick={() => setShowGoalForm(false)}>Cancel</button>
               <button className="btn btn-primary" onClick={() => {
                 if (goalName.trim() && goalTarget) {
@@ -502,9 +494,22 @@ export default function FinanceSurface() {
                   setShowGoalForm(false); setGoalName(''); setGoalTarget(''); setGoalCurrent('');
                 }
               }} disabled={!goalName.trim() || !goalTarget}>Add</button>
-            </div>
+            </>
+          )}
+        >
+          <div className="form-group">
+            <label htmlFor="fin-goal-name">Goal Name</label>
+            <input id="fin-goal-name" className="form-input" value={goalName} onChange={e => setGoalName(e.target.value)} placeholder="e.g., Emergency Fund" />
           </div>
-        </div>
+          <div className="form-group">
+            <label htmlFor="fin-goal-target">Target Amount (£)</label>
+            <input id="fin-goal-target" className="form-input" type="number" step="0.01" value={goalTarget} onChange={e => setGoalTarget(e.target.value)} placeholder="10000.00" />
+          </div>
+          <div className="form-group">
+            <label htmlFor="fin-goal-current">Current Amount (£)</label>
+            <input id="fin-goal-current" className="form-input" type="number" step="0.01" value={goalCurrent} onChange={e => setGoalCurrent(e.target.value)} placeholder="0.00" />
+          </div>
+        </EditorDialog>
       )}
     </>
   );

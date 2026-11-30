@@ -5,6 +5,7 @@ interface DialogOptions {
   onClose: () => void;
   dirty?: boolean;
   busy?: boolean;
+  initialFocus?: string;
   /**
    * Called on close when the element focused before opening has left the
    * page, for example because the card that opened the dialog moved sections.
@@ -18,6 +19,7 @@ export function useDialog<T extends HTMLElement = HTMLDivElement>({
   onClose,
   dirty = false,
   busy = false,
+  initialFocus,
   restoreFocusFallback,
 }: DialogOptions) {
   const dialogRef = useRef<T>(null);
@@ -27,6 +29,7 @@ export function useDialog<T extends HTMLElement = HTMLDivElement>({
     onClose();
   }, [busy, dirty, onClose]);
   const closeRef = useRef(requestClose);
+  const initialFocusRef = useRef(initialFocus);
   const fallbackRef = useRef(restoreFocusFallback);
 
   useEffect(() => { closeRef.current = requestClose; }, [requestClose]);
@@ -38,9 +41,14 @@ export function useDialog<T extends HTMLElement = HTMLDivElement>({
     if (!dialog) return;
     const returnTarget = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     const controls = () => Array.from(dialog.querySelectorAll<HTMLElement>(
-      'button:not(:disabled), a[href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])',
+      'button:not(:disabled), a[href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), summary, [tabindex]:not([tabindex="-1"])',
     )).filter(element => element.tabIndex >= 0 && element.getClientRects().length > 0);
-    const focusFirst = () => (controls()[0] ?? dialog).focus();
+    const focusFirst = () => {
+      const items = controls();
+      const selector = initialFocusRef.current;
+      const target = selector ? items.find(element => element.matches(selector)) : items[0];
+      (target ?? items[0] ?? dialog).focus();
+    };
     focusFirst();
 
     const keydown = (event: KeyboardEvent) => {

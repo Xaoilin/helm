@@ -101,28 +101,29 @@ for (const width of [390, 1440]) {
         await confirmation;
         await expect(field).toHaveValue('Retain this synthetic draft');
       }
-      const size = await dialog.evaluate(element => ({ client: element.clientHeight, scroll: element.scrollHeight }));
+      const fields = dialog.getByRole('region', { name: 'Editor fields' });
+      const size = await fields.evaluate(element => ({ client: element.clientHeight, scroll: element.scrollHeight }));
       if (width === 390) {
         expect(size.scroll).toBeGreaterThan(size.client);
         await field.focus();
         const before = await field.boundingBox();
-        await dialog.hover();
+        await fields.hover();
         await page.mouse.wheel(0, 500);
-        await expect.poll(() => dialog.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
+        await expect.poll(() => fields.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
         const after = await field.boundingBox();
         expect(after!.y).toBeLessThan(before!.y);
-        await dialog.evaluate(element => { element.scrollTop = 0; });
-        await dialog.focus();
+        await fields.evaluate(element => { element.scrollTop = 0; });
+        await fields.focus();
         // PageDown animates: scrollTop > 0 alone does not mean it has finished.
-        await dialog.evaluate(element => {
+        await fields.evaluate(element => {
           element.addEventListener('scrollend', () => {
             if (element.scrollTop > 0) element.setAttribute('data-keyboard-scroll-finished', 'true');
           });
         });
         await page.keyboard.press('PageDown');
-        await expect.poll(() => dialog.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
-        await expect(dialog).toHaveAttribute('data-keyboard-scroll-finished', 'true');
-        scrollEvidence.push({ surface: editor.surface, ...size, beforeY: before!.y, afterY: after!.y, keyboardScrollTop: await dialog.evaluate(element => element.scrollTop) });
+        await expect.poll(() => fields.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
+        await expect(fields).toHaveAttribute('data-keyboard-scroll-finished', 'true');
+        scrollEvidence.push({ surface: editor.surface, ...size, beforeY: before!.y, afterY: after!.y, keyboardScrollTop: await fields.evaluate(element => element.scrollTop) });
       }
       await field.focus();
       await expect(field).toBeFocused();

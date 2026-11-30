@@ -1,12 +1,13 @@
+import EditorDialog from '../components/ui/EditorDialog';
 import { useViewPreference } from '../store/ViewPreferencesContext';
 import {
   Fragment,
   useEffect,
+  useId,
   useMemo,
   useRef,
   useState,
   type FormEvent,
-  type KeyboardEvent as ReactKeyboardEvent,
 } from 'react';
 import { v4 as uuid } from 'uuid';
 import {
@@ -127,36 +128,13 @@ function EmploymentEditor({
   const [draft, setDraft] = useState<EditorDraft>(() => buildEditorDraft(application));
   const [error, setError] = useState('');
   const [confirmRemove, setConfirmRemove] = useState(false);
-  const companyRef = useRef<HTMLInputElement>(null);
-  const dialogRef = useRef<HTMLElement>(null);
+  const formId = useId();
+  const keepRecordRef = useRef<HTMLButtonElement>(null);
   const pendingHistoryId = useRef<string | null>(null);
 
   useEffect(() => {
-    companyRef.current?.focus();
-  }, []);
-
-  const handleDialogKeyDown = (event: ReactKeyboardEvent<HTMLElement>) => {
-    if (event.key === 'Escape') {
-      event.preventDefault();
-      onClose();
-      return;
-    }
-    if (event.key !== 'Tab' || !dialogRef.current) return;
-
-    const focusable = [...dialogRef.current.querySelectorAll<HTMLElement>(
-      'button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), a[href], summary',
-    )].filter(element => element.tabIndex >= 0 && !element.hidden);
-    const first = focusable[0];
-    const last = focusable.at(-1);
-    if (!first || !last) return;
-    if (event.shiftKey && document.activeElement === first) {
-      event.preventDefault();
-      last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault();
-      first.focus();
-    }
-  };
+    if (confirmRemove) keepRecordRef.current?.focus();
+  }, [confirmRemove]);
 
   const update = <K extends keyof EditorDraft>(key: K, value: EditorDraft[K]) => {
     setDraft(current => ({ ...current, [key]: value }));
@@ -214,64 +192,64 @@ function EmploymentEditor({
   };
 
   return (
-    <div className="employment-editor-backdrop" onMouseDown={event => {
-      if (event.target === event.currentTarget) onClose();
-    }}>
-      <section ref={dialogRef} className="employment-editor" role="dialog" aria-modal="true" aria-labelledby="employment-editor-title" onKeyDown={handleDialogKeyDown}>
-        <header className="employment-editor-header">
-          <div>
-            <span className="employment-eyebrow">ACCOUNT-BACKED RECORD</span>
-            <h2 id="employment-editor-title">{application ? 'Edit opportunity' : 'Add opportunity'}</h2>
-          </div>
-          <button type="button" className="btn-icon" onClick={onClose} aria-label="Close Employment editor">&times;</button>
-        </header>
-        <form onSubmit={save}>
-          <div className="employment-form-grid">
-            <label><span>Company</span><input ref={companyRef} className="form-input" required value={draft.company} onChange={event => update('company', event.target.value)} /></label>
-            <label><span>Role</span><input className="form-input" required value={draft.role} onChange={event => update('role', event.target.value)} /></label>
-            <label className="employment-form-wide"><span>Role URL</span><input className="form-input" type="url" placeholder="https://…" value={draft.url} onChange={event => update('url', event.target.value)} /></label>
-            <label><span>Work type</span><select className="form-select" value={draft.workType} onChange={event => update('workType', event.target.value as EmploymentWorkType)}>{WORK_TYPE_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
-            <label><span>Pipeline status</span><select className="form-select" value={draft.status} onChange={event => update('status', event.target.value as EmploymentApplicationStatus)}>{STATUS_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
-            <label><span>Remote proof</span><select className="form-select" value={draft.remoteStatus} onChange={event => update('remoteStatus', event.target.value as EmploymentRemoteStatus)}>{REMOTE_STATUS_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
-            <label><span>Eligible region</span><select className="form-select" value={draft.remoteRegion} onChange={event => update('remoteRegion', event.target.value as EmploymentRemoteRegion)}>{REMOTE_REGION_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
-            <label className="employment-form-wide"><span>Fully remote evidence</span><textarea className="form-input" required rows={2} value={draft.remoteEvidence} onChange={event => update('remoteEvidence', event.target.value)} /></label>
-            <label className="employment-form-wide"><span>Remote caveat</span><textarea className="form-input" rows={2} placeholder="Anything that still needs checking" value={draft.remoteCaveat} onChange={event => update('remoteCaveat', event.target.value)} /></label>
-            <label><span>Compensation</span><input className="form-input" placeholder="As advertised" value={draft.compensation} onChange={event => update('compensation', event.target.value)} /></label>
-            <label><span>Application date</span><input className="form-input" type="date" value={draft.applicationDate} onChange={event => update('applicationDate', event.target.value)} /></label>
-            <label className="employment-form-wide"><span>Next action</span><input className="form-input" required value={draft.nextAction} onChange={event => update('nextAction', event.target.value)} /></label>
-            <label><span>Next action date</span><input className="form-input" type="date" value={draft.nextActionDate} onChange={event => update('nextActionDate', event.target.value)} /></label>
-            <label className="employment-form-wide"><span>Notes</span><textarea className="form-input" rows={3} value={draft.notes} onChange={event => update('notes', event.target.value)} /></label>
-          </div>
-
-          <fieldset className="employment-history-editor">
-            <legend>Add a contact or evidence update</legend>
-            <p>Leave the summary blank when there is no new update to record.</p>
-            <div className="employment-form-grid">
-              <label><span>Update type</span><select className="form-select" value={draft.historyKind} onChange={event => update('historyKind', event.target.value as EmploymentHistoryKind)}>{HISTORY_KIND_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
-              <label><span>Confirmed date</span><input className="form-input" type="date" value={draft.historyDate} onChange={event => update('historyDate', event.target.value)} /></label>
-              <label className="employment-form-wide"><span>Summary</span><input className="form-input" value={draft.historySummary} onChange={event => update('historySummary', event.target.value)} /></label>
-              <label className="employment-form-wide"><span>Details</span><textarea className="form-input" rows={2} value={draft.historyDetails} onChange={event => update('historyDetails', event.target.value)} /></label>
-              <label className="employment-form-wide"><span>Evidence URL</span><input className="form-input" type="url" placeholder="https://…" value={draft.historyEvidenceUrl} onChange={event => update('historyEvidenceUrl', event.target.value)} /></label>
-            </div>
-          </fieldset>
-
-          {error && <div className="employment-error" role="alert">{error}</div>}
-          {confirmRemove && application && (
-            <div className="employment-remove-confirm" role="alert">
-              <span>Remove {application.company} from the tracker? This cannot be undone.</span>
-              <button className="btn btn-secondary btn-sm" type="button" onClick={() => setConfirmRemove(false)}>Keep record</button>
-              <button className="btn btn-danger btn-sm" type="button" onClick={remove} disabled={employment.saving}>Remove permanently</button>
-            </div>
+    <EditorDialog
+      title={application ? 'Edit opportunity' : 'Add opportunity'}
+      className="employment-editor"
+      onClose={onClose}
+      initialFocus="#employment-company"
+      busy={employment.saving}
+      actions={requestClose => (
+        <>
+          {application && !confirmRemove && (
+            <button type="button" className="btn btn-ghost" disabled={employment.saving} onClick={() => setConfirmRemove(true)}>Remove record</button>
           )}
-          <div className="employment-editor-actions">
-            {application && !confirmRemove && <button type="button" className="btn btn-ghost" onClick={() => setConfirmRemove(true)}>Remove record</button>}
-            <span className="employment-action-spacer" />
-            <button type="button" className="btn btn-secondary" onClick={onClose}>Cancel</button>
-            <button type="submit" className="btn btn-primary" disabled={employment.saving}>{employment.saving ? 'Saving…' : 'Save opportunity'}</button>
+          <button type="button" className="btn btn-secondary" disabled={employment.saving} onClick={requestClose}>Cancel</button>
+          <button type="submit" form={formId} className="btn btn-primary" disabled={employment.saving}>
+            {employment.saving ? 'Saving…' : 'Save opportunity'}
+          </button>
+        </>
+      )}
+    >
+      <form id={formId} onSubmit={save}>
+        <div className="employment-form-grid">
+          <label><span>Company</span><input id="employment-company" className="form-input" required value={draft.company} onChange={event => update('company', event.target.value)} /></label>
+          <label><span>Role</span><input className="form-input" required value={draft.role} onChange={event => update('role', event.target.value)} /></label>
+          <label className="employment-form-wide"><span>Role URL</span><input className="form-input" type="url" placeholder="https://…" value={draft.url} onChange={event => update('url', event.target.value)} /></label>
+          <label><span>Work type</span><select className="form-select" value={draft.workType} onChange={event => update('workType', event.target.value as EmploymentWorkType)}>{WORK_TYPE_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
+          <label><span>Pipeline status</span><select className="form-select" value={draft.status} onChange={event => update('status', event.target.value as EmploymentApplicationStatus)}>{STATUS_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
+          <label><span>Remote proof</span><select className="form-select" value={draft.remoteStatus} onChange={event => update('remoteStatus', event.target.value as EmploymentRemoteStatus)}>{REMOTE_STATUS_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
+          <label><span>Eligible region</span><select className="form-select" value={draft.remoteRegion} onChange={event => update('remoteRegion', event.target.value as EmploymentRemoteRegion)}>{REMOTE_REGION_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
+          <label className="employment-form-wide"><span>Fully remote evidence</span><textarea className="form-input" required rows={2} value={draft.remoteEvidence} onChange={event => update('remoteEvidence', event.target.value)} /></label>
+          <label className="employment-form-wide"><span>Remote caveat</span><textarea className="form-input" rows={2} placeholder="Anything that still needs checking" value={draft.remoteCaveat} onChange={event => update('remoteCaveat', event.target.value)} /></label>
+          <label><span>Compensation</span><input className="form-input" placeholder="As advertised" value={draft.compensation} onChange={event => update('compensation', event.target.value)} /></label>
+          <label><span>Application date</span><input className="form-input" type="date" value={draft.applicationDate} onChange={event => update('applicationDate', event.target.value)} /></label>
+          <label className="employment-form-wide"><span>Next action</span><input className="form-input" required value={draft.nextAction} onChange={event => update('nextAction', event.target.value)} /></label>
+          <label><span>Next action date</span><input className="form-input" type="date" value={draft.nextActionDate} onChange={event => update('nextActionDate', event.target.value)} /></label>
+          <label className="employment-form-wide"><span>Notes</span><textarea className="form-input" rows={3} value={draft.notes} onChange={event => update('notes', event.target.value)} /></label>
+        </div>
+
+        <fieldset className="employment-history-editor">
+          <legend>Add a contact or evidence update</legend>
+          <p>Leave the summary blank when there is no new update to record.</p>
+          <div className="employment-form-grid">
+            <label><span>Update type</span><select className="form-select" value={draft.historyKind} onChange={event => update('historyKind', event.target.value as EmploymentHistoryKind)}>{HISTORY_KIND_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
+            <label><span>Confirmed date</span><input className="form-input" type="date" value={draft.historyDate} onChange={event => update('historyDate', event.target.value)} /></label>
+            <label className="employment-form-wide"><span>Summary</span><input className="form-input" value={draft.historySummary} onChange={event => update('historySummary', event.target.value)} /></label>
+            <label className="employment-form-wide"><span>Details</span><textarea className="form-input" rows={2} value={draft.historyDetails} onChange={event => update('historyDetails', event.target.value)} /></label>
+            <label className="employment-form-wide"><span>Evidence URL</span><input className="form-input" type="url" placeholder="https://…" value={draft.historyEvidenceUrl} onChange={event => update('historyEvidenceUrl', event.target.value)} /></label>
           </div>
-        </form>
-      </section>
-    </div>
+        </fieldset>
+
+        {error && <div className="employment-error" role="alert">{error}</div>}
+        {confirmRemove && application && (
+          <div className="employment-remove-confirm" role="alert">
+            <span>Remove {application.company} from the tracker? This cannot be undone.</span>
+            <button ref={keepRecordRef} className="btn btn-secondary btn-sm" type="button" onClick={() => setConfirmRemove(false)}>Keep record</button>
+            <button className="btn btn-danger btn-sm" type="button" onClick={remove} disabled={employment.saving}>Remove permanently</button>
+          </div>
+        )}
+      </form>
+    </EditorDialog>
   );
 }
 

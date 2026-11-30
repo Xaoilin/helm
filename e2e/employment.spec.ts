@@ -157,7 +157,7 @@ test('adds, reloads, edits, and removes an Employment opportunity', async ({ pag
   })).toHaveCount(0);
 });
 
-test('keeps Employment keyboard-accessible, scrollable, and overflow-free at narrow widths', async ({ page, scenario }) => {
+test('keeps Employment keyboard-accessible, scrollable, and overflow-free at narrow widths', async ({ page, scenario }, testInfo) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await scenario({
@@ -186,12 +186,31 @@ test('keeps Employment keyboard-accessible, scrollable, and overflow-free at nar
   await expect(role).toHaveAttribute('aria-expanded', 'true');
   await expect(page.locator(`#${roleDetailsId}`).getByRole('heading', { name: 'Details & history' })).toBeVisible();
 
+  await page.setViewportSize({ width: 390, height: 500 });
   const addTrigger = page.getByRole('button', { name: '+ Add opportunity' });
   await addTrigger.focus();
   await addTrigger.press('Enter');
-  const company = page.getByRole('dialog', { name: 'Add opportunity' }).getByRole('textbox', { name: 'Company' });
+  const dialog = page.getByRole('dialog', { name: 'Add opportunity' });
+  const company = dialog.getByRole('textbox', { name: 'Company' });
   await expect(company).toBeFocused();
-  await company.press('Escape');
+  const fields = dialog.getByRole('region', { name: 'Editor fields' });
+  const save = dialog.getByRole('button', { name: 'Save opportunity' });
+  const initialAction = (await save.boundingBox())!;
+  await fields.focus();
+  await page.keyboard.press('PageDown');
+  await expect.poll(() => fields.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
+  const target = dialog.getByRole('textbox', { name: 'Evidence URL' });
+  await target.focus();
+  await expect(target).toBeFocused();
+  const targetBox = (await target.boundingBox())!;
+  const fieldsBox = (await fields.boundingBox())!;
+  expect(targetBox.y).toBeGreaterThanOrEqual(fieldsBox.y - 1);
+  expect(targetBox.y + targetBox.height).toBeLessThanOrEqual(fieldsBox.y + fieldsBox.height + 1);
+  await expect(save).toBeInViewport();
+  const finalAction = (await save.boundingBox())!;
+  expect(Math.abs(finalAction.y - initialAction.y)).toBeLessThanOrEqual(1);
+  await page.screenshot({ path: testInfo.outputPath('employment-editor-390x500.png') });
+  await page.keyboard.press('Escape');
   await expect(addTrigger).toBeFocused();
 
   const scroller = page.locator('.main-content');

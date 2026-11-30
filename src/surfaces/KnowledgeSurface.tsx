@@ -1,3 +1,5 @@
+import ColourChoices from '../components/ui/ColourChoices';
+import EditorDialog from '../components/ui/EditorDialog';
 import { useViewPreference } from '../store/ViewPreferencesContext';
 import { useState, useMemo, useCallback } from 'react';
 import { useKnowledgeContext } from "../store/contexts/KnowledgeContext";
@@ -761,59 +763,63 @@ export default function KnowledgeSurface() {
 
             {/* Lifestyle Add/Edit Modal */}
             {showLifestyleForm && (
-              <div className="modal-overlay" onClick={() => setShowLifestyleForm(false)}>
-                <div className="modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={editingLifestyle ? 'Edit Item' : 'Add Item'}>
-                  <h2>{editingLifestyle ? 'Edit' : 'Add'} {LIFESTYLE_COLUMNS.find(c => c.type === lsType)?.title || 'Item'}</h2>
-                  <div className="form-group">
-                    <label htmlFor="ls-title">What is it?</label>
-                    <input id="ls-title" className="form-input" value={lsTitle} onChange={e => setLsTitle(e.target.value)} placeholder={lsType === 'haram' ? 'e.g., Backbiting, Riba...' : 'e.g., Daily Salah, Charity...'} autoFocus />
-                  </div>
-                  <div className="form-group">
-                    <label htmlFor="ls-status">Current status</label>
-                    <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-                      {(PRACTICE_TYPES.includes(lsType) ? HALAL_STATUSES : AVOID_STATUSES).map(s => (
-                        <button
-                          key={s.value}
-                          className={`btn btn-sm ${lsStatus === s.value ? 'btn-primary' : 'btn-secondary'}`}
-                          onClick={() => setLsStatus(s.value)}
-                          style={lsStatus === s.value ? { borderColor: s.color, background: s.color + '33' } : {}}
-                        >
-                          {s.emoji} {s.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="form-group">
-                    <label htmlFor="ls-notes">Notes (optional)</label>
-                    <textarea id="ls-notes" className="form-input" value={lsNotes} onChange={e => setLsNotes(e.target.value)} placeholder="Why is this important to you? Any context..." />
-                  </div>
-                  <div className="form-group">
-                    <label>Sources / References (optional)</label>
-                    {lsSources.length > 0 && (
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginBottom: 6 }}>
-                        {lsSources.map((s, i) => (
-                          <span key={i} className="tag tag-daily" style={{ display: 'inline-flex', alignItems: 'center', gap: 4, padding: '2px 8px' }}>
-                            {s}
-                            <button style={{ background: 'none', border: 'none', color: '#ff6b6b', cursor: 'pointer', padding: 0, fontSize: 12 }} onClick={() => setLsSources(prev => prev.filter((_, idx) => idx !== i))}>&times;</button>
-                          </span>
-                        ))}
-                      </div>
-                    )}
-                    <div style={{ display: 'flex', gap: 6 }}>
-                      <input id="ls-source" className="form-input" value={lsNewSource} onChange={e => setLsNewSource(e.target.value)} placeholder="e.g., Quran 2:275, Bukhari 1234"
-                        onKeyDown={e => { if (e.key === 'Enter' && lsNewSource.trim()) { e.preventDefault(); setLsSources(prev => [...prev, lsNewSource.trim()]); setLsNewSource(''); } }}
-                      />
-                      <button className="btn btn-secondary btn-sm" disabled={!lsNewSource.trim()} onClick={() => { setLsSources(prev => [...prev, lsNewSource.trim()]); setLsNewSource(''); }}>Add</button>
-                    </div>
-                  </div>
-                  <div className="modal-actions">
+              <EditorDialog
+                title={`${editingLifestyle ? 'Edit' : 'Add'} ${LIFESTYLE_COLUMNS.find(c => c.type === lsType)?.title || 'Item'}`}
+                onClose={() => setShowLifestyleForm(false)}
+                initialFocus="#ls-title"
+                label={editingLifestyle ? 'Edit Item' : 'Add Item'}
+                actions={() => (
+                  <>
                     <button className="btn btn-secondary" onClick={() => setShowLifestyleForm(false)}>Cancel</button>
                     <button className="btn btn-primary" onClick={saveLifestyle} disabled={!lsTitle.trim()}>
                       {editingLifestyle ? 'Save' : 'Add'}
                     </button>
+                  </>
+                )}
+              >
+                <div className="form-group">
+                  <label htmlFor="ls-title">What is it?</label>
+                  <input id="ls-title" className="form-input" value={lsTitle} onChange={e => setLsTitle(e.target.value)} placeholder={lsType === 'haram' ? 'e.g., Backbiting, Riba...' : 'e.g., Daily Salah, Charity...'} />
+                </div>
+                <div className="form-group">
+                  <label htmlFor="ls-status">Current status</label>
+                  <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                    {(PRACTICE_TYPES.includes(lsType) ? HALAL_STATUSES : AVOID_STATUSES).map(s => (
+                      <button
+                        key={s.value}
+                        className={`btn btn-sm ${lsStatus === s.value ? 'btn-primary' : 'btn-secondary'}`}
+                        onClick={() => setLsStatus(s.value)}
+                        style={lsStatus === s.value ? { borderColor: s.color, background: s.color + '33' } : {}}
+                      >
+                        {s.emoji} {s.label}
+                      </button>
+                    ))}
                   </div>
                 </div>
-              </div>
+                <div className="form-group">
+                  <label htmlFor="ls-notes">Notes (optional)</label>
+                  <textarea id="ls-notes" className="form-input" value={lsNotes} onChange={e => setLsNotes(e.target.value)} placeholder="Why is this important to you? Any context..." />
+                </div>
+                <div className="form-group">
+                  <label>Sources / References (optional)</label>
+                  {lsSources.length > 0 && (
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginBottom: 6 }}>
+                      {lsSources.map((s, i) => (
+                        <span key={i} className="tag tag-daily" style={{ display: 'inline-flex', alignItems: 'center', gap: 4, padding: '2px 8px' }}>
+                          {s}
+                          <button style={{ background: 'none', border: 'none', color: '#ff6b6b', cursor: 'pointer', padding: 0, fontSize: 12 }} onClick={() => setLsSources(prev => prev.filter((_, idx) => idx !== i))}>&times;</button>
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                  <div style={{ display: 'flex', gap: 6 }}>
+                    <input id="ls-source" className="form-input" value={lsNewSource} onChange={e => setLsNewSource(e.target.value)} placeholder="e.g., Quran 2:275, Bukhari 1234"
+                      onKeyDown={e => { if (e.key === 'Enter' && lsNewSource.trim()) { e.preventDefault(); setLsSources(prev => [...prev, lsNewSource.trim()]); setLsNewSource(''); } }}
+                    />
+                    <button className="btn btn-secondary btn-sm" disabled={!lsNewSource.trim()} onClick={() => { setLsSources(prev => [...prev, lsNewSource.trim()]); setLsNewSource(''); }}>Add</button>
+                  </div>
+                </div>
+              </EditorDialog>
             )}
           </>
         )}
@@ -821,46 +827,40 @@ export default function KnowledgeSurface() {
 
       {/* ══ Topic Modal ══ */}
       {showTopicModal && (
-        <div className="modal-overlay" onClick={() => setShowTopicModal(false)}>
-          <div className="modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={editingTopic ? 'Edit Topic' : 'Add Topic'}>
-            <h2>{editingTopic ? 'Edit Topic' : 'Add Topic'}</h2>
-            <div className="form-group">
-              <label htmlFor="kb-tname">Name</label>
-              <input id="kb-tname" className="form-input" value={topicName} onChange={e => setTopicName(e.target.value)} placeholder="e.g., Pillars of Islam" autoFocus />
-            </div>
-            <div className="form-group">
-              <label htmlFor="kb-tdesc">Description (optional)</label>
-              <textarea id="kb-tdesc" className="form-input" value={topicDesc} onChange={e => setTopicDesc(e.target.value)} placeholder="What does this topic cover?" />
-            </div>
-            <div className="form-group">
-              <label>Icon</label>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
-                {TOPIC_ICONS.map(em => (
-                  <button key={em} type="button" onClick={() => setTopicIcon(em)} style={{
-                    fontSize: 22, padding: '4px 6px', background: topicIcon === em ? '#1e2140' : 'transparent',
-                    border: topicIcon === em ? '1px solid #4f5bff' : '1px solid transparent', borderRadius: 6, cursor: 'pointer',
-                  }}>{em}</button>
-                ))}
-              </div>
-            </div>
-            <div className="form-group">
-              <label>Color</label>
-              <div style={{ display: 'flex', gap: 6 }}>
-                {TOPIC_COLORS.map(c => (
-                  <button key={c} type="button" onClick={() => setTopicColor(c)} style={{
-                    width: 24, height: 24, borderRadius: 4, background: c, border: topicColor === c ? '2px solid #fff' : '2px solid transparent', cursor: 'pointer', padding: 0,
-                  }} />
-                ))}
-              </div>
-            </div>
-            <div className="modal-actions">
+        <EditorDialog
+          title={editingTopic ? 'Edit Topic' : 'Add Topic'}
+          onClose={() => setShowTopicModal(false)}
+          initialFocus="#kb-tname"
+          actions={() => (
+            <>
               <button className="btn btn-secondary" onClick={() => setShowTopicModal(false)}>Cancel</button>
               <button className="btn btn-primary" onClick={saveTopic} disabled={!topicName.trim()}>
                 {editingTopic ? 'Save' : 'Create Topic'}
               </button>
+            </>
+          )}
+        >
+          <div className="form-group">
+            <label htmlFor="kb-tname">Name</label>
+            <input id="kb-tname" className="form-input" value={topicName} onChange={e => setTopicName(e.target.value)} placeholder="e.g., Pillars of Islam" />
+          </div>
+          <div className="form-group">
+            <label htmlFor="kb-tdesc">Description (optional)</label>
+            <textarea id="kb-tdesc" className="form-input" value={topicDesc} onChange={e => setTopicDesc(e.target.value)} placeholder="What does this topic cover?" />
+          </div>
+          <div className="form-group">
+            <label>Icon</label>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
+              {TOPIC_ICONS.map(em => (
+                <button key={em} type="button" onClick={() => setTopicIcon(em)} style={{
+                  fontSize: 22, padding: '4px 6px', background: topicIcon === em ? '#1e2140' : 'transparent',
+                  border: topicIcon === em ? '1px solid #4f5bff' : '1px solid transparent', borderRadius: 6, cursor: 'pointer',
+                }}>{em}</button>
+              ))}
             </div>
           </div>
-        </div>
+          <ColourChoices colors={TOPIC_COLORS} value={topicColor} onChange={setTopicColor} />
+        </EditorDialog>
       )}
     </>
   );

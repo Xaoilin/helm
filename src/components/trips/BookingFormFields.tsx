@@ -9,13 +9,11 @@ export default function BookingFormFields({
   onChange,
   legs,
   idPrefix,
-  autoFocus,
 }: {
   draft: BookingDraft;
   onChange: (updates: Partial<BookingDraft>) => void;
   legs: BookingSeedableLeg[];
   idPrefix: string;
-  autoFocus?: boolean;
 }) {
   const selectedLeg = draft.legId ? legs.find(leg => leg.id === draft.legId) : undefined;
   const destinationHint = selectedLeg ? getLegLabel(selectedLeg) : 'Not tied to one destination';
@@ -40,7 +38,7 @@ export default function BookingFormFields({
 
       {draft.kind === 'transport' ? (
         <>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+          <div className="editor-field-grid">
             <div className="form-group">
               <label htmlFor={`${idPrefix}-mode`}>Mode</label>
               <select
@@ -48,7 +46,6 @@ export default function BookingFormFields({
                 className="form-select"
                 value={draft.mode}
                 onChange={event => onChange({ mode: event.target.value as TripTransportMode })}
-                autoFocus={autoFocus}
               >
                 {TRANSPORT_MODE_OPTIONS.map(mode => (
                   <option key={mode} value={mode}>{toTitleCase(mode)}</option>
@@ -68,7 +65,7 @@ export default function BookingFormFields({
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+          <div className="editor-field-grid">
             <div className="form-group">
               <label htmlFor={`${idPrefix}-depart`}>Depart</label>
               <input
@@ -93,7 +90,7 @@ export default function BookingFormFields({
         </>
       ) : (
         <>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+          <div className="editor-field-grid">
             <div className="form-group">
               <label htmlFor={`${idPrefix}-property`}>Property</label>
               <input
@@ -102,7 +99,6 @@ export default function BookingFormFields({
                 value={draft.propertyName}
                 placeholder="Hotel, apartment, riad"
                 onChange={event => onChange({ propertyName: event.target.value })}
-                autoFocus={autoFocus}
               />
             </div>
             <div className="form-group">
@@ -118,7 +114,7 @@ export default function BookingFormFields({
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+          <div className="editor-field-grid">
             <div className="form-group">
               <label htmlFor={`${idPrefix}-check-in`}>Check In</label>
               <input
@@ -171,7 +167,7 @@ export default function BookingFormFields({
           </div>
 
           {draft.kind === 'transport' ? (
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+            <div className="editor-field-grid">
               <div className="form-group">
                 <label htmlFor={`${idPrefix}-from`}>From</label>
                 <input
@@ -203,7 +199,7 @@ export default function BookingFormFields({
             </div>
           )}
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+          <div className="editor-field-grid">
             <div className="form-group">
               <label htmlFor={`${idPrefix}-provider`}>Provider</label>
               <input
