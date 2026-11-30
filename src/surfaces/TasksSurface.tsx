@@ -13,9 +13,10 @@ import GamificationPanel from '../components/tasks/GamificationPanel';
 import { ActiveGoalCard, CompletedGoalCard } from '../components/tasks/GoalCard';
 import { RewardToasts } from '../components/tasks/RewardToasts';
 import { useRewardToasts } from '../components/tasks/useRewardToasts';
+import QuickTaskDialog from '../components/tasks/QuickTaskDialog';
 import TaskEditorDialog from '../components/tasks/TaskEditorDialog';
 import TaskRow, { type TaskItemActions } from '../components/tasks/TaskRow';
-import type { PrayerOutcomeStatus, Task, TaskCategory } from '../types/domain';
+import type { PrayerOutcomeStatus, Task, TaskCategory, TaskSubtask } from '../types/domain';
 import { getPrayerTaskName } from '../services/prayerTasks';
 import { toCompletionResult } from '../services/plannerRewards';
 import {
@@ -171,6 +172,14 @@ export default function TasksSurface() {
     setEditor(null);
   }, []);
 
+  const saveQuickTask = async (title: string, subtasks: TaskSubtask[]) => {
+    if (!editor) return;
+    const task = buildTaskFromForm({ ...editor.initialForm, title, subtasks }, null, tasks);
+    if (!task) return;
+    // An explicit empty checklist also clears children from an earlier attempt with an unknown result.
+    await taskContext.saveTaskDraft(editor.id, { ...task, subtasks: task.subtasks ?? [] });
+  };
+
   const save = async (form: TaskFormState) => {
     if (!editor) return;
     const { id, editing } = editor;
@@ -270,6 +279,12 @@ export default function TasksSurface() {
 
   const activeCount = tasks.filter(t => !t.completed && t.category !== 'goal').length;
   const goalCount = activeGoals.length;
+  const routineAddActions = (
+    <>
+      <button className="btn btn-secondary" aria-haspopup="dialog" onClick={() => openAdd('prayer')}>+ Prayer Task</button>
+      <button className="btn btn-secondary" aria-haspopup="dialog" onClick={() => openAdd('daily')}>+ Daily Habit</button>
+    </>
+  );
 
   return (
     <>
@@ -282,7 +297,9 @@ export default function TasksSurface() {
               : `${activeCount} active task${activeCount !== 1 ? 's' : ''}${goalCount > 0 ? ` · ${goalCount} goal${goalCount !== 1 ? 's' : ''}` : ''}`}
           </div>
         </div>
-        <button className="btn btn-primary" onClick={() => openAdd()}>+ Add Task</button>
+        <button className="btn btn-primary" aria-haspopup="dialog" onClick={() => openAdd()}>
+          {tab === 'goals' ? '+ Add Goal' : '+ Add Task'}
+        </button>
       </div>
       <div className="surface-body">
         <div className="tabs">
@@ -314,14 +331,14 @@ export default function TasksSurface() {
                 <div className="empty-icon" style={{ fontSize: 36 }}>&#9745;</div>
                 <h3>Nothing for today</h3>
                 <p>Add an Islamic prayer task, a daily habit, or a task with today's due date to see it here.</p>
-                <div className="actions-row" style={{ gap: 8 }}>
-                  <button className="btn btn-primary" onClick={() => openAdd('prayer')}>+ Prayer Task</button>
-                  <button className="btn btn-primary" onClick={() => openAdd('daily')}>+ Daily Habit</button>
-                  <button className="btn btn-secondary" onClick={() => openAdd('task')}>+ Task</button>
+                <div className="actions-row" style={{ gap: 8, flexWrap: 'wrap' }}>
+                  {routineAddActions}
+                  <button className="btn btn-primary" aria-haspopup="dialog" onClick={() => openAdd('task')}>+ Task</button>
                 </div>
               </div>
             ) : (
               <>
+                <div className="actions-row" style={{ gap: 8, flexWrap: 'wrap' }}>{routineAddActions}</div>
                 {prayerTasks.length > 0 && (
                   <>
                     <div className="section-heading">Islamic</div>
@@ -541,7 +558,9 @@ export default function TasksSurface() {
         )}
       </div>
 
-      {editor && (
+      {editor && (!editor.editing && editor.initialForm.category === 'task' ? (
+        <QuickTaskDialog key={editor.id} confirmDiscard onSave={saveQuickTask} onClose={closeEditor} />
+      ) : (
         <TaskEditorDialog
           key={editor.id}
           initialForm={editor.initialForm}
@@ -551,7 +570,7 @@ export default function TasksSurface() {
           onSave={save}
           onClose={closeEditor}
         />
-      )}
+      ))}
 
       <RewardToasts toasts={toasts} showLevelFlash={showLevelFlash} />
     </>
