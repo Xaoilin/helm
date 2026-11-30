@@ -15,6 +15,7 @@ import type {
   Task,
   TaskCategory,
   TaskPriority,
+  TaskSubtask,
 } from '../types/domain';
 import { getAppDate } from './appTimeZone';
 import { addLocalDays } from './localDate';
@@ -224,10 +225,21 @@ export interface TaskFormState {
   goalTag: string;
   habitEmoji: string;
   taskProjectId: string;
+  subtasks?: TaskSubtask[];
 }
 
 export function areTaskFormsEqual(left: TaskFormState, right: TaskFormState): boolean {
-  return JSON.stringify(left) === JSON.stringify(right);
+  const { subtasks: leftChildren, ...leftDetails } = left;
+  const { subtasks: rightChildren, ...rightDetails } = right;
+  return JSON.stringify(leftDetails) === JSON.stringify(rightDetails)
+    && areTaskSubtasksEqual(leftChildren ?? [], rightChildren ?? []);
+}
+
+export function areTaskSubtasksEqual(left: readonly TaskSubtask[], right: readonly TaskSubtask[]): boolean {
+  return left.length === right.length && left.every((child, index) => {
+    const other = right[index];
+    return child.id === other.id && child.title === other.title && child.completed === other.completed;
+  });
 }
 
 export function createTaskForm(defaults: { category: TaskCategory; dueDate: string; goalTag: string; projectId: string }): TaskFormState {
@@ -257,11 +269,15 @@ export function taskToForm(task: Task): TaskFormState {
     goalTag: task.goalTag || '',
     habitEmoji: task.emoji || '',
     taskProjectId: task.projectId || '',
+    subtasks: task.subtasks,
   };
 }
 
-export function canSaveTaskForm(form: Pick<TaskFormState, 'category' | 'title'>): boolean {
-  return form.category === 'prayer' || form.title.trim().length > 0;
+export function canSaveTaskForm(form: Pick<TaskFormState, 'category' | 'title' | 'subtasks'>): boolean {
+  const subtasks = form.subtasks ?? [];
+  return (form.category === 'prayer' || form.title.trim().length > 0)
+    && (form.category === 'task' || subtasks.length === 0)
+    && subtasks.every(child => child.title.trim().length > 0);
 }
 
 function nextProjectBoardOrder(tasks: readonly Task[], projectId: string): number {
@@ -279,9 +295,11 @@ export function buildTaskFromForm(
   editing: Task | null,
   tasks: readonly Task[],
 ): Omit<Task, 'id' | 'createdAt' | 'updatedAt'> | null {
+  if (!canSaveTaskForm(form)) return null;
   const { category } = form;
   const title = category === 'prayer' ? getPrayerTaskTitle(form.prayerName) : form.title.trim();
-  if (!title) return null;
+  const subtasks = form.subtasks?.map(child => ({ ...child, title: child.title.trim() }));
+  const subtasksChanged = subtasks && !areTaskSubtasksEqual(subtasks, editing?.subtasks ?? []);
   const isRoutine = category === 'daily' || category === 'prayer';
   const projectId = isRoutine ? undefined : (form.taskProjectId || undefined);
   const onProjectBoard = category === 'task' && Boolean(projectId);
@@ -311,5 +329,6 @@ export function buildTaskFromForm(
     workflowState: onProjectBoard ? (editing?.workflowState || 'backlog') : undefined,
     blockedReason: onProjectBoard ? editing?.blockedReason : undefined,
     boardOrder,
+    ...(subtasksChanged ? { subtasks } : {}),
   };
 }

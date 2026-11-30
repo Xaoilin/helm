@@ -19,6 +19,8 @@ import {
   unlinkProjectTasks,
 } from '../../services/backend/plannerServiceApi';
 import type { PlannerReward } from '../../services/backend/plannerContracts';
+import { ServiceError } from '../../services/backend/serviceClient';
+import { areTaskSubtasksEqual } from '../../services/taskModel';
 import { useGamificationContext } from './GamificationContext';
 import { useSettingsContext } from './SettingsContext';
 import { useServiceLoad } from './useServiceLoad';
@@ -31,7 +33,7 @@ export interface TaskContextValue {
   reload: () => Promise<void>;
   addTask: (task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>) => string;
   /** Saves a draft and publishes the confirmed task. Reuse the draft ID on retry. */
-  saveNewTask: (id: string, task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>) => Promise<Task>;
+  saveTaskDraft: (id: string, task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>, expectedUpdatedAt?: string) => Promise<Task>;
   /** Saves a task's details; `completed` true or false completes or reopens it. */
   updateTask: (id: string, updates: Partial<Task>) => void;
   /** Completes a task; resolves with what it earned (null when nothing, or when it was not saved). */
@@ -106,21 +108,28 @@ export function TaskProvider({ children }: { children: ReactNode }) {
     reopenTaskOnService(id).then(applyTask, reportFailure);
   }, [applyTask, reportFailure]);
 
-  const saveNewTask = useCallback(async (id: string, task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>) => {
-    const saved = await saveTask(id, taskDetails(task));
+  const saveTaskDraft = useCallback(async (id: string, task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>, expectedUpdatedAt?: string) => {
+    const subtasks = task.subtasks?.map(child => ({ ...child, title: child.title.trim() }));
+    const saved = await saveTask(id, { ...taskDetails(task), subtasks, expectedUpdatedAt }).catch(error => {
+      if (error instanceof ServiceError && error.code === 'task_conflict') void reload();
+      throw error;
+    });
+    if (subtasks && !areTaskSubtasksEqual(subtasks, saved.subtasks ?? [])) {
+      throw new Error('The planner did not confirm the subtasks. Try saving again.');
+    }
     applyTask(saved);
     return saved;
-  }, [applyTask]);
+  }, [applyTask, reload]);
 
   const addTask = useCallback((task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>): string => {
     const id = uuid();
     const now = new Date().toISOString();
     applyTask({ ...task, id, completed: false, completedAt: undefined, createdAt: now, updatedAt: now });
-    saveNewTask(id, task).then(saved => {
+    saveTaskDraft(id, task).then(saved => {
       if (task.completed && saved.category !== 'prayer') void completeTask(id);
     }, reportFailure);
     return id;
-  }, [applyTask, completeTask, reportFailure, saveNewTask]);
+  }, [applyTask, completeTask, reportFailure, saveTaskDraft]);
 
   const updateTask = useCallback((id: string, updates: Partial<Task>) => {
     const current = tasksRef.current.find(task => task.id === id);
@@ -158,9 +167,9 @@ export function TaskProvider({ children }: { children: ReactNode }) {
   }, [applyTask]);
 
   const value = useMemo<TaskContextValue>(() => ({
-    tasks, loaded, error, reload, addTask, saveNewTask, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
+    tasks, loaded, error, reload, addTask, saveTaskDraft, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
     applyTasks: publish, applyTask, showPrayerHabit,
-  }), [tasks, loaded, error, reload, addTask, saveNewTask, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
+  }), [tasks, loaded, error, reload, addTask, saveTaskDraft, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
     publish, applyTask, showPrayerHabit]);
 
   return <TaskCtx.Provider value={value}>{children}</TaskCtx.Provider>;
