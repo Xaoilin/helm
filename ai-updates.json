@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:16:19Z",
+  "updatedAt": "2026-11-30T23:44:47Z",
   "stories": [
     {
       "id": "97174fffe966ea452c51",
@@ -17,7 +17,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "148 comments on Hacker News.",
+      "summary": "149 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 458,
-          "comments": 148,
-          "observedAt": "2026-11-30T23:16:19Z"
+          "points": 466,
+          "comments": 149,
+          "observedAt": "2026-11-30T23:44:47Z"
         }
       ],
       "featured": false
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 516,
+          "points": 518,
           "comments": 190,
-          "observedAt": "2026-11-30T22:45:48Z"
+          "observedAt": "2026-11-30T23:44:47Z"
         }
       ],
       "featured": false
@@ -133,7 +133,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "397 comments on Hacker News.",
+      "summary": "398 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -145,8 +145,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
           "points": 995,
-          "comments": 397,
-          "observedAt": "2026-11-30T21:45:36Z"
+          "comments": 398,
+          "observedAt": "2026-11-30T23:44:47Z"
         }
       ],
       "featured": false
