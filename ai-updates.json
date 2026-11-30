@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-11-30T06:35:52Z",
+  "updatedAt": "2026-11-30T07:45:50Z",
   "stories": [
+    {
+      "id": "59e083d4ab06643af17b",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "131 comments on Hacker News.",
+      "publishedAt": "2026-11-29T23:39:37Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50693649",
+          "points": 316,
+          "comments": 131,
+          "observedAt": "2026-11-30T07:45:50Z",
+          "preview": "https://www.scientificamerican.com/article/amateur-astronome..."
+        }
+      ],
+      "featured": false
+    },
     {
       "id": "699839fb3828135a7bab",
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -159,9 +181,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
-          "points": 546,
+          "points": 547,
           "comments": 346,
-          "observedAt": "2026-11-30T06:35:52Z"
+          "observedAt": "2026-11-30T07:45:50Z"
         }
       ],
       "featured": false
@@ -492,27 +514,6 @@
           "points": 468,
           "comments": 136,
           "observedAt": "2026-11-28T20:45:19Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "9e90f9c0947157e7e7e9",
-      "title": "Show HN: I built a game where you are an LLM's subagent",
-      "summary": "90 comments on Hacker News.",
-      "publishedAt": "2026-11-22T13:56:58Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://github.com/gulivan/worker755"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50599762",
-          "points": 362,
-          "comments": 90,
-          "observedAt": "2026-11-26T16:18:22Z"
         }
       ],
       "featured": false
