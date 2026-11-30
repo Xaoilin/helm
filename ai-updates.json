@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T09:22:53Z",
+  "updatedAt": "2026-11-30T09:45:32Z",
   "stories": [
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "144 comments on Hacker News.",
+      "summary": "145 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -16,9 +16,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 352,
-          "comments": 144,
-          "observedAt": "2026-11-30T09:22:53Z"
+          "points": 357,
+          "comments": 145,
+          "observedAt": "2026-11-30T09:45:32Z"
         }
       ],
       "featured": false
