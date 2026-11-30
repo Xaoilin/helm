@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T20:17:57Z",
+  "updatedAt": "2026-11-30T20:45:45Z",
   "stories": [
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "142 comments on Hacker News.",
+      "summary": "143 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -15,11 +15,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 418,
-          "comments": 142,
-          "observedAt": "2026-11-30T20:17:57Z"
+          "points": 424,
+          "comments": 143,
+          "observedAt": "2026-11-30T20:45:45Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "c2c406f1ba135460003c",
+      "title": "Claude Platform: Compliance api new projects experience",
+      "summary": "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with…",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -36,9 +49,22 @@
       "featured": false
     },
     {
+      "id": "001b0c96563ccb2ea7c5",
+      "title": "Claude Platform: Analytics api new projects experience",
+      "summary": "The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET…",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "187 comments on Hacker News.",
+      "summary": "188 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -50,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 506,
-          "comments": 187,
-          "observedAt": "2026-11-30T20:17:57Z"
+          "points": 510,
+          "comments": 188,
+          "observedAt": "2026-11-30T20:45:45Z"
         }
       ],
       "featured": false
@@ -319,7 +345,7 @@
     {
       "id": "02e27935986cfcf8fbc2",
       "title": "LLM agents work for their parent companies, not for you",
-      "summary": "416 comments on Hacker News.",
+      "summary": "417 comments on Hacker News.",
       "publishedAt": "2026-11-24T12:40:15Z",
       "category": "research",
       "source": {
@@ -331,8 +357,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50627340",
           "points": 1034,
-          "comments": 416,
-          "observedAt": "2026-11-30T19:15:50Z"
+          "comments": 417,
+          "observedAt": "2026-11-30T20:45:45Z"
         }
       ],
       "featured": false
@@ -479,32 +505,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-web-search-counts"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "158906c988cc4f4848e1",
-      "title": "Claude Platform: Analytics api project message counts",
-      "summary": "On November 24, 2026, a fix for an undercount of project activity in the Claude Enterprise Analytics API will go live. The…",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-project-message-counts"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "e04a244a67f6c41440ef",
-      "title": "Claude Platform: Analytics api connector sign in counts",
-      "summary": "A fix is live for an undercount in the Get Connector Usage endpoint of the Claude Enterprise Analytics API. In chats that…",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-connector-sign-in-counts"
       },
       "discussions": [],
       "featured": false
