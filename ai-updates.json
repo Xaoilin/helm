@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T17:16:22Z",
+  "updatedAt": "2026-11-30T17:45:03Z",
   "stories": [
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "summary": "107 comments on Hacker News.",
+      "summary": "121 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 331,
-          "comments": 107,
-          "observedAt": "2026-11-30T17:16:22Z"
+          "points": 351,
+          "comments": 121,
+          "observedAt": "2026-11-30T17:45:03Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "176 comments on Hacker News.",
+      "summary": "178 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 479,
-          "comments": 176,
-          "observedAt": "2026-11-30T17:16:22Z"
+          "points": 485,
+          "comments": 178,
+          "observedAt": "2026-11-30T17:45:03Z"
         }
       ],
       "featured": false
@@ -68,7 +68,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "395 comments on Hacker News.",
+      "summary": "396 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -80,8 +80,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
           "points": 995,
-          "comments": 395,
-          "observedAt": "2026-11-30T16:45:30Z"
+          "comments": 396,
+          "observedAt": "2026-11-30T17:45:03Z"
         }
       ],
       "featured": false
