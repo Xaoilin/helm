@@ -31,6 +31,8 @@ interface QuickTaskDialogProps {
 
 type Dictation = 'idle' | 'listening' | 'finishing';
 
+const DICTATION_TIMEOUT_MS = 20_000;
+const DICTATION_FINISH_TIMEOUT_MS = 3_000;
 const KEYBOARD_FALLBACK = 'Use your keyboard microphone or type the title.';
 
 export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProps) {
@@ -38,6 +40,7 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
   const titleId = useId();
   const titleInput = useRef<HTMLInputElement>(null);
   const recognition = useRef<TitleRecognition | null>(null);
+  const recognitionTimeout = useRef<number | undefined>(undefined);
   const [title, setTitle] = useState('');
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState('');
@@ -46,6 +49,7 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
   const { dialogRef, requestClose } = useDialog<HTMLFormElement>({ open: true, onClose, busy: saving });
 
   const abortDictation = useCallback(() => {
+    window.clearTimeout(recognitionTimeout.current);
     const current = recognition.current;
     recognition.current = null;
     current?.abort();
@@ -72,10 +76,23 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
     titleInput.current?.focus();
   }
 
+  function watchDictation(delay: number) {
+    window.clearTimeout(recognitionTimeout.current);
+    // Some browsers do not deliver an end or error callback after speech stops.
+    recognitionTimeout.current = window.setTimeout(() => {
+      showDictationFallback('Dictation took too long.');
+    }, delay);
+  }
+
   function toggleDictation() {
     if (recognition.current) {
       setDictation('finishing');
-      recognition.current.stop();
+      watchDictation(DICTATION_FINISH_TIMEOUT_MS);
+      try {
+        recognition.current.stop();
+      } catch {
+        showDictationFallback('Dictation could not finish.');
+      }
       return;
     }
 
@@ -86,7 +103,6 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
       return;
     }
 
-    let receivedTitle = false;
     try {
       const current = new Recognition();
       current.lang = navigator.language;
@@ -97,7 +113,8 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
         const spokenTitle = Array.from(event.results)
           .find(result => result.isFinal)?.[0]?.transcript.trim();
         if (!spokenTitle) return;
-        receivedTitle = true;
+        abortDictation();
+        setDictation('idle');
         setTitle(spokenTitle);
         setSaveError('');
       };
@@ -110,13 +127,12 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
       };
       current.onend = () => {
         if (recognition.current !== current) return;
-        recognition.current = null;
-        setDictation('idle');
-        if (!receivedTitle) showDictationFallback('No title was heard.');
+        showDictationFallback('No title was heard.');
       };
       recognition.current = current;
       setDictationHint('');
       setDictation('listening');
+      watchDictation(DICTATION_TIMEOUT_MS);
       current.start();
     } catch {
       showDictationFallback('Dictation could not start.');
