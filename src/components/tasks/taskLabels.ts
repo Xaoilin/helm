@@ -1,5 +1,5 @@
 import { fromLocalDateStr } from '../../services/localDate';
-import type { PrayerOutcomeStatus } from '../../types/domain';
+import type { PrayerOutcomeStatus, Task } from '../../types/domain';
 
 /** "Mon, Sep 8" for a `YYYY-MM-DD` key; the key itself when it is not a valid date. */
 export function formatShortDate(date: string): string {
@@ -20,4 +20,11 @@ export function prayerOutcomeLabel(status: PrayerOutcomeStatus): string {
   if (status === 'on_time') return 'on time';
   if (status === 'unclassified') return 'legacy, unclassified';
   return status;
+}
+
+/** Concise progress for a regular task with a checklist. */
+export function taskSubtaskProgress(task: Pick<Task, 'category' | 'subtasks'>): string | null {
+  if (task.category !== 'task' || !task.subtasks?.length) return null;
+  const finished = task.subtasks.filter(child => child.completed).length;
+  return `${finished}/${task.subtasks.length} subtasks done`;
 }

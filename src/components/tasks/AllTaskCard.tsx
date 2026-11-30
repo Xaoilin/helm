@@ -2,7 +2,7 @@ import { getHabitEmoji } from '../../services/habitEmoji';
 import { isHabitTask } from '../../services/prayerTasks';
 import { getCompletionAppDate, getTaskDueStatus, type TaskDueStatus } from '../../services/taskModel';
 import type { Task } from '../../types/domain';
-import { formatShortDate, prayerOutcomeLabel } from './taskLabels';
+import { formatShortDate, prayerOutcomeLabel, taskSubtaskProgress } from './taskLabels';
 import type { TaskItemProps } from './TaskRow';
 
 const DUE_TONE: Record<TaskDueStatus, 'danger' | 'today' | 'future'> = {
@@ -43,6 +43,7 @@ export default function AllTaskCard({
   const outcomeLabel = prayerOutcome ? prayerOutcomeLabel(prayerOutcome) : undefined;
   const dueStatus = getTaskDueStatus(task, appDate);
   const completionDate = task.completed ? getCompletionAppDate(task, appTimeZone) : undefined;
+  const subtaskProgress = taskSubtaskProgress(task);
 
   return (
     <div
@@ -108,6 +109,7 @@ export default function AllTaskCard({
       </div>
       <div className="all-task-card-footer">
         <span>{footerNote(task, appDate, completionDate, outcomeLabel)}</span>
+        {subtaskProgress && <span>{subtaskProgress}</span>}
         {isHabitTask(task) && task.recurring && <span>Reset {task.recurring.lastReset ? `last on ${formatShortDate(task.recurring.lastReset)}` : 'automatically'}</span>}
       </div>
       {deleting && (
