@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T07:45:50Z",
+  "updatedAt": "2026-11-30T08:24:56Z",
   "stories": [
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "131 comments on Hacker News.",
+      "summary": "136 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -15,10 +15,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
-          "points": 316,
-          "comments": 131,
-          "observedAt": "2026-11-30T07:45:50Z",
-          "preview": "https://www.scientificamerican.com/article/amateur-astronome..."
+          "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
+          "points": 329,
+          "comments": 136,
+          "observedAt": "2026-11-30T08:24:56Z"
         }
       ],
       "featured": false
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 989,
+          "points": 990,
           "comments": 392,
-          "observedAt": "2026-11-30T06:35:52Z"
+          "observedAt": "2026-11-30T08:24:56Z"
         }
       ],
       "featured": false
@@ -272,7 +272,7 @@
     {
       "id": "02e27935986cfcf8fbc2",
       "title": "LLM agents work for their parent companies, not for you",
-      "summary": "416 comments on Hacker News.",
+      "summary": "417 comments on Hacker News.",
       "publishedAt": "2026-11-24T12:40:15Z",
       "category": "research",
       "source": {
@@ -284,8 +284,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50627340",
           "points": 1034,
-          "comments": 416,
-          "observedAt": "2026-11-29T22:15:46Z"
+          "comments": 417,
+          "observedAt": "2026-11-30T08:24:56Z"
         }
       ],
       "featured": false
