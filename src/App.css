@@ -6119,19 +6119,24 @@ textarea.form-input {
 .nc-child-task-mark {
   display: grid;
   place-items: center;
-  border: 1px solid var(--nc-text-muted);
-  border-radius: 4px;
   width: 15px;
   height: 15px;
   margin-top: 2px;
   flex: 0 0 15px;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1;
+}
+
+.nc-child-task-list [data-completed='false'] .nc-child-task-mark::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
 }
 
 .nc-child-task-list [data-completed='true'] .nc-child-task-mark {
   color: var(--nc-emerald);
-  border-color: var(--nc-emerald);
 }
 
 .nc-child-task-list [data-completed='true'] .nc-child-task-title {
