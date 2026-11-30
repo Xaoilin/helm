@@ -219,7 +219,17 @@ export async function handlePlanner(
 
   if (method === 'GET' && path === '/api/planner/v1/tasks') return reply(route, 200, { tasks: planner.tasks }, tasksSchema);
   if (method === 'PUT' && segments[0] === 'tasks' && segments.length === 2) {
-    const details = serviceTask({ ...(body as Partial<Task>), id: segments[1] });
+    const { expectedUpdatedAt, subtasks, ...requested } = body ?? {};
+    if (expectedUpdatedAt !== undefined && task?.updatedAt !== expectedUpdatedAt) {
+      return refuse(route, 409, 'task_conflict', 'This task changed elsewhere. Reopen it to edit the latest version.');
+    }
+    const children = (subtasks ?? task?.subtasks) as Task['subtasks'];
+    const details = serviceTask({ ...requested, id: segments[1] });
+    if (details.category !== 'task' && children?.length) {
+      return refuse(route, 400, 'invalid_subtasks', 'Remove subtasks before changing the task type.');
+    }
+    // Match provider omission when a legacy save preserves an empty list or an explicit [] clears it.
+    details.subtasks = children?.length ? children : undefined;
     const saved = task
       ? Object.assign(task, { ...details, completed: task.completed, completedAt: task.completedAt,
         completedLocalDate: task.completedLocalDate, completionTimeZone: task.completionTimeZone,

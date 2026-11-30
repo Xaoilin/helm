@@ -1,5 +1,6 @@
 import { useViewPreference } from '../store/ViewPreferencesContext';
-import { useState, useMemo, useEffect, useCallback } from 'react';
+import { useState, useMemo, useEffect, useCallback, useRef } from 'react';
+import { v4 as uuid } from 'uuid';
 import { useShell } from "../store/ShellContext";
 import { useTaskContext } from "../store/contexts/TaskContext";
 import { useGamificationContext } from "../store/contexts/GamificationContext";
@@ -39,6 +40,7 @@ type AllTaskAccordionSectionId = AllTaskSectionId | 'completed';
 
 
 interface EditorState {
+  id: string;
   editing: Task | null;
   initialForm: TaskFormState;
 }
@@ -52,6 +54,7 @@ export default function TasksSurface() {
   const prayer = usePrayerContext();
   const [tab, setTab] = useViewPreference<Tab>('tasks.tab', 'today');
   const [editor, setEditor] = useState<EditorState | null>(null);
+  const confirmedDraftId = useRef<string | null>(null);
   const [deletingId, setDeletingId] = useState<string | null>(null);
   const [showCompletedGoals, setShowCompletedGoals] = useViewPreference<boolean>('tasks.showCompletedGoals', false);
   const [expandedAllTaskSections, setExpandedAllTaskSections] = useState<Partial<Record<AllTaskAccordionSectionId, boolean>>>({
@@ -151,6 +154,7 @@ export default function TasksSurface() {
   // ── Actions ──
   const openAdd = (defaultCategory?: TaskCategory) => {
     setEditor({
+      id: uuid(),
       editing: null,
       initialForm: createTaskForm({
         category: defaultCategory || (tab === 'goals' ? 'goal' : 'task'),
@@ -161,15 +165,24 @@ export default function TasksSurface() {
     });
   };
 
-  const openEdit = (task: Task) => setEditor({ editing: task, initialForm: taskToForm(task) });
-  const closeEditor = useCallback(() => setEditor(null), []);
+  const openEdit = (task: Task) => setEditor({ id: task.id, editing: task, initialForm: taskToForm(task) });
+  const closeEditor = useCallback(() => {
+    confirmedDraftId.current = null;
+    setEditor(null);
+  }, []);
 
-  const save = (form: TaskFormState) => {
-    const editing = editor?.editing ?? null;
+  const save = async (form: TaskFormState) => {
+    if (!editor) return;
+    const { id, editing } = editor;
     const data = buildTaskFromForm(form, editing, tasks);
     if (!data) return;
-    if (editing) {
-      taskContext.updateTask(editing.id, data);
+    if (data.subtasks !== undefined || confirmedDraftId.current === id) {
+      confirmedDraftId.current = id;
+      // A retry keeps the same task ID even if all of its draft children were removed.
+      const subtasks = data.subtasks ?? editing?.subtasks ?? [];
+      await taskContext.saveTaskDraft(id, { ...data, subtasks }, editing?.updatedAt);
+    } else if (editing) {
+      taskContext.updateTask(id, data);
     } else {
       taskContext.addTask(data);
     }
@@ -530,7 +543,7 @@ export default function TasksSurface() {
 
       {editor && (
         <TaskEditorDialog
-          key={editor.editing?.id ?? 'new'}
+          key={editor.id}
           initialForm={editor.initialForm}
           isEditing={Boolean(editor.editing)}
           goalTags={goalTags}

@@ -1,6 +1,6 @@
 import { getTaskDueStatus } from '../../services/taskModel';
 import type { PrayerOutcomeStatus, Task } from '../../types/domain';
-import { compactPrayerOutcomeLabel } from './taskLabels';
+import { compactPrayerOutcomeLabel, taskSubtaskProgress } from './taskLabels';
 
 /** Callbacks shared by every task list item on the Tasks page. */
 export interface TaskItemActions {
@@ -25,6 +25,7 @@ export default function TaskRow({
   onToggle, onEdit, onDeleteRequest, onDeleteCancel, onDelete,
 }: TaskItemProps) {
   const overdue = getTaskDueStatus(task, appDate) === 'overdue';
+  const subtaskProgress = taskSubtaskProgress(task);
   return (
     <div
       id={`task-item-${task.id}`}
@@ -61,6 +62,7 @@ export default function TaskRow({
           {task.category === 'prayer'
             ? <span>Islamic prayer</span>
             : task.recurring && <span>Repeats {task.recurring.frequency}</span>}
+          {subtaskProgress && <span>{subtaskProgress}</span>}
           {task.description && <span>{task.description.slice(0, 60)}{task.description.length > 60 ? '...' : ''}</span>}
         </div>
       </div>

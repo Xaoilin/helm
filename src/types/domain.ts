@@ -499,6 +499,12 @@ export interface TaskRecurrence {
   lastReset?: string;
 }
 
+export interface TaskSubtask {
+  id: string;
+  title: string;
+  completed: boolean;
+}
+
 export interface Task {
   id: string;
   title: string;
@@ -520,6 +526,7 @@ export interface Task {
   workflowState?: ProjectWorkflowState;
   blockedReason?: string;
   boardOrder?: number;
+  subtasks?: TaskSubtask[];
   createdAt: string;
   updatedAt: string;
 }

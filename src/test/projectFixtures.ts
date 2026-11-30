@@ -60,7 +60,7 @@ export function fakeTaskContext(overrides: Partial<TaskContextValue> = {}): Task
     tasks: [],
     loaded: true,
     addTask: vi.fn(() => 'task-new'),
-    saveNewTask: vi.fn(),
+    saveTaskDraft: vi.fn(),
     updateTask: vi.fn(),
     removeTask: vi.fn(),
     setTasks: vi.fn(),

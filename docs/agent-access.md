@@ -72,10 +72,12 @@ round-trip persistence; production acceptance requires the matching service rele
 
 ## Home tasks
 
-Home lists and creates regular tasks through the signed-in planner service.
+Home lists, creates and edits regular tasks through the signed-in planner service.
 Dictation fills the title field and saving still requires the user's action.
-Task MCP is unpublished, which blocks external-agent acceptance for listing or
-creating these tasks. The browser tests use synthetic planner fixtures.
+Parents and subtasks save together. Version-checked edits protect newer planner
+changes. Task MCP is unpublished, which blocks external-agent acceptance for
+listing, creating or editing tasks and subtasks. The browser tests use synthetic
+planner fixtures.
 
 ## Combined prayer completion
 

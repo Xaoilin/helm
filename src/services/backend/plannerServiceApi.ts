@@ -14,6 +14,7 @@ import type {
   GamificationProfile,
   PrayerName,
   Task,
+  TaskSubtask,
 } from '../../types/domain';
 import { newWriteKey } from './idempotencyKeys';
 import {
@@ -82,7 +83,10 @@ export async function getTasks(): Promise<Task[]> {
   return (await callService(PLANNER_BACKEND_URL, 'GET', `${BASE}/tasks`, tasksSchema)).tasks;
 }
 
-export function saveTask(id: string, details: TaskDetails): Promise<Task> {
+export function saveTask(
+  id: string,
+  details: TaskDetails & { subtasks?: TaskSubtask[]; expectedUpdatedAt?: string },
+): Promise<Task> {
   return write('PUT', path('tasks', id), taskSchema, details);
 }
 

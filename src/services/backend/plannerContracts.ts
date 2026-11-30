@@ -25,6 +25,12 @@ function optional<T extends z.ZodType>(schema: T) {
 
 // ── Tasks ──
 
+export const taskSubtaskSchema = z.object({
+  id: z.uuid(),
+  title: z.string().min(1).max(300),
+  completed: z.boolean(),
+});
+
 export const taskSchema = z.object({
   id: z.string(),
   title: z.string(),
@@ -47,6 +53,7 @@ export const taskSchema = z.object({
   workflowState: optional(z.enum(['backlog', 'next_up', 'in_progress', 'blocked'])),
   blockedReason: optional(z.string()),
   boardOrder: optional(z.number().int()),
+  subtasks: z.array(taskSubtaskSchema).max(50).optional(),
   createdAt: instant,
   updatedAt: instant,
 }).transform((task): Task => task);
@@ -152,6 +159,7 @@ export type PlannerMomentumPillar = z.infer<typeof momentumPillarSchema>;
 export const PLANNER_CONTRACT_SCHEMAS: Record<string, z.ZodType> = {
   'planner-service/tasks': tasksSchema,
   'planner-service/task-saved': taskSchema,
+  'planner-service/task-saved-with-subtasks': taskSchema,
   'planner-service/task-invalid': apiErrorSchema,
   'planner-service/task-completed': completionSchema,
   'planner-service/task-already-completed': apiErrorSchema,
