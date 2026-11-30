@@ -5,6 +5,16 @@
   border: 0;
 }
 
+.task-editor-subtasks {
+  margin-bottom: 14px;
+}
+
+@media (min-width: 761px) {
+  .task-editor-subtasks .task-subtask-field .form-input {
+    font-size: 0.8125rem;
+  }
+}
+
 .task-editor-hint,
 .task-editor-error {
   overflow-wrap: anywhere;

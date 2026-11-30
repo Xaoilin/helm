@@ -82,7 +82,7 @@ export default function TaskEditorDialog({ initialForm, isEditing, goalTags, pro
           )}
         </div>
         {category === 'task' && (
-          <div className="form-group">
+          <div className="task-editor-subtasks">
             <TaskSubtasksEditor subtasks={subtasks} onChange={next => update('subtasks', next)} disabled={saving} />
           </div>
         )}
