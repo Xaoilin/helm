@@ -1,22 +1,34 @@
 import { useRef, useState } from 'react';
 import type { KeyboardEvent } from 'react';
+import { v4 as uuid } from 'uuid';
 import AiUpdatesFeed from '../components/dashboard/AiUpdatesFeed';
 import NightCompassDashboard from '../components/dashboard/NightCompassDashboard';
 import PrayerSyncStatus from '../components/dashboard/PrayerSyncStatus';
+import QuickTaskDialog from '../components/tasks/QuickTaskDialog';
 import '../components/dashboard/ai-updates.css';
 import { useAiUpdates } from '../hooks/useAiUpdates';
 import { useSharedPageReady } from '../store/PageReadinessGate';
+import { useTaskContext } from '../store/contexts/TaskContext';
+import { buildTaskFromForm, createTaskForm } from '../services/taskModel';
 
 type HomeTab = 'night-compass' | 'ai-updates';
 
 export default function DashboardSurface() {
   const prayerActionsReady = useSharedPageReady();
+  const { saveNewTask } = useTaskContext();
   const feed = useAiUpdates();
   const [tab, setTab] = useState<HomeTab>('night-compass');
+  const [taskDraftId, setTaskDraftId] = useState<string | null>(null);
   const [seenRelease, setSeenRelease] = useState(0);
   const nightCompassTab = useRef<HTMLButtonElement>(null);
   const aiUpdatesTab = useRef<HTMLButtonElement>(null);
   const { latestRelease } = feed;
+
+  async function saveQuickTask(title: string) {
+    const form = createTaskForm({ category: 'task', dueDate: '', goalTag: '', projectId: '' });
+    const task = buildTaskFromForm({ ...form, title }, null, []);
+    if (taskDraftId && task) await saveNewTask(taskDraftId, task);
+  }
 
   function selectTab(next: HomeTab) {
     if (next === 'ai-updates' || tab === 'ai-updates') setSeenRelease(latestRelease);
@@ -67,12 +79,15 @@ export default function DashboardSurface() {
             {tab === 'night-compass' && latestRelease > seenRelease && <span className="home-tab-new">New</span>}
           </button>
         </div>
-        {tab === 'night-compass' ? (
-          <div>
-            <h1>Night Compass</h1>
+        <div className="home-heading">
+          {tab === 'night-compass' ? <h1>Night Compass</h1> : <h1 className="ai-updates-sr-only">AI Updates</h1>}
+          <button type="button" className="btn btn-primary home-create-task" aria-haspopup="dialog" onClick={() => setTaskDraftId(uuid())}>
+            Create task
+          </button>
+          {tab === 'night-compass' && (
             <div className="subtitle">Prayer first · Learn and Move daily · Tasks second-order</div>
-          </div>
-        ) : <h1 className="ai-updates-sr-only">AI Updates</h1>}
+          )}
+        </div>
       </div>
       <div
         id="home-night-compass"
@@ -101,6 +116,7 @@ export default function DashboardSurface() {
           onRetry={() => void feed.refresh(true)}
         />
       </div>
+      {taskDraftId && <QuickTaskDialog onSave={saveQuickTask} onClose={() => setTaskDraftId(null)} />}
     </>
   );
 }

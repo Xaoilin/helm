@@ -10,6 +10,7 @@ function fakeTasks(overrides: Partial<TaskContextValue> = {}): TaskContextValue 
     tasks: [],
     loaded: true,
     addTask: () => 'task-id',
+    saveNewTask: async (id, task) => makeTask({ ...task, id }),
     updateTask: () => undefined,
     removeTask: () => undefined,
     setTasks: () => undefined,

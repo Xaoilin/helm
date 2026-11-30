@@ -8,7 +8,6 @@ import {
   isPrayerOpportunityTracked,
 } from '../../services/prayerTracking';
 import { formatTimeUntil, PRAYER_NAMES } from '../../services/prayerTimes';
-import { toLocalDateStr } from '../../services/financeHelpers';
 import { getQuranMotivationForDate } from '../../services/quranMotivation';
 import { QURAN_TRANSLATION } from '../../config/constants';
 import { useQuranTranslation } from '../../hooks/useQuranTranslation';
@@ -23,13 +22,13 @@ import {
 } from '../../services/dailyMomentum';
 import { useShell } from "../../store/ShellContext";
 import { useSettingsContext } from "../../store/contexts/SettingsContext";
-import { useTaskContext } from "../../store/contexts/TaskContext";
 import { useDailyMomentumContext } from '../../store/contexts/DailyMomentumContext';
 import { useMilestoneCelebration } from '../../store/contexts/MilestoneCelebrationContext';
 import { usePrayerContext } from '../../store/contexts/PrayerContext';
 import PrayerStatsCard from './PrayerStatsCard';
 import PrayerCompetitionCard from './PrayerCompetitionCard';
 import DashboardSectionLoading from './DashboardSectionLoading';
+import DashboardTasksCard from './DashboardTasksCard';
 import type {
   DailyPillar,
   PrayerName,
@@ -382,7 +381,6 @@ interface NightCompassDashboardProps {
 export default function NightCompassDashboard({ prayerActionsReady = false }: NightCompassDashboardProps) {
   const shell = useShell();
   const settings = useSettingsContext();
-  const tasks = useTaskContext();
   const prayer = usePrayerContext();
   const momentum = useDailyMomentumContext();
   const { celebrate } = useMilestoneCelebration();
@@ -444,17 +442,6 @@ export default function NightCompassDashboard({ prayerActionsReady = false }: Ni
       : null,
     [prayer.now, prayer.schedule, prayer.scheduleTimezoneValid],
   );
-
-  const dueTasks = useMemo(() => {
-    const todayString = toLocalDateStr(prayer.now);
-    const priorityOrder = { high: 0, medium: 1, low: 2 } as const;
-    return tasks.tasks
-      .filter(task => task.category === 'task' && !task.completed && task.dueDate && task.dueDate <= todayString)
-      .sort((left, right) => (
-        (left.dueDate || '').localeCompare(right.dueDate || '')
-        || priorityOrder[left.priority] - priorityOrder[right.priority]
-      ));
-  }, [tasks.tasks, prayer.now]);
 
   const prayerStats = useMemo(() => {
     const currentMonth = prayer.today.slice(0, 7);
@@ -749,6 +736,8 @@ export default function NightCompassDashboard({ prayerActionsReady = false }: Ni
         )}
       </section>
 
+      <DashboardTasksCard now={prayer.now} />
+
       {prayerReady && prayerConfirmed && prayerActionsReady && <PrayerCompetitionCard />}
 
       <aside className="nc-quran-motivation" aria-label="Daily Quran reading">
@@ -785,35 +774,6 @@ export default function NightCompassDashboard({ prayerActionsReady = false }: Ni
         {renderMomentumCard('learn')}
         {renderMomentumCard('move')}
       </div>
-
-      <section className="nc-tasks-card" aria-labelledby="nc-tasks-title" aria-busy={!tasks.loaded}>
-        <div className="nc-tasks-copy">
-          <span className="nc-task-icon" aria-hidden="true">☷</span>
-          <div>
-            <h2 id="nc-tasks-title">Tasks</h2>
-            <p>{!tasks.loaded ? 'Loading tasks…' : tasks.error && tasks.tasks.length === 0
-              ? 'Tasks are unavailable.' : dueTasks.length === 0 ? 'No tasks due today' : `${dueTasks.length} due or overdue`}</p>
-          </div>
-          {tasks.loaded && dueTasks.length > 0 && (
-            <span className="nc-task-preview" title={dueTasks.map(task => task.title).join(' · ')}>
-              {dueTasks.slice(0, 2).map(task => task.title).join(' · ')}
-            </span>
-          )}
-        </div>
-        <button
-          type="button"
-          className="nc-secondary-action"
-          onClick={() => shell.requestNavigation({
-            surface: 'tasks',
-            surfaceState: { tasks: { tab: 'all', resetFilters: true } },
-          })}
-        >
-          Open tasks
-        </button>
-        {tasks.error && <p className="nc-inline-error" role="alert">{tasks.error}{' '}
-          <button type="button" className="nc-text-action" onClick={() => void tasks.reload()}>Retry tasks</button>
-        </p>}
-      </section>
 
       {prayerReady && prayerConfirmed && prayerActionsReady && <PrayerStatsCard
         prayerStats={prayerStats}

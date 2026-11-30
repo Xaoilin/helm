@@ -4,6 +4,23 @@
   gap: 16px;
 }
 
+.home-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 12px;
+  width: 100%;
+}
+
+.home-heading .subtitle {
+  grid-column: 1 / -1;
+}
+
+.home-create-task {
+  grid-column: 2;
+  min-height: 44px;
+}
+
 .home-tabs,
 .ai-updates-filters {
   display: flex;
