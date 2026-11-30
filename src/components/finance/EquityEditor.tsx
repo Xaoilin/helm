@@ -1,6 +1,6 @@
 import { useId, useState } from 'react';
 import type { FormEvent, HTMLInputTypeAttribute } from 'react';
-import { useDialog } from '../../hooks/useDialog';
+import EditorDialog from '../ui/EditorDialog';
 import type { EquityGrant, EquityPlan, EquityPosition, EquityPositionDraft } from '../../types/domain';
 import './EquityEditor.css';
 
@@ -76,8 +76,7 @@ export function EquityEditor({ position, saving, onSave, onClose }: EquityEditor
   const [error, setError] = useState('');
   const busy = saving || pending;
   const dirty = JSON.stringify(draft) !== JSON.stringify(baseline) || prices !== baseline.scenario.pricesUsd.join(', ');
-  const { dialogRef, requestClose } = useDialog({ open: true, onClose, dirty, busy });
-  const titleId = useId();
+  const formId = useId();
   const update = <K extends keyof EquityPositionDraft>(key: K, value: EquityPositionDraft[K]) => setDraft(current => ({ ...current, [key]: value }));
   const updateGrant = (index: number, patch: Partial<EquityGrant>) => update('grants', draft.grants.map((grant, i) => i === index ? { ...grant, ...patch } : grant));
 
@@ -101,11 +100,23 @@ export function EquityEditor({ position, saving, onSave, onClose }: EquityEditor
     }
   };
 
-  return <div className="modal-overlay equity-editor-overlay" onMouseDown={requestClose}>
-    <div ref={dialogRef} className="modal equity-editor" role="dialog" aria-modal="true" aria-labelledby={titleId} tabIndex={-1} onMouseDown={event => event.stopPropagation()}>
-      <h2 id={titleId}>{position ? 'Edit equity' : 'Add equity'}</h2>
+  return (
+    <EditorDialog
+      title={position ? 'Edit equity' : 'Add equity'}
+      className="equity-editor"
+      onClose={onClose}
+      initialFocus="input"
+      dirty={dirty}
+      busy={busy}
+      actions={requestClose => (
+        <>
+          <button className="btn btn-secondary" type="button" disabled={busy} onClick={requestClose}>Cancel</button>
+          <button className="btn btn-primary" type="submit" form={formId} disabled={busy}>{busy ? 'Saving…' : 'Save equity'}</button>
+        </>
+      )}
+    >
       <p className="equity-editor-help">Keep holdings, plans and evidence up to date. Scenario estimates stay separate from cash balances.</p>
-      <form onSubmit={submit} onInvalidCapture={event => {
+      <form id={formId} onSubmit={submit} onInvalidCapture={event => {
         let ancestor = (event.target as HTMLElement).parentElement;
         while (ancestor) {
           if (ancestor instanceof HTMLDetailsElement) ancestor.open = true;
@@ -194,11 +205,7 @@ export function EquityEditor({ position, saving, onSave, onClose }: EquityEditor
           </details>
         </fieldset>
         {error && <p className="equity-editor-error" role="alert">{error}</p>}
-        <div className="modal-actions">
-          <button className="btn btn-secondary" type="button" disabled={busy} onClick={requestClose}>Cancel</button>
-          <button className="btn btn-primary" type="submit" disabled={busy}>{busy ? 'Saving…' : 'Save equity'}</button>
-        </div>
       </form>
-    </div>
-  </div>;
+    </EditorDialog>
+  );
 }

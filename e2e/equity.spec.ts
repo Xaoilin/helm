@@ -46,7 +46,7 @@ async function assertNoOverflow(page: Page) {
   const dimensions = await page.evaluate(() => ({
     clientWidth: document.documentElement.clientWidth,
     scrollWidth: document.documentElement.scrollWidth,
-    containers: [...document.querySelectorAll('.main-content, .surface-body, .equity-position, .equity-editor')]
+    containers: [...document.querySelectorAll('.main-content, .surface-body, .equity-position, .equity-editor, .editor-dialog-body')]
       .filter(element => element.getClientRects().length > 0)
       .map(element => ({ className: element.className, clientWidth: element.clientWidth, scrollWidth: element.scrollWidth })),
   }));
@@ -189,11 +189,14 @@ test('keeps equity overview, grant details and editor contained at mobile, table
     await dialog.getByText('Employment and option grants (2)', { exact: true }).click();
     await assertNoOverflow(page);
     if (viewport.width === 320) {
-      scrollEvidence.push({ surface: 'editor', ...await proveScroll(page, dialog, company) });
+      const fields = dialog.getByRole('region', { name: 'Editor fields' });
+      scrollEvidence.push({ surface: 'editor', ...await proveScroll(page, fields, company) });
       const save = dialog.getByRole('button', { name: 'Save equity', exact: true });
       await save.focus();
       await expect(save).toBeInViewport();
       await save.press('Tab');
+      await expect(fields).toBeFocused();
+      await page.keyboard.press('Tab');
       await expect(company).toBeFocused();
       await expect(company).toBeInViewport();
       await page.screenshot({ path: testInfo.outputPath('equity-editor-320.png') });

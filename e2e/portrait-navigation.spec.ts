@@ -1,4 +1,4 @@
-import { makeCalendarAccount, makeCalendarEvent, makeCalendarSource } from '../src/test/fixtures';
+import { makeCalendarAccount, makeCalendarEvent, makeCalendarSource, makeTask } from '../src/test/fixtures';
 import { expect, openApp, test } from './support/helm-fixture';
 
 for (const { width, height } of [{ width: 320, height: 568 }, { width: 390, height: 844 }]) {
@@ -110,4 +110,38 @@ test('a long meeting link fits Calendar event lists and opens intact in the edit
     expect(await editor.evaluate(dialog => dialog.scrollWidth - dialog.clientWidth)).toBeLessThanOrEqual(1);
     await editor.getByRole('button', { name: 'Cancel', exact: true }).click();
   }
+});
+
+test('the phone navigation and scrolling page make room for larger labels', async ({ page, scenario }, testInfo) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await scenario({
+    now: '2026-11-22T13:00:00Z',
+    stores: { tasks: [makeTask({ title: 'Review notes', dueDate: '2026-11-22' })] },
+  });
+  await openApp(page);
+  const nav = page.getByRole('navigation', { name: 'Mobile navigation' });
+  await nav.evaluate(element => { element.style.fontSize = '20px'; });
+  await expect.poll(() => nav.getByRole('button').evaluateAll(buttons =>
+    new Set(buttons.map(button => button.getBoundingClientRect().top)).size,
+  )).toBe(2);
+  const bounds = (await nav.boundingBox())!;
+  const main = (await page.getByRole('main').boundingBox())!;
+  expect(main.y + main.height).toBeLessThanOrEqual(bounds.y + 1);
+  expect(bounds.y + bounds.height).toBeLessThanOrEqual(569);
+  await expect(nav.locator('.mobile-nav-label').first()).toHaveCSS('font-size', '20px');
+  const labelsOverflow = await nav.locator('.mobile-nav-label').evaluateAll(labels => labels
+    .filter(label => label.scrollWidth > label.clientWidth + 1)
+    .map(label => label.textContent));
+  expect(labelsOverflow).toEqual([]);
+  await page.screenshot({ path: testInfo.outputPath('navigation-large-text-320x568.png') });
+  await nav.getByRole('button', { name: 'Navigate to Calendar' }).click();
+  await expect(page.getByRole('main', { name: 'calendar surface' })).toBeVisible();
+  await nav.getByRole('button', { name: 'Navigate to Tasks' }).click();
+  await page.getByRole('checkbox', { name: 'Mark "Review notes" as complete' }).click();
+  const toast = page.locator('.gam-toast-container');
+  await expect(toast).toContainText(/XP/);
+  const toastBox = (await toast.boundingBox())!;
+  expect(toastBox.y + toastBox.height).toBeLessThanOrEqual(bounds.y - 8);
+  await page.screenshot({ path: testInfo.outputPath('reward-above-navigation-320x568.png') });
 });

@@ -1,3 +1,4 @@
+import EditorDialog from '../ui/EditorDialog';
 import { useState } from 'react';
 import { buildLegFormDraft, isLegFormComplete, type LegFormDraft } from '../../services/tripModel';
 import { useTripWorkflows } from '../../store/workflows/useTripWorkflows';
@@ -22,34 +23,38 @@ export default function TripLegEditor({ trip, orderedLegs, leg, onClose }: {
   }
 
   return (
-    <div className="modal-overlay" onClick={onClose}>
-      <div className="modal" onClick={event => event.stopPropagation()} role="dialog" aria-modal="true" aria-label={leg ? 'Edit destination' : 'Add destination'}>
-        <h2>{leg ? 'Edit Destination' : 'Add Destination'}</h2>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-          <div className="form-group">
-            <label htmlFor="leg-country">Country</label>
-            <input id="leg-country" className="form-input" value={form.country} onChange={event => update({ country: event.target.value })} autoFocus />
-          </div>
-          <div className="form-group">
-            <label htmlFor="leg-city">City</label>
-            <input id="leg-city" className="form-input" value={form.city} onChange={event => update({ city: event.target.value })} />
-          </div>
-        </div>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-          <div className="form-group">
-            <label htmlFor="leg-start">Start Date</label>
-            <input id="leg-start" className="form-input" type="date" value={form.startDate} onChange={event => update({ startDate: event.target.value })} />
-          </div>
-          <div className="form-group">
-            <label htmlFor="leg-end">End Date</label>
-            <input id="leg-end" className="form-input" type="date" value={form.endDate} onChange={event => update({ endDate: event.target.value })} />
-          </div>
-        </div>
-        <div className="modal-actions">
+    <EditorDialog
+      title={leg ? 'Edit Destination' : 'Add Destination'}
+      label={leg ? 'Edit destination' : 'Add destination'}
+      onClose={onClose}
+      initialFocus="#leg-country"
+      actions={() => (
+        <>
           <button className="btn btn-secondary" onClick={onClose}>Cancel</button>
           <button className="btn btn-primary" onClick={save} disabled={!complete}>Save Destination</button>
+        </>
+      )}
+    >
+      <div className="editor-field-grid">
+        <div className="form-group">
+          <label htmlFor="leg-country">Country</label>
+          <input id="leg-country" className="form-input" value={form.country} onChange={event => update({ country: event.target.value })} />
+        </div>
+        <div className="form-group">
+          <label htmlFor="leg-city">City</label>
+          <input id="leg-city" className="form-input" value={form.city} onChange={event => update({ city: event.target.value })} />
         </div>
       </div>
-    </div>
+      <div className="editor-field-grid">
+        <div className="form-group">
+          <label htmlFor="leg-start">Start Date</label>
+          <input id="leg-start" className="form-input" type="date" value={form.startDate} onChange={event => update({ startDate: event.target.value })} />
+        </div>
+        <div className="form-group">
+          <label htmlFor="leg-end">End Date</label>
+          <input id="leg-end" className="form-input" type="date" value={form.endDate} onChange={event => update({ endDate: event.target.value })} />
+        </div>
+      </div>
+    </EditorDialog>
   );
 }

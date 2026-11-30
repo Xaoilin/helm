@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "subjects": [
+    "ui-button",
+    "ui-spacing-layout",
+    "ui-overlap"
+  ],
+  "sourceFiles": [
+    {
+      "path": "src/App.css",
+      "sha256": "c2242a26f76aa094d57ecbe3425b046bb104723802c49d8c251a6840fe4c4b39"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256": "4fe4c413f9d8db43c237276775e901cb3cd9b9f3d4c8e884f31a0dc9ad4c24de"
+    },
+    {
+      "path": "src/components/finance/EquityEditor.css",
+      "sha256": "15cdb5e95b241b40d693b9c30619240ad8354fc78a99edfe32ef19a2524ac803"
+    },
+    {
+      "path": "src/components/finance/EquityEditor.tsx",
+      "sha256": "7b5f9c44d19e2415801acceb786cbcfc778b95dd8216d06fb6f56bdb85dd9482"
+    },
+    {
+      "path": "src/components/projects/MilestoneEditorDialog.tsx",
+      "sha256": "d4c13cdc60e53deebc3d4bf05454d78e7d0aa3f60419747c939071ee95b95fbc"
+    },
+    {
+      "path": "src/components/projects/ProjectEditorDialog.tsx",
+      "sha256": "93d1de1e591f78aa481aacc41f8fa85ddad6f2ba4cd3d8db9df228a8907404d3"
+    },
+    {
+      "path": "src/components/tasks/RewardToasts.tsx",
+      "sha256": "2da168ebdff9a69323a38bc6fbba506638c3614d1cb29bd1fbb8a3650a58e0f5"
+    },
+    {
+      "path": "src/components/tasks/TaskEditorDialog.tsx",
+      "sha256": "be6ab2e4dd1f5c4918c2a8c27fd76a508945ab58da5d9467ae474d9503f1014c"
+    },
+    {
+      "path": "src/components/trips/BookingFormFields.tsx",
+      "sha256": "50e240b0e9c3b752506f6e849a210214ee12f04c16e9b7f5ad6e82ae1726e20f"
+    },
+    {
+      "path": "src/components/trips/TripBookingEditor.tsx",
+      "sha256": "e2d781e1d1f4e68766232d30fe78bfb39f1cd13b1b08d628dbbafbab782265ea"
+    },
+    {
+      "path": "src/components/trips/TripCalendarImportModal.tsx",
+      "sha256": "40746d57c88b38f63f5695e9c2cadcfe976151caa3a8edbbd88256a7bd24124e"
+    },
+    {
+      "path": "src/components/trips/TripEditModal.tsx",
+      "sha256": "612d289288702b10d3ddac6c8c7a8c6c3b9acb4819ac4c1bb784c490bd62aae9"
+    },
+    {
+      "path": "src/components/trips/TripItineraryEditor.tsx",
+      "sha256": "c76ddc72dc6cbd9cc48ed4faede0ddd50f8b6df299d23be1689c11fd85eb0ac7"
+    },
+    {
+      "path": "src/components/trips/TripLegEditor.tsx",
+      "sha256": "18140da302893cea7dd5adef44d22c0cf8fafd47dc8c8eeac0d90284d260f163"
+    },
+    {
+      "path": "src/components/trips/TripPlanWizard.tsx",
+      "sha256": "a6995a5b6847db20dbe7d07f1062c050fcd632f0ada5a9c0b6ec8a81a650dee7"
+    },
+    {
+      "path": "src/components/ui/ColourChoices.tsx",
+      "sha256": "a2084fa1d8d43a035957f0dacfa889bcb37049be94d320466544419c456d4733"
+    },
+    {
+      "path": "src/components/ui/EditorDialog.css",
+      "sha256": "6280cb5fe45e2451c1031316bfe03182ef72a484a00c552df2597105d10cc8d8"
+    },
+    {
+      "path": "src/components/ui/EditorDialog.tsx",
+      "sha256": "255461aea1ca9b259eef7624dc380594d6e1973461e2297be0b23562b2bc77eb"
+    },
+    {
+      "path": "src/hooks/useDialog.ts",
+      "sha256": "044f2899a1ff2d7f52343958af45f6f1116713ad784375a06f7bb890eb6c5c9d"
+    },
+    {
+      "path": "src/surfaces/CalendarSurface.tsx",
+      "sha256": "c682abf87d6697965305a0eb07de3e4f94797b7024d64bcef180bf19a671b3b1"
+    },
+    {
+      "path": "src/surfaces/EmploymentSurface.tsx",
+      "sha256": "0b65820c2622a1d69292ed701f3bec59c6e4d598e20814fc03d77cbadd0babbc"
+    },
+    {
+      "path": "src/surfaces/FinanceSurface.tsx",
+      "sha256": "0eec41d0bb9a6ac988cbb8062e4ce2148d6183bd00159bfb35147a861af8d0d0"
+    },
+    {
+      "path": "src/surfaces/InventorySurface.tsx",
+      "sha256": "b37049d48211f1e3b242bb51568893d193fbf6d9ed7e83d032c68239ab96923d"
+    },
+    {
+      "path": "src/surfaces/KnowledgeSurface.tsx",
+      "sha256": "a3508215ec1b9e73a80d88583e962bbd1e7b48f10a9c8d3b0429725beca2fd19"
+    }
+  ],
+  "renders": [
+    {
+      "path": "reports/mobile-form-reflow/calendar-1440x900.png",
+      "sha256": "1d85771ddbb8ace33e96a49e4642f84489ee8d213fe91ad4afa444d2784bccd9",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/calendar-320x568.png",
+      "sha256": "687193b057c853decd87c8c579764a144f543169d7040561f64dc96b951c6c32",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/calendar-393x400.png",
+      "sha256": "67decca0923d0334a53093068922a0fe4db7f33d9d36d04487ad706469dabad1",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/employment-editor-390x500.png",
+      "sha256": "2b7720c73f35848582d542a73007c63b2fb7a613b28013834eaa00b6525e5dba",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/equity-editor-320.png",
+      "sha256": "05c539fbbdb7e3d9b6eaf99ea41f7ac56028fcad5e930cda80ff06644d0ff0ff",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/finance-320x568.png",
+      "sha256": "d809bf379f6dc02438edf2faab999ca77417a454045955a1db6365ab4026584b",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/reward-above-navigation-320x568.png",
+      "sha256": "a9e6d1403f9e8710924153663243d0fcdb588fe27bdef4e2168b74d83b39893b",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/task-row-firefox-minimum-24px.png",
+      "sha256": "f8cc73d9932001cc8c5169da62b1265aef17624965d52b39f80eecf5ff4eb87e",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    },
+    {
+      "path": "reports/mobile-form-reflow/trip-large-text-320x568.png",
+      "sha256": "fd6434473b6bc5eb47938fe1679fc37af7326eb7fdbbb9f33f3bb1334bca5932",
+      "inContext": true,
+      "actualSize": true,
+      "kind": "image"
+    }
+  ],
+  "references": [
+    {
+      "path": "reports/prayer-15-minute-rule/actual125-dialog-320.png",
+      "sha256": "4ddd811c3f02e5858d1d6d21fb57156d233dde64ef1eaec567addecf00169c10",
+      "relationship": "reviewer-selected",
+      "qualities": "The Sabah One prayer dialog uses an anchored heading, an even inset around controls and consistent separation between choices."
+    }
+  ],
+  "implementer": "codex-sabah-mobile",
+  "reviewer": {
+    "id": "codex-frontend-lead",
+    "kind": "independent-agent"
+  },
+  "criteria": {
+    "craft": {
+      "verdict": "pass",
+      "evidence": "Calendar, Finance, Trip, Employment and Equity place the title, field area and actions in separately aligned rows. Finance uses two balanced colour rows at 320px with visible ring and check."
+    },
+    "coherence": {
+      "verdict": "pass",
+      "evidence": "Indigo primary buttons, quiet secondary actions and consistent section insets extend the reference dialog's established dark style."
+    },
+    "hierarchy": {
+      "verdict": "pass",
+      "evidence": "The heading and action buttons stay in view while the middle region scrolls. The active Trip step has a distinct fill and the unavailable Next action has its own style."
+    },
+    "stateMotion": {
+      "verdict": "pass",
+      "evidence": "Calendar shows a focused date above its actions. The Tasks reward notice remains above the enlarged dock and maintains focus on the current task. Reduced motion suppresses decorative toast and flash animation."
+    },
+    "actualSize": {
+      "verdict": "pass",
+      "evidence": "Calendar was reviewed at 320×568, 393×400 with doubled text, and 1440×900. Related renders show 320px Finance, Trip and Equity, short Employment, and Tasks with Firefox's 24px minimum text."
+    },
+    "rejectionRegression": {
+      "verdict": "pass",
+      "evidence": "The focused Calendar control never meets the action row and the reward toast clears the dock. Action padding remains visible at doubled text size, with swatches retaining 44×44 CSS pixel targets."
+    }
+  },
+  "motionRequired": false,
+  "rejectionLedgerSha256": "2a2a4b44e4360cbc9bbae4600dfb58c39c034596efaabb35c1f495e232d23bc8",
+  "rejectionsAddressed": [
+    {
+      "id": "VA-003",
+      "evidence": "The aligned form actions leave visible side and vertical clearance. The largest labels can wrap and preserve their outer spacing."
+    },
+    {
+      "id": "VA-004",
+      "evidence": "The focused Calendar End field remains fully inside the scroller, and the task reward toast clears the full tall navigation panel."
+    }
+  ],
+  "blockingIssues": [],
+  "verdict": "pass",
+  "ownerAcceptance": "not-requested"
+}

@@ -162,10 +162,12 @@ the existing external-access gaps in `agent-access.md` remain unchanged.
 - Preserve labels, roles, keyboard access, focus behavior, responsive layout, and `prefers-reduced-motion` behavior.
 - Pair state colours with visible text. Browser-native behavior is an enhancement, not the sole route to an important outcome.
 
-The More sheet and Secret, Task and Trip wizard editors share `useDialog` for
-initial focus, containment, Escape and return focus. The Project reference
-drawer and the Project and Milestone editors use it too; when the opener has
-left the page, `restoreFocusFallback` finds the project's card again. Draft editors compare the
+Use `EditorDialog` for standard form pop-ups. Its field area scrolls independently
+of the heading and actions, wraps action labels on narrow screens, and stays
+inside the signed-in workspace's read-only boundary. The drawer, More sheet,
+Inventory and custom editors use the same `useDialog` focus, containment,
+Escape and return-focus behavior. When a Project opener leaves the page,
+`restoreFocusFallback` finds the project's card again. Draft editors compare the
 current fields with their opening values; dismissal asks for explicit discard
 only when changed, and pending saves cannot dismiss. Successful save closes
 directly. Avoid adding React `autoFocus` to these controls: it runs before the

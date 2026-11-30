@@ -60,6 +60,30 @@ test('keeps controls usable when the browser reports offline but the services an
   }
 });
 
+test('an open Finance form stays inside the offline read-only workspace', async ({ page, scenario }) => {
+  await page.setViewportSize({ width: 393, height: 600 });
+  await scenario({ initialSurface: 'finance' });
+  await page.goto('/');
+  await page.getByRole('button', { name: '+ Account', exact: true }).click();
+  const panel = page.getByRole('dialog', { name: 'Add Account' });
+  await panel.getByLabel('Account Name').fill('A synthetic draft');
+  await expect(panel.getByRole('button', { name: 'Add', exact: true })).toBeEnabled();
+
+  await page.route(`${SERVICES_BASE_URL}/**`, route => route.abort('internetdisconnected'));
+  await setBrowserOnline(page, false);
+  await expect(page.getByTestId('sync-status-banner')).toContainText('Offline');
+  const workspace = page.locator('main[inert]');
+  const editor = workspace.locator('.editor-dialog');
+  await expect(editor).toBeAttached();
+  const blocked = await editor.getByRole('button', { name: 'Add', exact: true }).evaluate(button => {
+    button.focus();
+    const rect = button.getBoundingClientRect();
+    const hit = document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2);
+    return !button.matches(':focus') && !button.contains(hit);
+  });
+  expect(blocked).toBe(true);
+});
+
 test('keeps saved Finance data readable while offline, then saves again once back online', async ({ page, scenario }, testInfo) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.emulateMedia({ reducedMotion: 'reduce' });

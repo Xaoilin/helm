@@ -1,3 +1,4 @@
+import EditorDialog from '../ui/EditorDialog';
 import { useState } from 'react';
 import {
   applyBookingDraftUpdate,
@@ -67,41 +68,46 @@ export default function TripBookingEditor({ trip, legs, kind, booking, legId, to
   }
 
   return (
-    <div className="modal-overlay" onClick={onClose}>
-      <div className="modal trip-booking-modal" onClick={event => event.stopPropagation()} role="dialog" aria-modal="true" aria-label={booking ? 'Edit booking' : 'Add booking'}>
-        <h2>{booking ? 'Edit Booking' : 'Add Booking'}</h2>
-        <div className="form-group">
-          <label htmlFor="booking-kind">Booking Type</label>
-          <select
-            id="booking-kind"
-            className="form-select"
-            value={draft.kind}
-            onChange={event => replaceDraft(buildBookingDraft(event.target.value === 'transport' ? 'transport' : 'stay', seedFor(draft.legId), today))}
-            disabled={Boolean(booking)}
-          >
-            <option value="transport">Transport</option>
-            <option value="stay">Stay</option>
-          </select>
-        </div>
-        <BookingFormFields
-          draft={draft}
-          onChange={updateDraft}
-          legs={legs}
-          idPrefix="booking"
-          autoFocus
-        />
-        {feedback && (
-          <div className="info-box error" role="alert" aria-live="polite" style={{ marginBottom: 0 }}>
-            {feedback}
-          </div>
-        )}
-        <div className="modal-actions">
+    <EditorDialog
+      title={booking ? 'Edit Booking' : 'Add Booking'}
+      label={booking ? 'Edit booking' : 'Add booking'}
+      onClose={onClose}
+      initialFocus="#booking-mode, #booking-property"
+      className="trip-booking-modal"
+      actions={() => (
+        <>
           <button className="btn btn-secondary" onClick={onClose}>Cancel</button>
           <button className="btn btn-primary" onClick={save}>
             {booking ? 'Save Booking' : 'Create Booking'}
           </button>
-        </div>
+        </>
+      )}
+    >
+      <div className="form-group">
+        <label htmlFor="booking-kind">Booking Type</label>
+        <select
+          id="booking-kind"
+          className="form-select"
+          value={draft.kind}
+          onChange={event => replaceDraft(buildBookingDraft(event.target.value === 'transport' ? 'transport' : 'stay', seedFor(draft.legId), today))}
+          disabled={Boolean(booking)}
+        >
+          <option value="transport">Transport</option>
+          <option value="stay">Stay</option>
+        </select>
       </div>
-    </div>
+      <BookingFormFields
+        draft={draft}
+        onChange={updateDraft}
+        legs={legs}
+        idPrefix="booking"
+
+      />
+      {feedback && (
+        <div className="info-box error" role="alert" aria-live="polite" style={{ marginBottom: 0 }}>
+          {feedback}
+        </div>
+      )}
+    </EditorDialog>
   );
 }

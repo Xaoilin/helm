@@ -1,3 +1,4 @@
+import EditorDialog from '../components/ui/EditorDialog';
 import { useViewPreference } from '../store/ViewPreferencesContext';
 import { useEffect, useState, useMemo } from 'react';
 import { useShell } from "../store/ShellContext";
@@ -67,6 +68,12 @@ export default function CalendarSurface() {
   const [editingEvent, setEditingEvent] = useState<CalendarEvent | null>(null);
   const [deletingAccountId, setDeletingAccountId] = useState<string | null>(null);
   const [deletingEventId, setDeletingEventId] = useState<string | null>(null);
+
+  function closeEventEditor() {
+    setShowAddEvent(false);
+    setDeletingEventId(null);
+    setEventWriteError(null);
+  }
   const [savingEvent, setSavingEvent] = useState(false);
   const [actionError, setActionError] = useState<string | null>(null);
   const [eventWriteError, setEventWriteError] = useState<string | null>(null);
@@ -924,103 +931,110 @@ export default function CalendarSurface() {
 
       {/* ── Add/Edit Account Modal ── */}
       {showAddAccount && (
-        <div className="modal-overlay" onClick={() => setShowAddAccount(false)}>
-          <div className="modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={editingAccount ? 'Edit Account' : 'Add Local Calendar Account'}>
-            <h2>{editingAccount ? 'Edit Account' : 'Add Local Calendar Account'}</h2>
-            <div className="info-box">
-              This creates a local calendar. To connect Google Calendar, go to{' '}
-              <button className="btn btn-secondary btn-sm" style={{ padding: '2px 8px', fontSize: 11 }} onClick={() => { setShowAddAccount(false); shell.navigate('integrations'); }}>Integrations</button>.
-            </div>
-            <div className="form-group">
-              <label htmlFor="cal-acc-name">Account Name</label>
-              <input id="cal-acc-name" className="form-input" value={accName} onChange={e => setAccName(e.target.value)} placeholder="e.g., Personal" autoFocus />
-            </div>
-            <div className="form-group">
-              <label htmlFor="cal-acc-email">Email (optional)</label>
-              <input id="cal-acc-email" className="form-input" value={accEmail} onChange={e => setAccEmail(e.target.value)} placeholder="you@example.com" disabled={Boolean(editingAccount)} />
-            </div>
-            {actionError && (
-              <div className="info-box" role="alert" style={{ background: '#3d1a1a', borderColor: '#7f1d1d', color: '#fecaca', fontSize: 11 }}>
-                {actionError}
-              </div>
-            )}
-            <div className="modal-actions">
+        <EditorDialog
+          title={editingAccount ? 'Edit Account' : 'Add Local Calendar Account'}
+          onClose={() => setShowAddAccount(false)}
+          initialFocus="#cal-acc-name"
+          actions={() => (
+            <>
               <button className="btn btn-secondary" onClick={() => setShowAddAccount(false)}>Cancel</button>
               <button className="btn btn-primary" onClick={() => { void saveAccount(); }} disabled={!accName.trim()}>
                 {editingAccount ? 'Save' : 'Add Account'}
               </button>
-            </div>
+            </>
+          )}
+        >
+          <div className="info-box">
+            This creates a local calendar. To connect Google Calendar, go to{' '}
+            <button className="btn btn-secondary btn-sm" style={{ padding: '2px 8px', fontSize: 11 }} onClick={() => { setShowAddAccount(false); shell.navigate('integrations'); }}>Integrations</button>.
           </div>
-        </div>
+          <div className="form-group">
+            <label htmlFor="cal-acc-name">Account Name</label>
+            <input id="cal-acc-name" className="form-input" value={accName} onChange={e => setAccName(e.target.value)} placeholder="e.g., Personal" />
+          </div>
+          <div className="form-group">
+            <label htmlFor="cal-acc-email">Email (optional)</label>
+            <input id="cal-acc-email" className="form-input" value={accEmail} onChange={e => setAccEmail(e.target.value)} placeholder="you@example.com" disabled={Boolean(editingAccount)} />
+          </div>
+          {actionError && (
+            <div className="info-box" role="alert" style={{ background: '#3d1a1a', borderColor: '#7f1d1d', color: '#fecaca', fontSize: 11 }}>
+              {actionError}
+            </div>
+          )}
+        </EditorDialog>
       )}
 
       {/* ── Add/Edit Event Modal ── */}
       {showAddEvent && (
-        <div className="modal-overlay" onClick={() => { setShowAddEvent(false); setEventWriteError(null); }}>
-          <div className="modal" onClick={e => e.stopPropagation()} role="dialog" aria-modal="true" aria-label={editingEvent ? 'Edit Event' : 'Add Event'}>
-            <h2>{editingEvent ? 'Edit Event' : 'Add Event'}</h2>
-            {isGoogleSource(evtSourceId) && (
-              <div className="info-box" style={{ background: '#152d1a', borderColor: '#1e4d28', fontSize: 11 }}>
-                This event will be {editingEvent ? 'updated on' : 'created on'} Google Calendar
-                              </div>
-            )}
-            {eventWriteError && (
-              <div className="info-box" role="alert" style={{ background: '#3d1a1a', borderColor: '#7f1d1d', color: '#fecaca', fontSize: 11 }}>
-                {eventWriteError}
-              </div>
-            )}
-            <div className="form-group">
-              <label htmlFor="evt-title">Title</label>
-              <input id="evt-title" className="form-input" value={evtTitle} onChange={e => setEvtTitle(e.target.value)} placeholder="Meeting title" autoFocus />
-            </div>
-            <div className="form-group">
-              <label htmlFor="evt-description">Description</label>
-              <textarea id="evt-description" className="form-input" value={evtDesc} onChange={e => setEvtDesc(e.target.value)} />
-            </div>
-            <div className="form-group">
-              <label htmlFor="evt-location">Location</label>
-              <input id="evt-location" className="form-input" value={evtLocation} onChange={e => setEvtLocation(e.target.value)} placeholder="Optional" />
-            </div>
-            <div className="form-group">
-              <label htmlFor="evt-calendar">Calendar</label>
-              <select id="evt-calendar" className="form-select" value={evtSourceId} onChange={e => { setEvtSourceId(e.target.value); setEventWriteError(null); }}>
-                {(editingEvent ? calendar.calendarSources.filter(s => s.id === editingEvent.sourceId || s.writable !== false) : writableSources).map(s => (
-                  <option key={s.id} value={s.id}>{s.name}{s.googleCalendarId ? ' (Google)' : ''}</option>
-                ))}
-              </select>
-            </div>
-            <div style={{ display: 'flex', gap: 12 }}>
-              <div className="form-group" style={{ flex: 1 }}>
-                <label htmlFor="evt-start">Start</label>
-                <input id="evt-start" className="form-input" type="datetime-local" value={evtStart} onChange={e => setEvtStart(e.target.value)} />
-              </div>
-              <div className="form-group" style={{ flex: 1 }}>
-                <label htmlFor="evt-end">End</label>
-                <input id="evt-end" className="form-input" type="datetime-local" value={evtEnd} onChange={e => setEvtEnd(e.target.value)} />
-              </div>
-            </div>
-            <div className="form-group">
-              <label style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <input type="checkbox" checked={evtAllDay} onChange={e => setEvtAllDay(e.target.checked)} />
-                All day
-              </label>
-            </div>
-            <div className="modal-actions">
+        <EditorDialog
+          title={editingEvent ? 'Edit Event' : 'Add Event'}
+          onClose={closeEventEditor}
+          initialFocus="#evt-title"
+          busy={savingEvent}
+          actions={requestClose => (
+            <>
               {editingEvent && (
-                <button className="btn btn-danger" style={{ marginRight: 'auto' }} onClick={() => {
+                <button className="btn btn-danger" disabled={savingEvent} onClick={() => {
                   if (deletingEventId === editingEvent.id) void handleDeleteEvent();
                   else setDeletingEventId(editingEvent.id);
                 }}>
                   {deletingEventId === editingEvent.id ? 'Confirm Delete' : 'Delete'}
                 </button>
               )}
-              <button className="btn btn-secondary" onClick={() => { setShowAddEvent(false); setDeletingEventId(null); setEventWriteError(null); }}>Cancel</button>
+              <button className="btn btn-secondary" onClick={requestClose} disabled={savingEvent}>Cancel</button>
               <button className="btn btn-primary" onClick={saveEvent} disabled={!evtTitle.trim() || !evtSourceId || savingEvent}>
                 {savingEvent ? <><span className="spinner" /> Saving...</> : editingEvent ? 'Save' : 'Add Event'}
               </button>
+            </>
+          )}
+        >
+          {isGoogleSource(evtSourceId) && (
+            <div className="info-box" style={{ background: '#152d1a', borderColor: '#1e4d28', fontSize: 11 }}>
+              This event will be {editingEvent ? 'updated on' : 'created on'} Google Calendar
+            </div>
+          )}
+          {eventWriteError && (
+            <div className="info-box" role="alert" style={{ background: '#3d1a1a', borderColor: '#7f1d1d', color: '#fecaca', fontSize: 11 }}>
+              {eventWriteError}
+            </div>
+          )}
+          <div className="form-group">
+            <label htmlFor="evt-title">Title</label>
+            <input id="evt-title" className="form-input" value={evtTitle} onChange={e => setEvtTitle(e.target.value)} placeholder="Meeting title" />
+          </div>
+          <div className="form-group">
+            <label htmlFor="evt-description">Description</label>
+            <textarea id="evt-description" className="form-input" value={evtDesc} onChange={e => setEvtDesc(e.target.value)} />
+          </div>
+          <div className="form-group">
+            <label htmlFor="evt-location">Location</label>
+            <input id="evt-location" className="form-input" value={evtLocation} onChange={e => setEvtLocation(e.target.value)} placeholder="Optional" />
+          </div>
+          <div className="form-group">
+            <label htmlFor="evt-calendar">Calendar</label>
+            <select id="evt-calendar" className="form-select" value={evtSourceId} onChange={e => { setEvtSourceId(e.target.value); setEventWriteError(null); }}>
+              {(editingEvent ? calendar.calendarSources.filter(s => s.id === editingEvent.sourceId || s.writable !== false) : writableSources).map(s => (
+                <option key={s.id} value={s.id}>{s.name}{s.googleCalendarId ? ' (Google)' : ''}</option>
+              ))}
+            </select>
+          </div>
+          <div className="editor-field-grid editor-event-dates">
+            <div className="form-group" style={{ flex: 1 }}>
+              <label htmlFor="evt-start">Start</label>
+              <input id="evt-start" className="form-input" type="datetime-local" value={evtStart} onChange={e => setEvtStart(e.target.value)} />
+            </div>
+            <div className="form-group" style={{ flex: 1 }}>
+              <label htmlFor="evt-end">End</label>
+              <input id="evt-end" className="form-input" type="datetime-local" value={evtEnd} onChange={e => setEvtEnd(e.target.value)} />
             </div>
           </div>
-        </div>
+          <div className="form-group">
+            <label style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <input type="checkbox" checked={evtAllDay} onChange={e => setEvtAllDay(e.target.checked)} />
+              All day
+            </label>
+          </div>
+        </EditorDialog>
       )}
     </>
   );

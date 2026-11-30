@@ -5,7 +5,7 @@ export function RewardToasts({ toasts, showLevelFlash }: { toasts: RewardToast[]
   return (
     <>
       {toasts.length > 0 && (
-        <div className="gam-toast-container">
+        <div className="gam-toast-container" role="status">
           {toasts.map(t => (
             <div key={t.id} className={`gam-toast ${t.type}`}>
               {t.emoji && <span>{t.emoji}</span>}

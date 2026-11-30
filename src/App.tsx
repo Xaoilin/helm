@@ -73,10 +73,31 @@ function AppInner() {
   const signOut = authSession?.signOut ?? endBrowserSession;
   const accessReady = authSession?.accessReady ?? isAccessReady();
   const [mobileMoreOpen, setMobileMoreOpen] = useState(false);
+  const layoutRef = useRef<HTMLDivElement>(null);
+  const mobileNavRef = useRef<HTMLElement>(null);
   const { dialogRef: moreDialogRef, requestClose: closeMoreDialog } = useDialog({
     open: mobileMoreOpen, onClose: () => setMobileMoreOpen(false),
   });
   const previousSurface = useRef<{ surface: Surface; startedAt: number } | null>(null);
+
+  useEffect(() => {
+    const layout = layoutRef.current;
+    const navigation = mobileNavRef.current;
+    if (!layout || !navigation || typeof ResizeObserver === 'undefined') return;
+    const labels = [...navigation.querySelectorAll('.mobile-nav-label')];
+    const update = () => {
+      const height = navigation.getBoundingClientRect().height;
+      const widestLabel = Math.max(0, ...labels.map(label => label.getBoundingClientRect().width));
+      layout.style.setProperty('--mobile-nav-space', `${height}px`);
+      // Measure glyphs too: a browser minimum font can enlarge text without changing CSS font-size.
+      navigation.style.setProperty('--mobile-nav-label-width', `${Math.ceil(widestLabel) + 8}px`);
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(navigation, { box: 'border-box' });
+    for (const label of labels) observer.observe(label);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     configureProductUsageAnalytics({
@@ -233,7 +254,7 @@ function AppInner() {
   const moreIsActive = MOBILE_MORE_ITEMS.some(item => item.surface === shell.surface);
 
   return (
-    <div className="app-layout">
+    <div ref={layoutRef} className="app-layout">
       <nav className="sidebar" aria-label="Main navigation">
         <div className="sidebar-logo" role="banner" aria-label="Sabah One">
           <span className="sidebar-monogram" aria-hidden="true">S1</span>
@@ -330,7 +351,7 @@ function AppInner() {
           </div>
         </div>
       )}
-      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
+      <nav ref={mobileNavRef} className="mobile-bottom-nav" aria-label="Mobile navigation">
         {MOBILE_NAV_ITEMS.map(item => (
           <button
             key={item.surface}

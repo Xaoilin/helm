@@ -1,3 +1,4 @@
+import { useDialog } from '../hooks/useDialog';
 import { useViewPreference } from '../store/ViewPreferencesContext';
 import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react';
 import { useShell } from '../store/ShellContext';
@@ -188,18 +189,16 @@ function DimensionFields({
 }
 
 function InventoryModal({ title, children, onClose }: { title: string; children: ReactNode; onClose: () => void }) {
-  useEffect(() => {
-    const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose();
-    };
-    document.addEventListener('keydown', closeOnEscape);
-    return () => document.removeEventListener('keydown', closeOnEscape);
-  }, [onClose]);
+  const { dialogRef, requestClose } = useDialog({
+    open: true, onClose, initialFocus: 'input.form-input, textarea.form-input',
+  });
 
   return (
-    <div className="inventory-modal-backdrop" onMouseDown={onClose}>
+    <div className="inventory-modal-backdrop" onMouseDown={requestClose}>
       <section
+        ref={dialogRef}
         className="inventory-modal"
+        tabIndex={-1}
         role="dialog"
         aria-modal="true"
         aria-label={title}
@@ -210,7 +209,7 @@ function InventoryModal({ title, children, onClose }: { title: string; children:
             <div className="inventory-eyebrow">SABAH ONE INVENTORY</div>
             <h2>{title}</h2>
           </div>
-          <button className="btn-icon" type="button" onClick={onClose} aria-label={`Close ${title}`}>&times;</button>
+          <button className="btn-icon" type="button" onClick={requestClose} aria-label={`Close ${title}`}>&times;</button>
         </header>
         {children}
       </section>
@@ -289,7 +288,7 @@ function ItemEditor({
   return (
     <InventoryModal title={item ? 'Edit owned item' : 'Add owned item'} onClose={onClose}>
       <form className="inventory-form" onSubmit={submit}>
-        <label className="inventory-field inventory-field-wide"><span>Name</span><input autoFocus className="form-input" value={name} onChange={e => setName(e.target.value)} required maxLength={160} /></label>
+        <label className="inventory-field inventory-field-wide"><span>Name</span><input className="form-input" value={name} onChange={e => setName(e.target.value)} required maxLength={160} /></label>
         <label className="inventory-field"><span>Category</span><select className="form-select" value={subcategory} onChange={e => setSubcategory(e.target.value as InventorySubcategory)}>{INVENTORY_SUBCATEGORY_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
         <label className="inventory-field"><span>Tracking</span><select className="form-select" value={trackingMode} onChange={e => setTrackingMode(e.target.value as InventoryTrackingMode)}>{TRACKING_OPTIONS.map(value => <option key={value} value={value}>{value}</option>)}</select></label>
         <label className="inventory-field"><span>Quantity</span><input className="form-input" inputMode="decimal" type="number" min="0" step="any" value={quantity} onChange={e => setQuantity(e.target.value)} required /></label>
@@ -393,7 +392,7 @@ function NeedEditor({
   return (
     <InventoryModal title={need ? 'Edit need' : 'Need more'} onClose={onClose}>
       <form className="inventory-form" onSubmit={submit}>
-        <label className="inventory-field inventory-field-wide"><span>Name</span><input autoFocus className="form-input" value={name} onChange={e => setName(e.target.value)} required maxLength={160} /></label>
+        <label className="inventory-field inventory-field-wide"><span>Name</span><input className="form-input" value={name} onChange={e => setName(e.target.value)} required maxLength={160} /></label>
         <label className="inventory-field"><span>Category</span><select className="form-select" value={subcategory} onChange={e => setSubcategory(e.target.value as InventorySubcategory)}>{INVENTORY_SUBCATEGORY_OPTIONS.map(option => <option key={option.value} value={option.value}>{option.label}</option>)}</select></label>
         <label className="inventory-field"><span>Required quantity</span><input className="form-input" type="number" min="0" step="any" value={quantity} onChange={e => setQuantity(e.target.value)} required /></label>
         <label className="inventory-field"><span>Unit</span><input className="form-input" value={unit} onChange={e => setUnit(e.target.value)} required maxLength={32} /></label>
@@ -455,7 +454,7 @@ function PasteReview({ projectCatalogKey, onClose }: { projectCatalogKey?: strin
       {candidates.length === 0 ? (
         <div className="inventory-paste-start">
           <p>Paste one item per line. Sabah One will propose fields; nothing is saved until you review and select it.</p>
-          <textarea autoFocus className="form-input" rows={10} value={input} onChange={e => setInput(e.target.value)} placeholder={'2x digital calipers\nM3 heat-set inserts x 100\nBambu Lab P1S'} />
+          <textarea className="form-input" rows={10} value={input} onChange={e => setInput(e.target.value)} placeholder={'2x digital calipers\nM3 heat-set inserts x 100\nBambu Lab P1S'} />
           {error && <div className="inventory-error" role="alert">{error}</div>}
           <div className="inventory-modal-actions"><button className="btn btn-secondary" type="button" onClick={onClose}>Cancel</button><button className="btn btn-primary" type="button" onClick={review}>Review candidates</button></div>
         </div>
