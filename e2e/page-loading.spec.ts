@@ -128,7 +128,7 @@ for (const width of [390, 768, 1440]) {
       await expect(page.getByRole('status', { name: 'Loading Move', exact: true })).toBeVisible();
       await expect(page.getByText('Loading tasks…', { exact: true })).toBeVisible();
       await expect(page.locator('.nc-momentum-grid button')).toHaveCount(0);
-      await expect(page.getByText('No tasks due today')).toHaveCount(0);
+      await expect(page.getByText('No open tasks')).toHaveCount(0);
       await expect(page.getByRole('button', { name: 'Open tasks', exact: true })).toBeEnabled();
       // A slow history read must not hide the independently confirmed timetable.
       await expect(page.getByRole('region', { name: 'Prayer', exact: true })).toContainText('13:00');
@@ -146,7 +146,7 @@ for (const width of [390, 768, 1440]) {
       await page.screenshot({ path: testInfo.outputPath(`dashboard-sections-pending-${width}.png`) });
 
       release.tasks();
-      await expect(page.getByText('No tasks due today')).toBeVisible();
+      await expect(page.getByText('No open tasks')).toBeVisible();
       // Tasks are ready while the Learn/Move and Progress reads remain indefinitely held.
       await expect(page.getByRole('status', { name: 'Loading Learn', exact: true })).toBeVisible();
       release.momentum();
