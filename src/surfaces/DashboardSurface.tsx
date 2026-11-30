@@ -10,12 +10,13 @@ import { useAiUpdates } from '../hooks/useAiUpdates';
 import { useSharedPageReady } from '../store/PageReadinessGate';
 import { useTaskContext } from '../store/contexts/TaskContext';
 import { buildTaskFromForm, createTaskForm } from '../services/taskModel';
+import type { TaskSubtask } from '../types/domain';
 
 type HomeTab = 'night-compass' | 'ai-updates';
 
 export default function DashboardSurface() {
   const prayerActionsReady = useSharedPageReady();
-  const { saveNewTask } = useTaskContext();
+  const { saveTaskDraft } = useTaskContext();
   const feed = useAiUpdates();
   const [tab, setTab] = useState<HomeTab>('night-compass');
   const [taskDraftId, setTaskDraftId] = useState<string | null>(null);
@@ -24,10 +25,10 @@ export default function DashboardSurface() {
   const aiUpdatesTab = useRef<HTMLButtonElement>(null);
   const { latestRelease } = feed;
 
-  async function saveQuickTask(title: string) {
+  async function saveQuickTask(title: string, subtasks: TaskSubtask[]) {
     const form = createTaskForm({ category: 'task', dueDate: '', goalTag: '', projectId: '' });
-    const task = buildTaskFromForm({ ...form, title }, null, []);
-    if (taskDraftId && task) await saveNewTask(taskDraftId, task);
+    const task = buildTaskFromForm({ ...form, title, subtasks }, null, []);
+    if (taskDraftId && task) await saveTaskDraft(taskDraftId, task);
   }
 
   function selectTab(next: HomeTab) {

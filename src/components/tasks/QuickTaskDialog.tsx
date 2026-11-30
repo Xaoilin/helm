@@ -1,6 +1,9 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { useDialog } from '../../hooks/useDialog';
+import { canSaveTaskForm } from '../../services/taskModel';
+import type { Task, TaskSubtask } from '../../types/domain';
+import TaskSubtasksEditor from './TaskSubtasksEditor';
 import './quick-task-dialog.css';
 
 interface SpeechResult extends ArrayLike<{ transcript: string }> {
@@ -25,7 +28,8 @@ interface SpeechWindow extends Window {
 }
 
 interface QuickTaskDialogProps {
-  onSave: (title: string) => Promise<void>;
+  editingTask?: Pick<Task, 'title' | 'subtasks'>;
+  onSave: (title: string, subtasks: TaskSubtask[]) => Promise<void>;
   onClose: () => void;
 }
 
@@ -35,17 +39,19 @@ const DICTATION_TIMEOUT_MS = 20_000;
 const DICTATION_FINISH_TIMEOUT_MS = 3_000;
 const KEYBOARD_FALLBACK = 'Use your keyboard microphone or type the title.';
 
-export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProps) {
+export default function QuickTaskDialog({ editingTask, onSave, onClose }: QuickTaskDialogProps) {
   const headingId = useId();
   const titleId = useId();
   const titleInput = useRef<HTMLInputElement>(null);
   const recognition = useRef<TitleRecognition | null>(null);
   const recognitionTimeout = useRef<number | undefined>(undefined);
-  const [title, setTitle] = useState('');
+  const [title, setTitle] = useState(editingTask?.title ?? '');
+  const [subtasks, setSubtasks] = useState<TaskSubtask[]>(editingTask?.subtasks ?? []);
   const [saving, setSaving] = useState(false);
   const [saveError, setSaveError] = useState('');
   const [dictation, setDictation] = useState<Dictation>('idle');
   const [dictationHint, setDictationHint] = useState('');
+  const canSave = canSaveTaskForm({ category: 'task', title, subtasks });
   const { dialogRef, requestClose } = useDialog({ open: true, onClose, busy: saving });
 
   const abortDictation = useCallback(() => {
@@ -149,18 +155,17 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
 
   async function save(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    const trimmedTitle = title.trim();
-    if (!trimmedTitle || saving || recognition.current) return;
+    if (!canSave || saving || recognition.current) return;
 
     setSaving(true);
     setSaveError('');
     setDictationHint('');
     try {
-      await onSave(trimmedTitle);
+      await onSave(title.trim(), subtasks.map(child => ({ ...child, title: child.title.trim() })));
     } catch (failure) {
       setSaveError(failure instanceof Error && failure.message
         ? failure.message
-        : 'Could not create the task. Try again.');
+        : 'Could not save the task. Try again.');
       setSaving(false);
       return;
     }
@@ -171,6 +176,7 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
   const dictationStatus = dictation === 'listening' ? 'Listening…'
     : dictation === 'finishing' ? 'Finishing dictation…' : dictationHint;
   const microphoneLabel = dictationActive ? 'Stop dictation' : 'Dictate task title';
+  const heading = editingTask ? 'Edit task' : 'Create task';
 
   return (
     <div className="modal-overlay quick-task-overlay" onClick={requestClose}>
@@ -183,7 +189,7 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
         tabIndex={-1}
         onClick={event => event.stopPropagation()}
       >
-        <h2 id={headingId}>Create task</h2>
+        <h2 id={headingId}>{heading}</h2>
         <form onSubmit={save}>
           <label className="quick-task-label" htmlFor={titleId}>Task title</label>
           <div className="quick-task-title-row">
@@ -219,11 +225,12 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
             </button>
           </div>
           {dictationStatus && <p className="quick-task-status" role="status">{dictationStatus}</p>}
+          <TaskSubtasksEditor subtasks={subtasks} onChange={setSubtasks} disabled={saving} />
           {saveError && <p className="quick-task-status quick-task-error" role="alert">{saveError}</p>}
           <div className="quick-task-actions">
             <button type="button" className="btn btn-secondary" disabled={saving} onClick={requestClose}>Cancel</button>
-            <button type="submit" className="btn btn-primary" disabled={!title.trim() || saving || dictationActive}>
-              {saving ? 'Creating…' : 'Create task'}
+            <button type="submit" className="btn btn-primary" disabled={!canSave || saving || dictationActive}>
+              {saving ? (editingTask ? 'Saving…' : 'Creating…') : (editingTask ? 'Save changes' : 'Create task')}
             </button>
           </div>
         </form>

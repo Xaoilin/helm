@@ -1,10 +1,11 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { getTaskAppDate, getTaskDueStatus } from '../../services/taskModel';
 import { useShell } from '../../store/ShellContext';
 import { useSettingsContext } from '../../store/contexts/SettingsContext';
 import { useTaskContext } from '../../store/contexts/TaskContext';
-import type { Task } from '../../types/domain';
+import type { Task, TaskSubtask } from '../../types/domain';
 import { formatShortDate } from '../tasks/taskLabels';
+import QuickTaskDialog from '../tasks/QuickTaskDialog';
 
 const PRIORITY_ORDER = { high: 0, medium: 1, low: 2 } as const;
 
@@ -29,11 +30,17 @@ function TaskDueDate({ task, appDate }: { task: Task; appDate: string }) {
 export default function DashboardTasksCard({ now }: { now: Date }) {
   const shell = useShell();
   const { appTimeZone } = useSettingsContext();
-  const { tasks, loaded, error, reload } = useTaskContext();
+  const { tasks, loaded, error, reload, saveTaskDraft } = useTaskContext();
+  const [editingTask, setEditingTask] = useState<Task | null>(null);
   const appDate = getTaskAppDate(now, appTimeZone.effectiveTimeZone);
   const openTasks = useMemo(() => tasks
     .filter(task => task.category === 'task' && !task.completed)
     .sort(compareTasks), [tasks]);
+
+  async function saveTaskEdit(title: string, subtasks: TaskSubtask[]) {
+    if (!editingTask) return;
+    await saveTaskDraft(editingTask.id, { ...editingTask, title, subtasks }, editingTask.updatedAt);
+  }
 
   return (
     <section className="nc-tasks-card" aria-labelledby="nc-tasks-title" aria-busy={!loaded}>
@@ -62,8 +69,30 @@ export default function DashboardTasksCard({ now }: { now: Date }) {
         <ul className="nc-task-list" role="list">
           {openTasks.map(task => (
             <li key={task.id}>
-              <span>{task.title}</span>
-              <TaskDueDate task={task} appDate={appDate} />
+              <div className="nc-task-row">
+                <span>{task.title}</span>
+                <TaskDueDate task={task} appDate={appDate} />
+                <button
+                  type="button"
+                  className="nc-secondary-action nc-task-edit"
+                  aria-label={`Edit "${task.title}"`}
+                  aria-haspopup="dialog"
+                  onClick={() => setEditingTask(task)}
+                >
+                  Edit
+                </button>
+              </div>
+              {Boolean(task.subtasks?.length) && (
+                <ul className="nc-child-task-list" aria-label={`Child tasks for ${task.title}`} role="list">
+                  {task.subtasks?.map(child => (
+                    <li key={child.id} data-completed={child.completed}>
+                      <span className="nc-child-task-mark" aria-hidden="true">{child.completed && '✓'}</span>
+                      <span className="sr-only">{child.completed ? 'Completed' : 'Incomplete'}</span>
+                      <span className="nc-child-task-title">{child.title}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </li>
           ))}
         </ul>
@@ -73,6 +102,9 @@ export default function DashboardTasksCard({ now }: { now: Date }) {
           {error}{' '}
           <button type="button" className="nc-text-action" onClick={() => void reload()}>Retry tasks</button>
         </p>
+      )}
+      {editingTask && (
+        <QuickTaskDialog editingTask={editingTask} onSave={saveTaskEdit} onClose={() => setEditingTask(null)} />
       )}
     </section>
   );
