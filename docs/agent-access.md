@@ -70,6 +70,13 @@ uses the same revision-checked service save. No new account scope or bank action
 is introduced. Shared contracts and authenticated synthetic acceptance cover
 round-trip persistence; production acceptance requires the matching service release.
 
+## Home tasks
+
+Home lists and creates regular tasks through the signed-in planner service.
+Dictation fills the title field and saving still requires the user's action.
+Task MCP is unpublished, which blocks external-agent acceptance for listing or
+creating these tasks. The browser tests use synthetic planner fixtures.
+
 ## Combined prayer completion
 
 Asr completion from Dhuhr and Isha completion from Maghrib use the existing

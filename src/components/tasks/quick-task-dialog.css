@@ -1,0 +1,92 @@
+.modal-overlay.quick-task-overlay {
+  padding: 16px;
+}
+
+.modal.quick-task-dialog {
+  box-sizing: border-box;
+  width: min(100%, 420px);
+  min-width: 0;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.quick-task-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--mc-muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.quick-task-title-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.quick-task-title-row .form-input {
+  min-height: 44px;
+  font-size: max(16px, 1rem);
+}
+
+.quick-task-title-row .quick-task-microphone {
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 11px;
+  color: var(--mc-text);
+}
+
+.quick-task-microphone[data-dictating='true'] {
+  background: color-mix(in srgb, var(--mc-indigo) 22%, var(--mc-panel-raised));
+  border-color: var(--mc-indigo);
+  color: var(--mc-strong);
+}
+
+.quick-task-status {
+  margin: 9px 0 0;
+  color: var(--mc-muted);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.quick-task-error {
+  color: var(--mc-danger);
+}
+
+.quick-task-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.quick-task-actions .btn {
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: 15px;
+  font-size: 0.875rem;
+}
+
+.quick-task-dialog button:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--mc-indigo) 55%, var(--mc-strong));
+  outline-offset: 2px;
+}
+
+.quick-task-dialog button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+@media (max-width: 760px) {
+  .modal-overlay.quick-task-overlay {
+    align-items: flex-start;
+    padding-top: max(env(safe-area-inset-top, 0px), min(12vh, 48px));
+  }
+
+  .modal.quick-task-dialog {
+    padding: 18px;
+    max-height: calc(100dvh - 64px);
+  }
+}

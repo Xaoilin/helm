@@ -5219,8 +5219,6 @@ textarea.form-input {
 
 .nc-prayer-heading,
 .nc-momentum-heading,
-.nc-tasks-card,
-.nc-tasks-copy,
 .nc-progress-row,
 .nc-reset-row {
   display: flex;
@@ -5663,7 +5661,7 @@ textarea.form-input {
 }
 
 .nc-momentum-heading p,
-.nc-tasks-card p {
+.nc-tasks-copy p {
   margin: 2px 0 0;
   color: var(--nc-text-muted);
   font-size: 13px;
@@ -6044,34 +6042,59 @@ textarea.form-input {
 }
 
 .nc-tasks-card {
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 76px;
+  display: grid;
+  gap: 12px;
   padding: 16px;
   border-radius: 14px;
 }
 
+.nc-tasks-header,
 .nc-tasks-copy {
-  flex: 1;
+  display: flex;
+  align-items: center;
   gap: 12px;
-  min-width: 0;
 }
+
+.nc-tasks-header {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.nc-tasks-copy { min-width: 0; }
 
 .nc-task-icon {
   color: #86aefc;
   font-size: 22px;
 }
 
-.nc-task-preview {
-  flex: 1;
-  min-width: 0;
-  margin-left: 12px;
-  overflow: hidden;
-  color: #cbd5e2;
-  font-size: 12px;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+.nc-task-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
+
+.nc-task-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  padding: 9px 0;
+  border-top: 1px solid var(--nc-border);
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.nc-task-list li:last-child { padding-bottom: 0; }
+.nc-task-list li > span { flex: 1 1 12ch; }
+
+.nc-task-list time {
+  color: var(--nc-text-muted);
+  font-size: 12px;
+}
+
+.nc-task-list time[data-status="overdue"] { color: #f5a4a4; }
+.nc-task-list time[data-status="today"] { color: var(--nc-moon-gold); }
 
 .nc-dashboard :is(button, select):focus-visible {
   outline: 2px solid var(--nc-focus);
@@ -6121,9 +6144,6 @@ textarea.form-input {
   .nc-level-summary { max-width: 100px; white-space: normal; text-align: right; }
   .nc-path-label { grid-template-columns: 1fr; gap: 6px; }
   .nc-progress-row { align-items: flex-end; }
-  .nc-tasks-card { align-items: stretch; flex-direction: column; }
-  .nc-task-preview { margin-left: 0; }
-  .nc-secondary-action { width: 100%; }
 }
 
 @media (max-width: 360px) {

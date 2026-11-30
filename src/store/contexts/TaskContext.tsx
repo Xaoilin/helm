@@ -30,6 +30,8 @@ export interface TaskContextValue {
   error: string | null;
   reload: () => Promise<void>;
   addTask: (task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>) => string;
+  /** Saves a draft and publishes the confirmed task. Reuse the draft ID on retry. */
+  saveNewTask: (id: string, task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>) => Promise<Task>;
   /** Saves a task's details; `completed` true or false completes or reopens it. */
   updateTask: (id: string, updates: Partial<Task>) => void;
   /** Completes a task; resolves with what it earned (null when nothing, or when it was not saved). */
@@ -104,16 +106,21 @@ export function TaskProvider({ children }: { children: ReactNode }) {
     reopenTaskOnService(id).then(applyTask, reportFailure);
   }, [applyTask, reportFailure]);
 
+  const saveNewTask = useCallback(async (id: string, task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>) => {
+    const saved = await saveTask(id, taskDetails(task));
+    applyTask(saved);
+    return saved;
+  }, [applyTask]);
+
   const addTask = useCallback((task: Omit<Task, 'id' | 'createdAt' | 'updatedAt'>): string => {
     const id = uuid();
     const now = new Date().toISOString();
     applyTask({ ...task, id, completed: false, completedAt: undefined, createdAt: now, updatedAt: now });
-    saveTask(id, taskDetails(task)).then(saved => {
-      applyTask(saved);
+    saveNewTask(id, task).then(saved => {
       if (task.completed && saved.category !== 'prayer') void completeTask(id);
     }, reportFailure);
     return id;
-  }, [applyTask, completeTask, reportFailure]);
+  }, [applyTask, completeTask, reportFailure, saveNewTask]);
 
   const updateTask = useCallback((id: string, updates: Partial<Task>) => {
     const current = tasksRef.current.find(task => task.id === id);
@@ -151,9 +158,9 @@ export function TaskProvider({ children }: { children: ReactNode }) {
   }, [applyTask]);
 
   const value = useMemo<TaskContextValue>(() => ({
-    tasks, loaded, error, reload, addTask, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
+    tasks, loaded, error, reload, addTask, saveNewTask, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
     applyTasks: publish, applyTask, showPrayerHabit,
-  }), [tasks, loaded, error, reload, addTask, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
+  }), [tasks, loaded, error, reload, addTask, saveNewTask, updateTask, completeTask, reopenTask, removeTask, unlinkProject,
     publish, applyTask, showPrayerHabit]);
 
   return <TaskCtx.Provider value={value}>{children}</TaskCtx.Provider>;
