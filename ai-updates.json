@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T18:45:46Z",
+  "updatedAt": "2026-11-30T19:15:50Z",
   "stories": [
     {
       "id": "e392661cfcef10551344",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "summary": "130 comments on Hacker News.",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "summary": "137 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -15,17 +15,30 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 390,
-          "comments": 130,
-          "observedAt": "2026-11-30T18:45:46Z"
+          "points": 399,
+          "comments": 137,
+          "observedAt": "2026-11-30T19:15:50Z"
         }
       ],
       "featured": false
     },
     {
+      "id": "d630639f870089f46881",
+      "title": "Claude Platform: Claude Sonnet 4.5 retirement",
+      "summary": "We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API. All requests to this model on the Claude…",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "184 comments on Hacker News.",
+      "summary": "185 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -37,9 +50,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 495,
-          "comments": 184,
-          "observedAt": "2026-11-30T18:45:46Z"
+          "points": 497,
+          "comments": 185,
+          "observedAt": "2026-11-30T19:15:50Z"
         }
       ],
       "featured": false
@@ -306,7 +319,7 @@
     {
       "id": "02e27935986cfcf8fbc2",
       "title": "LLM agents work for their parent companies, not for you",
-      "summary": "415 comments on Hacker News.",
+      "summary": "416 comments on Hacker News.",
       "publishedAt": "2026-11-24T12:40:15Z",
       "category": "research",
       "source": {
@@ -318,8 +331,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50627340",
           "points": 1034,
-          "comments": 415,
-          "observedAt": "2026-11-30T14:19:12Z"
+          "comments": 416,
+          "observedAt": "2026-11-30T19:15:50Z"
         }
       ],
       "featured": false
@@ -492,19 +505,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-connector-sign-in-counts"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "fe1b8e03ed397524edf4",
-      "title": "Codex app",
-      "summary": "Open a CSV file to preview it as a table. Select **View source** to edit it in the same tab. - When…",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#codex-2026-11-23-app"
       },
       "discussions": [],
       "featured": false
