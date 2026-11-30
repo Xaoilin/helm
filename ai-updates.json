@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T08:45:52Z",
+  "updatedAt": "2026-11-30T09:22:53Z",
   "stories": [
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "139 comments on Hacker News.",
+      "summary": "144 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -16,9 +16,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 336,
-          "comments": 139,
-          "observedAt": "2026-11-30T08:45:52Z"
+          "points": 352,
+          "comments": 144,
+          "observedAt": "2026-11-30T09:22:53Z"
         }
       ],
       "featured": false
@@ -37,9 +37,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676752",
-          "points": 320,
+          "points": 321,
           "comments": 98,
-          "observedAt": "2026-11-30T05:45:27Z"
+          "observedAt": "2026-11-30T09:22:53Z"
         }
       ],
       "featured": false
@@ -102,7 +102,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "365 comments on Hacker News.",
+      "summary": "366 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -114,8 +114,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 463,
-          "comments": 365,
-          "observedAt": "2026-11-30T06:35:52Z"
+          "comments": 366,
+          "observedAt": "2026-11-30T09:22:53Z"
         }
       ],
       "featured": false
