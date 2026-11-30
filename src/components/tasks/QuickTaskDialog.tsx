@@ -46,7 +46,7 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
   const [saveError, setSaveError] = useState('');
   const [dictation, setDictation] = useState<Dictation>('idle');
   const [dictationHint, setDictationHint] = useState('');
-  const { dialogRef, requestClose } = useDialog<HTMLFormElement>({ open: true, onClose, busy: saving });
+  const { dialogRef, requestClose } = useDialog({ open: true, onClose, busy: saving });
 
   const abortDictation = useCallback(() => {
     window.clearTimeout(recognitionTimeout.current);
@@ -174,7 +174,7 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
 
   return (
     <div className="modal-overlay quick-task-overlay" onClick={requestClose}>
-      <form
+      <div
         ref={dialogRef}
         className="modal quick-task-dialog"
         role="dialog"
@@ -182,51 +182,52 @@ export default function QuickTaskDialog({ onSave, onClose }: QuickTaskDialogProp
         aria-labelledby={headingId}
         tabIndex={-1}
         onClick={event => event.stopPropagation()}
-        onSubmit={save}
       >
         <h2 id={headingId}>Create task</h2>
-        <label className="quick-task-label" htmlFor={titleId}>Task title</label>
-        <div className="quick-task-title-row">
-          <input
-            ref={titleInput}
-            id={titleId}
-            className="form-input"
-            type="text"
-            value={title}
-            readOnly={saving}
-            enterKeyHint="done"
-            onChange={event => updateTitle(event.target.value)}
-          />
-          <button
-            className="btn-icon quick-task-microphone"
-            type="button"
-            aria-label={microphoneLabel}
-            title={microphoneLabel}
-            data-dictating={dictationActive}
-            disabled={saving || dictation === 'finishing'}
-            onClick={toggleDictation}
-          >
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              {dictationActive ? (
-                <rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none" />
-              ) : (
-                <>
-                  <rect x="9" y="3" width="6" height="12" rx="3" />
-                  <path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6" />
-                </>
-              )}
-            </svg>
-          </button>
-        </div>
-        {dictationStatus && <p className="quick-task-status" role="status">{dictationStatus}</p>}
-        {saveError && <p className="quick-task-status quick-task-error" role="alert">{saveError}</p>}
-        <div className="quick-task-actions">
-          <button type="button" className="btn btn-secondary" disabled={saving} onClick={requestClose}>Cancel</button>
-          <button type="submit" className="btn btn-primary" disabled={!title.trim() || saving || dictationActive}>
-            {saving ? 'Creating…' : 'Create task'}
-          </button>
-        </div>
-      </form>
+        <form onSubmit={save}>
+          <label className="quick-task-label" htmlFor={titleId}>Task title</label>
+          <div className="quick-task-title-row">
+            <input
+              ref={titleInput}
+              id={titleId}
+              className="form-input"
+              type="text"
+              value={title}
+              readOnly={saving}
+              enterKeyHint="done"
+              onChange={event => updateTitle(event.target.value)}
+            />
+            <button
+              className="btn-icon quick-task-microphone"
+              type="button"
+              aria-label={microphoneLabel}
+              title={microphoneLabel}
+              data-dictating={dictationActive}
+              disabled={saving || dictation === 'finishing'}
+              onClick={toggleDictation}
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                {dictationActive ? (
+                  <rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none" />
+                ) : (
+                  <>
+                    <rect x="9" y="3" width="6" height="12" rx="3" />
+                    <path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6" />
+                  </>
+                )}
+              </svg>
+            </button>
+          </div>
+          {dictationStatus && <p className="quick-task-status" role="status">{dictationStatus}</p>}
+          {saveError && <p className="quick-task-status quick-task-error" role="alert">{saveError}</p>}
+          <div className="quick-task-actions">
+            <button type="button" className="btn btn-secondary" disabled={saving} onClick={requestClose}>Cancel</button>
+            <button type="submit" className="btn btn-primary" disabled={!title.trim() || saving || dictationActive}>
+              {saving ? 'Creating…' : 'Create task'}
+            </button>
+          </div>
+        </form>
+      </div>
     </div>
   );
 }
