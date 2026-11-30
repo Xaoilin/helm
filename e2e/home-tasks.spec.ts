@@ -183,6 +183,35 @@ test('editing a stale task keeps the child draft and preserves the newer planner
   expect(stored.subtasks).toBeUndefined();
 });
 
+test('Add Task on the Tasks page uses the shared quick create form', async ({ page, scenario }, testInfo) => {
+  const control = await scenario({ initialSurface: 'tasks', now: TEST_NOW_ISO });
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto('/');
+  const tasks = page.getByRole('main', { name: 'tasks surface' });
+  await tasks.getByRole('button', { name: '+ Add Task', exact: true }).click();
+  const dialog = page.getByRole('dialog', { name: 'Create task', exact: true });
+  const title = dialog.getByRole('textbox', { name: 'Task title' });
+  await expect(title).toBeFocused();
+  await expect(dialog.locator('input, textarea, select')).toHaveCount(1);
+  await expect(dialog.getByRole('button', { name: 'Dictate task title' })).toBeVisible();
+  await page.screenshot({ path: testInfo.outputPath('tasks-quick-create-320.png') });
+
+  await title.fill('Prepare for a day out');
+  await dialog.getByRole('button', { name: 'Add child' }).click();
+  const child = dialog.getByRole('textbox', { name: 'Child 1 title' });
+  await child.fill('Pack a water bottle');
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.screenshot({ path: testInfo.outputPath('tasks-quick-create-1440.png') });
+  await dialog.getByRole('button', { name: 'Create task', exact: true }).click();
+  await expect(dialog).toHaveCount(0);
+  await expect(tasks.getByRole('checkbox', { name: 'Mark "Prepare for a day out" as complete' })).toBeVisible();
+  expect(control.services.planner.tasks.find(task => task.title === 'Prepare for a day out')).toMatchObject({
+    category: 'task', dueDate: '2026-08-29', subtasks: [{ title: 'Pack a water bottle', completed: false }],
+  });
+  await expect(tasks.getByRole('button', { name: '+ Daily Habit', exact: true })).toBeVisible();
+  await expect(tasks.getByRole('button', { name: '+ Prayer Task', exact: true })).toBeVisible();
+});
+
 test('the microphone fills the editable title and falls back to keyboard dictation', async ({ page, scenario }) => {
   await scenario({ now: TEST_NOW_ISO });
   await page.setViewportSize({ width: 390, height: 844 });
