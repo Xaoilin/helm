@@ -331,7 +331,7 @@ export default function TasksSurface() {
                 <div className="empty-icon" style={{ fontSize: 36 }}>&#9745;</div>
                 <h3>Nothing for today</h3>
                 <p>Add an Islamic prayer task, a daily habit, or a task with today's due date to see it here.</p>
-                <div className="actions-row" style={{ gap: 8, flexWrap: 'wrap' }}>
+                <div className="actions-row" style={{ gap: 8, flexWrap: 'wrap', justifyContent: 'center' }}>
                   {routineAddActions}
                   <button className="btn btn-primary" aria-haspopup="dialog" onClick={() => openAdd('task')}>+ Task</button>
                 </div>
