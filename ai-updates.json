@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T08:24:56Z",
+  "updatedAt": "2026-11-30T08:45:52Z",
   "stories": [
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "136 comments on Hacker News.",
+      "summary": "139 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -16,9 +16,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 329,
-          "comments": 136,
-          "observedAt": "2026-11-30T08:24:56Z"
+          "points": 336,
+          "comments": 139,
+          "observedAt": "2026-11-30T08:45:52Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "392 comments on Hacker News.",
+      "summary": "393 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -59,8 +59,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
           "points": 990,
-          "comments": 392,
-          "observedAt": "2026-11-30T08:24:56Z"
+          "comments": 393,
+          "observedAt": "2026-11-30T08:45:52Z"
         }
       ],
       "featured": false
@@ -134,9 +134,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50657265",
-          "points": 446,
+          "points": 447,
           "comments": 110,
-          "observedAt": "2026-11-29T06:24:26Z"
+          "observedAt": "2026-11-30T08:45:52Z"
         }
       ],
       "featured": false
