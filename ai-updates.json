@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T18:21:39Z",
+  "updatedAt": "2026-11-30T18:45:46Z",
   "stories": [
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "summary": "125 comments on Hacker News.",
+      "summary": "130 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 377,
-          "comments": 125,
-          "observedAt": "2026-11-30T18:21:39Z"
+          "points": 390,
+          "comments": 130,
+          "observedAt": "2026-11-30T18:45:46Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "183 comments on Hacker News.",
+      "summary": "184 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 491,
-          "comments": 183,
-          "observedAt": "2026-11-30T18:21:39Z"
+          "points": 495,
+          "comments": 184,
+          "observedAt": "2026-11-30T18:45:46Z"
         }
       ],
       "featured": false
