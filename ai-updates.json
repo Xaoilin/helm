@@ -1,10 +1,31 @@
 {
-  "updatedAt": "2026-11-30T16:45:30Z",
+  "updatedAt": "2026-11-30T17:16:22Z",
   "stories": [
+    {
+      "id": "e392661cfcef10551344",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "summary": "107 comments on Hacker News.",
+      "publishedAt": "2026-11-30T13:00:19Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://weights-as-code.pages.dev/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50699217",
+          "points": 331,
+          "comments": 107,
+          "observedAt": "2026-11-30T17:16:22Z"
+        }
+      ],
+      "featured": false
+    },
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "173 comments on Hacker News.",
+      "summary": "176 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -16,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 474,
-          "comments": 173,
-          "observedAt": "2026-11-30T16:45:30Z"
+          "points": 479,
+          "comments": 176,
+          "observedAt": "2026-11-30T17:16:22Z"
         }
       ],
       "featured": false
@@ -89,7 +110,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "366 comments on Hacker News.",
+      "summary": "367 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -101,8 +122,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 464,
-          "comments": 366,
-          "observedAt": "2026-11-30T15:44:53Z"
+          "comments": 367,
+          "observedAt": "2026-11-30T17:16:22Z"
         }
       ],
       "featured": false
@@ -486,27 +507,6 @@
         "url": "https://developers.openai.com/codex/changelog/#codex-2026-11-23-app"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "c75d02646488f49475fa",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "summary": "319 comments on Hacker News.",
-      "publishedAt": "2026-11-22T21:01:16Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50603845",
-          "points": 782,
-          "comments": 319,
-          "observedAt": "2026-11-27T23:45:09Z"
-        }
-      ],
       "featured": false
     }
   ]
