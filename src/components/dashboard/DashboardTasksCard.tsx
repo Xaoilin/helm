@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import { getTaskAppDate, getTaskDueStatus } from '../../services/taskModel';
+import { createPortal } from 'react-dom';
+import { areTaskSubtasksEqual, getTaskAppDate, getTaskDueStatus } from '../../services/taskModel';
 import { useShell } from '../../store/ShellContext';
 import { useSettingsContext } from '../../store/contexts/SettingsContext';
 import { useTaskContext } from '../../store/contexts/TaskContext';
@@ -39,7 +40,9 @@ export default function DashboardTasksCard({ now }: { now: Date }) {
 
   async function saveTaskEdit(title: string, subtasks: TaskSubtask[]) {
     if (!editingTask) return;
-    await saveTaskDraft(editingTask.id, { ...editingTask, title, subtasks }, editingTask.updatedAt);
+    const subtasksChanged = !areTaskSubtasksEqual(editingTask.subtasks ?? [], subtasks);
+    await saveTaskDraft(editingTask.id, { ...editingTask, title, subtasks: subtasksChanged ? subtasks : undefined },
+      editingTask.updatedAt);
   }
 
   return (
@@ -103,8 +106,9 @@ export default function DashboardTasksCard({ now }: { now: Date }) {
           <button type="button" className="nc-text-action" onClick={() => void reload()}>Retry tasks</button>
         </p>
       )}
-      {editingTask && (
-        <QuickTaskDialog editingTask={editingTask} onSave={saveTaskEdit} onClose={() => setEditingTask(null)} />
+      {editingTask && createPortal(
+        <QuickTaskDialog editingTask={editingTask} onSave={saveTaskEdit} onClose={() => setEditingTask(null)} />,
+        document.body,
       )}
     </section>
   );
