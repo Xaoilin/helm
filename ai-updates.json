@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T21:16:40Z",
+  "updatedAt": "2026-11-30T21:45:36Z",
   "stories": [
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "143 comments on Hacker News.",
+      "summary": "144 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -15,11 +15,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 431,
-          "comments": 143,
-          "observedAt": "2026-11-30T21:16:40Z"
+          "points": 438,
+          "comments": 144,
+          "observedAt": "2026-11-30T21:45:36Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "67777179d913b4de496f",
+      "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
+      "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -76,9 +89,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 512,
+          "points": 513,
           "comments": 188,
-          "observedAt": "2026-11-30T21:16:40Z"
+          "observedAt": "2026-11-30T21:45:36Z"
         }
       ],
       "featured": false
@@ -107,7 +120,7 @@
     {
       "id": "82d791fb8b445f867df4",
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "396 comments on Hacker News.",
+      "summary": "397 comments on Hacker News.",
       "publishedAt": "2026-11-28T10:37:40Z",
       "category": "coding",
       "source": {
@@ -119,8 +132,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
           "points": 995,
-          "comments": 396,
-          "observedAt": "2026-11-30T17:45:03Z"
+          "comments": 397,
+          "observedAt": "2026-11-30T21:45:36Z"
         }
       ],
       "featured": false
@@ -243,7 +256,7 @@
     {
       "id": "fb8bde07edc4fdf07d67",
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "346 comments on Hacker News.",
+      "summary": "347 comments on Hacker News.",
       "publishedAt": "2026-11-25T15:16:53Z",
       "category": "models",
       "source": {
@@ -255,8 +268,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50643158",
           "points": 549,
-          "comments": 346,
-          "observedAt": "2026-11-30T14:45:45Z"
+          "comments": 347,
+          "observedAt": "2026-11-30T21:45:36Z"
         }
       ],
       "featured": false
@@ -492,19 +505,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "1f2e2ab9518bf59b4d0c",
-      "title": "Claude Platform: Analytics api web search counts",
-      "summary": "A fix is live for an undercount of web searches in the List User Activity endpoint of the Claude Enterprise Analytics API.…",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-web-search-counts"
       },
       "discussions": [],
       "featured": false
