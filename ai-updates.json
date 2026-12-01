@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:50:31Z",
+  "updatedAt": "2026-12-01T06:35:46Z",
   "stories": [
     {
       "id": "97174fffe966ea452c51",
@@ -17,7 +17,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "166 comments on Hacker News.",
+      "summary": "167 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 499,
-          "comments": 166,
-          "observedAt": "2026-12-01T05:50:31Z"
+          "points": 504,
+          "comments": 167,
+          "observedAt": "2026-12-01T06:35:46Z"
         }
       ],
       "featured": false
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 522,
+          "points": 523,
           "comments": 196,
-          "observedAt": "2026-12-01T05:50:31Z"
+          "observedAt": "2026-12-01T06:35:46Z"
         }
       ],
       "featured": false
@@ -382,9 +382,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50627340",
-          "points": 1034,
+          "points": 1035,
           "comments": 417,
-          "observedAt": "2026-11-30T20:45:45Z"
+          "observedAt": "2026-12-01T06:35:46Z"
         }
       ],
       "featured": false
