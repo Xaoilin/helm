@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:27:05Z",
+  "updatedAt": "2026-12-01T18:52:17Z",
   "stories": [
     {
       "id": "a65a484546ff728e74a1",
@@ -17,7 +17,7 @@
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "159 comments on Hacker News.",
+      "summary": "161 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -28,11 +28,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 481,
-          "comments": 159,
-          "observedAt": "2026-12-01T18:27:05Z"
+          "points": 484,
+          "comments": 161,
+          "observedAt": "2026-12-01T18:52:17Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "d7049d3cf2d16f2ca4a1",
+      "title": "Claude Platform: Claude managed agents for amazon bedrock",
+      "summary": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access.…",
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -188,7 +201,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "366 comments on Hacker News.",
+      "summary": "367 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -200,8 +213,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 466,
-          "comments": 366,
-          "observedAt": "2026-12-01T17:21:46Z"
+          "comments": 367,
+          "observedAt": "2026-12-01T18:52:17Z"
         }
       ],
       "featured": false
@@ -479,19 +492,6 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "ec5d17dea0efd7a7a171",
-      "title": "Claude Platform: Storage webhook events",
-      "summary": "We’ve added two event types to organization webhooks, which are in beta. We send external_storage.failed when a bucket that you use as…",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#storage-webhook-events"
       },
       "discussions": [],
       "featured": false
