@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T17:21:46Z",
+  "updatedAt": "2026-12-01T17:47:58Z",
   "stories": [
     {
       "id": "a65a484546ff728e74a1",
@@ -17,7 +17,7 @@
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "149 comments on Hacker News.",
+      "summary": "154 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 449,
-          "comments": 149,
-          "observedAt": "2026-12-01T17:21:46Z"
+          "points": 465,
+          "comments": 154,
+          "observedAt": "2026-12-01T17:47:58Z"
         }
       ],
       "featured": false
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 520,
+          "points": 521,
           "comments": 182,
-          "observedAt": "2026-12-01T17:21:46Z"
+          "observedAt": "2026-12-01T17:47:58Z"
         }
       ],
       "featured": false
@@ -136,9 +136,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 527,
+          "points": 529,
           "comments": 199,
-          "observedAt": "2026-12-01T16:48:29Z"
+          "observedAt": "2026-12-01T17:47:58Z"
         }
       ],
       "featured": false
@@ -178,9 +178,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 997,
+          "points": 998,
           "comments": 398,
-          "observedAt": "2026-12-01T05:24:23Z"
+          "observedAt": "2026-12-01T17:47:58Z"
         }
       ],
       "featured": false
@@ -285,32 +285,6 @@
         "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "8f6af8c44a4a1bfb5de3",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "summary": "Astra and Sol are available in Codex, ChatGPT Work and the API. OpenAI cuts Astra's API price by 20%; Sol keeps GPT‑6.1 Sol pricing.",
-      "publishedAt": "2026-11-17T17:45:00Z",
-      "category": "models",
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
-      },
-      "discussions": [
-        {
-          "label": "Reddit · r/codex",
-          "url": "https://www.reddit.com/r/codex/comments/1xyqxe7/gpt_62_sol_astra_just_appeared_in_codex/",
-          "preview": "One reader saw both GPT‑6.2 models after restarting Codex. Replies compare where Astra or Sol appeared first during the rollout.",
-          "points": 233,
-          "observedAt": "2026-11-17T19:42:52Z"
-        },
-        {
-          "label": "X · @OpenAI",
-          "url": "https://x.com/OpenAI/status/2122750124543926515",
-          "preview": "OpenAI frames the launch around efficiency and performance on real work, and shares a launch video."
-        }
-      ],
       "featured": false
     },
     {
@@ -505,6 +479,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "ec5d17dea0efd7a7a171",
+      "title": "Claude Platform: Storage webhook events",
+      "summary": "We’ve added two event types to organization webhooks, which are in beta. We send external_storage.failed when a bucket that you use as…",
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#storage-webhook-events"
       },
       "discussions": [],
       "featured": false
