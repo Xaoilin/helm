@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T05:24:23Z",
+  "updatedAt": "2026-12-01T05:50:31Z",
   "stories": [
     {
       "id": "97174fffe966ea452c51",
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 497,
+          "points": 499,
           "comments": 166,
-          "observedAt": "2026-12-01T05:24:23Z"
+          "observedAt": "2026-12-01T05:50:31Z"
         }
       ],
       "featured": false
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 521,
+          "points": 522,
           "comments": 196,
-          "observedAt": "2026-12-01T05:24:23Z"
+          "observedAt": "2026-12-01T05:50:31Z"
         }
       ],
       "featured": false
