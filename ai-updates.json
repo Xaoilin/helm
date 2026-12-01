@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T15:22:06Z",
+  "updatedAt": "2026-12-01T15:48:39Z",
   "stories": [
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "131 comments on Hacker News.",
+      "summary": "138 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 373,
-          "comments": 131,
-          "observedAt": "2026-12-01T15:22:06Z"
+          "points": 400,
+          "comments": 138,
+          "observedAt": "2026-12-01T15:48:39Z"
         }
       ],
       "featured": false
@@ -38,7 +38,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "176 comments on Hacker News.",
+      "summary": "178 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -50,8 +50,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
           "points": 517,
-          "comments": 176,
-          "observedAt": "2026-12-01T15:22:06Z"
+          "comments": 178,
+          "observedAt": "2026-12-01T15:48:39Z"
         }
       ],
       "featured": false
@@ -123,9 +123,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 525,
+          "points": 526,
           "comments": 199,
-          "observedAt": "2026-12-01T15:22:06Z"
+          "observedAt": "2026-12-01T15:48:39Z"
         }
       ],
       "featured": false
