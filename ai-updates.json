@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-01T12:54:51Z",
+  "updatedAt": "2026-12-01T14:22:03Z",
   "stories": [
+    {
+      "id": "57999e94e6d9508dab49",
+      "title": "Hetzner Inference API",
+      "summary": "118 comments on Hacker News.",
+      "publishedAt": "2026-12-01T08:51:47Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.hetzner.com/ai/inference-api/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50712416",
+          "points": 332,
+          "comments": 118,
+          "observedAt": "2026-12-01T14:22:03Z"
+        }
+      ],
+      "featured": false
+    },
     {
       "id": "97174fffe966ea452c51",
       "title": "Claude Code v2.1.333",
@@ -17,7 +38,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "174 comments on Hacker News.",
+      "summary": "175 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -29,8 +50,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
           "points": 515,
-          "comments": 174,
-          "observedAt": "2026-12-01T12:54:51Z"
+          "comments": 175,
+          "observedAt": "2026-12-01T14:22:03Z"
         }
       ],
       "featured": false
@@ -492,19 +513,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#storage-webhook-events"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "79d083b08ba4f892dce9",
-      "title": "Claude Platform: Enterprise frontier safeguards",
-      "summary": "We’ve launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic…",
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards"
       },
       "discussions": [],
       "featured": false
