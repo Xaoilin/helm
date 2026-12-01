@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T16:25:13Z",
+  "updatedAt": "2026-12-01T16:48:29Z",
   "stories": [
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "142 comments on Hacker News.",
+      "summary": "145 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 420,
-          "comments": 142,
-          "observedAt": "2026-12-01T16:25:13Z"
+          "points": 434,
+          "comments": 145,
+          "observedAt": "2026-12-01T16:48:29Z"
         }
       ],
       "featured": false
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 518,
+          "points": 519,
           "comments": 181,
-          "observedAt": "2026-12-01T16:25:13Z"
+          "observedAt": "2026-12-01T16:48:29Z"
         }
       ],
       "featured": false
@@ -123,9 +123,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 526,
+          "points": 527,
           "comments": 199,
-          "observedAt": "2026-12-01T15:48:39Z"
+          "observedAt": "2026-12-01T16:48:29Z"
         }
       ],
       "featured": false
