@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T14:22:03Z",
+  "updatedAt": "2026-12-01T14:47:06Z",
   "stories": [
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "118 comments on Hacker News.",
+      "summary": "120 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 332,
-          "comments": 118,
-          "observedAt": "2026-12-01T14:22:03Z"
+          "points": 347,
+          "comments": 120,
+          "observedAt": "2026-12-01T14:47:06Z"
         }
       ],
       "featured": false
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 515,
+          "points": 516,
           "comments": 175,
-          "observedAt": "2026-12-01T14:22:03Z"
+          "observedAt": "2026-12-01T14:47:06Z"
         }
       ],
       "featured": false
