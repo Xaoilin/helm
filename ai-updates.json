@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:47:02Z",
+  "updatedAt": "2026-12-02T21:48:07Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -80,9 +80,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 453,
+          "points": 454,
           "comments": 201,
-          "observedAt": "2026-12-02T20:47:02Z"
+          "observedAt": "2026-12-02T21:48:07Z"
         }
       ],
       "featured": false
@@ -306,40 +306,6 @@
       "featured": false
     },
     {
-      "id": "fd9bebbff7e692862dad",
-      "title": "Introducing Gemini 4 Neon",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-11-18T21:35:43Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50552424",
-          "points": 1071,
-          "comments": 777,
-          "observedAt": "2026-11-24T22:15:02Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "a946de570e778246012f",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-11-18T21:35:43Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "40cb249974695259a745",
       "title": "AMD-specific fork of llama.cpp",
       "summary": "110 comments on Hacker News.",
@@ -494,6 +460,32 @@
           "observedAt": "2026-12-01T06:35:46Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "054010575625ba9de47e",
+      "title": "Codex CLI Release: 0.172.0",
+      "summary": "Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal. (#62332) Press Tab to…",
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-456141969"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "a9972b90c90a6092227e",
+      "title": "Claude Code v2.1.331",
+      "summary": "Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added…",
+      "publishedAt": "2026-11-23T21:34:41Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+      },
+      "discussions": [],
       "featured": false
     }
   ]
