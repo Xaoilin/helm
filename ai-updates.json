@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:54:55Z",
+  "updatedAt": "2026-12-02T02:30:44Z",
   "stories": [
     {
       "id": "9a218bb1562c959032e3",
@@ -25,6 +25,27 @@
         "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "f703f48cf0ebf82b575b",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": "149 comments on Hacker News.",
+      "publishedAt": "2026-12-01T16:27:59Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50717029",
+          "points": 337,
+          "comments": 149,
+          "observedAt": "2026-12-02T02:30:44Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -479,19 +500,6 @@
       "source": {
         "label": "Claude Code",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "930259be17ccb09d7c21",
-      "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
-      "summary": "Boost productivity with Google Gemini Canvas. Build web apps, create custom study tools, and refine writing side-by-side. Try it in your next…",
-      "publishedAt": "2026-11-23T18:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/"
       },
       "discussions": [],
       "featured": false
