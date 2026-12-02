@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:46:31Z",
+  "updatedAt": "2026-12-02T18:28:17Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -13,6 +13,19 @@
       },
       "discussions": [],
       "featured": true
+    },
+    {
+      "id": "d75d27e44fe63040f902",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "summary": "See 14 projects builders made with Gemini 4 Carbon, Hydrogen, and Neon, including a glowing 3D Earth, a Parisian optics lab, and…",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+      },
+      "discussions": [],
+      "featured": false
     },
     {
       "id": "40a163d956a17fa8c0bc",
@@ -56,7 +69,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "199 comments on Hacker News.",
+      "summary": "200 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -67,9 +80,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 447,
-          "comments": 199,
-          "observedAt": "2026-12-02T17:46:31Z"
+          "points": 449,
+          "comments": 200,
+          "observedAt": "2026-12-02T18:28:17Z"
         }
       ],
       "featured": false
@@ -88,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 555,
+          "points": 556,
           "comments": 188,
-          "observedAt": "2026-12-02T17:20:53Z"
+          "observedAt": "2026-12-02T18:28:17Z"
         }
       ],
       "featured": false
@@ -124,7 +137,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "183 comments on Hacker News.",
+      "summary": "185 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -135,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 532,
-          "comments": 183,
-          "observedAt": "2026-12-02T15:21:22Z"
+          "points": 533,
+          "comments": 185,
+          "observedAt": "2026-12-02T18:28:17Z"
         }
       ],
       "featured": false
@@ -479,27 +492,6 @@
           "points": 1035,
           "comments": 417,
           "observedAt": "2026-12-01T06:35:46Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "247664f7b48ac8a87d27",
-      "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
-      "summary": "112 comments on Hacker News.",
-      "publishedAt": "2026-11-24T06:22:36Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50624446",
-          "points": 298,
-          "comments": 112,
-          "observedAt": "2026-11-28T09:17:07Z"
         }
       ],
       "featured": false
