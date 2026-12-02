@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:53:31Z",
+  "updatedAt": "2026-12-02T19:46:41Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -69,7 +69,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "200 comments on Hacker News.",
+      "summary": "201 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -80,9 +80,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 451,
-          "comments": 200,
-          "observedAt": "2026-12-02T18:53:31Z"
+          "points": 452,
+          "comments": 201,
+          "observedAt": "2026-12-02T19:46:41Z"
         }
       ],
       "featured": false
@@ -90,7 +90,7 @@
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "188 comments on Hacker News.",
+      "summary": "189 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -102,8 +102,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
           "points": 556,
-          "comments": 188,
-          "observedAt": "2026-12-02T18:28:17Z"
+          "comments": 189,
+          "observedAt": "2026-12-02T19:46:41Z"
         }
       ],
       "featured": false
