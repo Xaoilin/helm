@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:51:55Z",
+  "updatedAt": "2026-12-02T05:23:22Z",
   "stories": [
     {
       "id": "40a163d956a17fa8c0bc",
@@ -43,7 +43,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "159 comments on Hacker News.",
+      "summary": "163 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 356,
-          "comments": 159,
-          "observedAt": "2026-12-02T04:51:55Z"
+          "points": 361,
+          "comments": 163,
+          "observedAt": "2026-12-02T05:23:22Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "174 comments on Hacker News.",
+      "summary": "175 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -76,8 +76,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
           "points": 537,
-          "comments": 174,
-          "observedAt": "2026-12-02T04:51:55Z"
+          "comments": 175,
+          "observedAt": "2026-12-02T05:23:22Z"
         }
       ],
       "featured": false
@@ -248,7 +248,7 @@
     {
       "id": "3eb502a85ddbf097c69e",
       "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "368 comments on Hacker News.",
+      "summary": "369 comments on Hacker News.",
       "publishedAt": "2026-11-27T19:42:25Z",
       "category": "models",
       "source": {
@@ -260,8 +260,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50670855",
           "points": 466,
-          "comments": 368,
-          "observedAt": "2026-12-02T00:48:00Z"
+          "comments": 369,
+          "observedAt": "2026-12-02T05:23:22Z"
         }
       ],
       "featured": false
