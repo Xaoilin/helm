@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:24:48Z",
+  "updatedAt": "2026-12-02T16:50:43Z",
   "stories": [
     {
       "id": "40a163d956a17fa8c0bc",
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 442,
+          "points": 444,
           "comments": 197,
-          "observedAt": "2026-12-02T16:24:48Z"
+          "observedAt": "2026-12-02T16:50:43Z"
         }
       ],
       "featured": false
@@ -301,19 +301,6 @@
       "featured": false
     },
     {
-      "id": "0191a8cf5007a7e305ee",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app…",
-      "publishedAt": "2026-11-18T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "40cb249974695259a745",
       "title": "AMD-specific fork of llama.cpp",
       "summary": "110 comments on Hacker News.",
@@ -332,6 +319,19 @@
           "observedAt": "2026-12-01T07:03:23Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "0191a8cf5007a7e305ee",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app…",
+      "publishedAt": "2026-11-18T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
