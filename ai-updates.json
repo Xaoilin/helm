@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:48:07Z",
+  "updatedAt": "2026-12-02T22:21:17Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -69,7 +69,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "201 comments on Hacker News.",
+      "summary": "202 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -81,8 +81,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
           "points": 454,
-          "comments": 201,
-          "observedAt": "2026-12-02T21:48:07Z"
+          "comments": 202,
+          "observedAt": "2026-12-02T22:21:17Z"
         }
       ],
       "featured": false
@@ -101,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 556,
+          "points": 557,
           "comments": 190,
-          "observedAt": "2026-12-02T20:47:02Z"
+          "observedAt": "2026-12-02T22:21:17Z"
         }
       ],
       "featured": false
