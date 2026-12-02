@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:24:53Z",
+  "updatedAt": "2026-12-02T14:50:28Z",
   "stories": [
     {
       "id": "40a163d956a17fa8c0bc",
@@ -43,7 +43,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "189 comments on Hacker News.",
+      "summary": "194 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 425,
-          "comments": 189,
-          "observedAt": "2026-12-02T14:24:53Z"
+          "points": 429,
+          "comments": 194,
+          "observedAt": "2026-12-02T14:50:28Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 550,
+          "points": 551,
           "comments": 187,
-          "observedAt": "2026-12-02T14:24:53Z"
+          "observedAt": "2026-12-02T14:50:28Z"
         }
       ],
       "featured": false
@@ -196,9 +196,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 531,
+          "points": 532,
           "comments": 202,
-          "observedAt": "2026-12-02T10:48:21Z"
+          "observedAt": "2026-12-02T14:50:28Z"
         }
       ],
       "featured": false
