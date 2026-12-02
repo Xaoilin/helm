@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-02T16:50:43Z",
+  "updatedAt": "2026-12-02T17:20:53Z",
   "stories": [
+    {
+      "id": "8914fd3ef0b5b92c8744",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      "discussions": [],
+      "featured": true
+    },
     {
       "id": "40a163d956a17fa8c0bc",
       "title": "Codex CLI Release: 0.173.0",
@@ -43,7 +56,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "197 comments on Hacker News.",
+      "summary": "198 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -54,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 444,
-          "comments": 197,
-          "observedAt": "2026-12-02T16:50:43Z"
+          "points": 446,
+          "comments": 198,
+          "observedAt": "2026-12-02T17:20:53Z"
         }
       ],
       "featured": false
@@ -75,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
-          "points": 554,
+          "points": 555,
           "comments": 188,
-          "observedAt": "2026-12-02T16:24:48Z"
+          "observedAt": "2026-12-02T17:20:53Z"
         }
       ],
       "featured": false
@@ -301,6 +314,19 @@
       "featured": false
     },
     {
+      "id": "a946de570e778246012f",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-11-18T21:35:43Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "40cb249974695259a745",
       "title": "AMD-specific fork of llama.cpp",
       "summary": "110 comments on Hacker News.",
@@ -319,19 +345,6 @@
           "observedAt": "2026-12-01T07:03:23Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "0191a8cf5007a7e305ee",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app…",
-      "publishedAt": "2026-11-18T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
-      },
-      "discussions": [],
       "featured": false
     },
     {
@@ -489,19 +502,6 @@
           "observedAt": "2026-11-28T09:17:07Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "054010575625ba9de47e",
-      "title": "Codex CLI Release: 0.172.0",
-      "summary": "Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal. (#62332) Press Tab to…",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-456141969"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
