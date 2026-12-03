@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:21:04Z",
+  "updatedAt": "2026-12-03T23:45:25Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How Far Behind Are Open-Weight Models?",
-      "summary": "371 comments on Hacker News.",
+      "summary": "386 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 452,
-          "comments": 371,
-          "observedAt": "2026-12-03T23:21:04Z"
+          "points": 461,
+          "comments": 386,
+          "observedAt": "2026-12-03T23:45:25Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "5e91394e5e1853add675",
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "133 comments on Hacker News.",
+      "summary": "137 comments on Hacker News.",
       "publishedAt": "2026-12-03T15:52:34Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 369,
-          "comments": 133,
-          "observedAt": "2026-12-03T23:21:04Z"
+          "points": 376,
+          "comments": 137,
+          "observedAt": "2026-12-03T23:45:25Z"
         }
       ],
       "featured": false
