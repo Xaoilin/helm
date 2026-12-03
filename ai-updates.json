@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:21:19Z",
+  "updatedAt": "2026-12-03T20:48:40Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -25,6 +25,27 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "6c54eaa1795d28a12872",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "summary": "275 comments on Hacker News.",
+      "publishedAt": "2026-12-03T16:22:57Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50748168",
+          "points": 341,
+          "comments": 275,
+          "observedAt": "2026-12-03T20:48:40Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -145,9 +166,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
-          "points": 460,
+          "points": 461,
           "comments": 204,
-          "observedAt": "2026-12-03T16:24:56Z"
+          "observedAt": "2026-12-03T20:48:40Z"
         }
       ],
       "featured": false
@@ -457,19 +478,6 @@
           "observedAt": "2026-11-29T04:19:46Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "d1a8a8c302ae6a4a1fbc",
-      "title": "Claude Code v2.1.332",
-      "summary": "Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand…",
-      "publishedAt": "2026-11-25T01:32:14Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
