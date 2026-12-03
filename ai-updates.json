@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:19:32Z",
+  "updatedAt": "2026-12-03T21:46:21Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How Far Behind Are Open-Weight Models?",
-      "summary": "298 comments on Hacker News.",
+      "summary": "318 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -41,9 +41,30 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 363,
-          "comments": 298,
-          "observedAt": "2026-12-03T21:19:32Z"
+          "points": 385,
+          "comments": 318,
+          "observedAt": "2026-12-03T21:46:21Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "5e91394e5e1853add675",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "summary": "117 comments on Hacker News.",
+      "publishedAt": "2026-12-03T15:52:34Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50747624",
+          "points": 343,
+          "comments": 117,
+          "observedAt": "2026-12-03T21:46:21Z"
         }
       ],
       "featured": false
@@ -455,27 +476,6 @@
           "points": 552,
           "comments": 347,
           "observedAt": "2026-12-02T00:48:00Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "c682fcb11d8ea9105110",
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "summary": "218 comments on Hacker News.",
-      "publishedAt": "2026-11-25T02:34:21Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50637686",
-          "points": 468,
-          "comments": 218,
-          "observedAt": "2026-11-29T04:19:46Z"
         }
       ],
       "featured": false
