@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:48:15Z",
+  "updatedAt": "2026-12-03T16:24:56Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -82,7 +82,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "203 comments on Hacker News.",
+      "summary": "204 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -94,8 +94,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
           "points": 460,
-          "comments": 203,
-          "observedAt": "2026-12-03T11:48:15Z"
+          "comments": 204,
+          "observedAt": "2026-12-03T16:24:56Z"
         }
       ],
       "featured": false
@@ -103,7 +103,7 @@
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "191 comments on Hacker News.",
+      "summary": "192 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -115,8 +115,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
           "points": 563,
-          "comments": 191,
-          "observedAt": "2026-12-03T10:49:23Z"
+          "comments": 192,
+          "observedAt": "2026-12-03T16:24:56Z"
         }
       ],
       "featured": false
@@ -150,7 +150,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "185 comments on Hacker News.",
+      "summary": "186 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -162,8 +162,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
           "points": 533,
-          "comments": 185,
-          "observedAt": "2026-12-02T18:28:17Z"
+          "comments": 186,
+          "observedAt": "2026-12-03T16:24:56Z"
         }
       ],
       "featured": false
@@ -240,6 +240,19 @@
           "observedAt": "2026-12-03T01:57:04Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "c86dc9c84cf7f4909bc1",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-03T15:55:32Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/allenai/molmo3"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -473,19 +486,6 @@
           "observedAt": "2026-12-01T06:35:46Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "054010575625ba9de47e",
-      "title": "Codex CLI Release: 0.172.0",
-      "summary": "Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal. (#62332) Press Tab to…",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-456141969"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
