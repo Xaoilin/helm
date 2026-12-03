@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:24:56Z",
+  "updatedAt": "2026-12-03T16:49:17Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -235,9 +235,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
-          "points": 533,
+          "points": 534,
           "comments": 199,
-          "observedAt": "2026-12-03T01:57:04Z"
+          "observedAt": "2026-12-03T16:49:17Z"
         }
       ],
       "featured": false
