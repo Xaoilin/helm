@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:21:43Z",
+  "updatedAt": "2026-12-03T19:18:48Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -15,6 +15,19 @@
       "featured": true
     },
     {
+      "id": "f72d1d40936600152823",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "97276f5c115fb4dadad9",
       "title": "Claude Code v2.1.335",
       "summary": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added…",
@@ -23,6 +36,19 @@
       "source": {
         "label": "Claude Code",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "fbbd7c0915a664d6d342",
+      "title": "Claude Platform: Terraform provider",
+      "summary": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as…",
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider"
       },
       "discussions": [],
       "featured": false
@@ -444,40 +470,6 @@
         "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "141c148d6874e34e1405",
-      "title": "See what 5 builders are making with Gemini 4 Neon",
-      "summary": "See five projects builders created with Gemini 4 Neon, from a glowing 3D Earth and Three.js butterflies to an interactive black hole.",
-      "publishedAt": "2026-11-24T16:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "ac2f786b30f6d45772c4",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "publishedAt": "2026-11-24T13:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50634658",
-          "points": 358,
-          "comments": 97,
-          "observedAt": "2026-11-28T20:15:54Z"
-        }
-      ],
       "featured": false
     }
   ]
