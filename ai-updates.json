@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:47:04Z",
+  "updatedAt": "2026-12-03T00:50:46Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -13,6 +13,19 @@
       },
       "discussions": [],
       "featured": true
+    },
+    {
+      "id": "97276f5c115fb4dadad9",
+      "title": "Claude Code v2.1.335",
+      "summary": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added…",
+      "publishedAt": "2026-12-03T00:17:36Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+      },
+      "discussions": [],
+      "featured": false
     },
     {
       "id": "d75d27e44fe63040f902",
@@ -210,7 +223,7 @@
     {
       "id": "59e083d4ab06643af17b",
       "title": "Claude and I found a dwarf planet candidate",
-      "summary": "201 comments on Hacker News.",
+      "summary": "199 comments on Hacker News.",
       "publishedAt": "2026-11-29T23:39:37Z",
       "category": "models",
       "source": {
@@ -223,8 +236,8 @@
           "url": "https://news.ycombinator.com/item?id=50693649",
           "preview": "https://www.scientificamerican.com/article/amateur-astronome...",
           "points": 532,
-          "comments": 201,
-          "observedAt": "2026-12-02T23:47:04Z"
+          "comments": 199,
+          "observedAt": "2026-12-03T00:50:46Z"
         }
       ],
       "featured": false
@@ -471,19 +484,6 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#github-release-456141969"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "a9972b90c90a6092227e",
-      "title": "Claude Code v2.1.331",
-      "summary": "Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added…",
-      "publishedAt": "2026-11-23T21:34:41Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
       },
       "discussions": [],
       "featured": false
