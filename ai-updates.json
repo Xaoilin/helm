@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:48:40Z",
+  "updatedAt": "2026-12-03T21:19:32Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How Far Behind Are Open-Weight Models?",
-      "summary": "275 comments on Hacker News.",
+      "summary": "298 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 341,
-          "comments": 275,
-          "observedAt": "2026-12-03T20:48:40Z"
+          "points": 363,
+          "comments": 298,
+          "observedAt": "2026-12-03T21:19:32Z"
         }
       ],
       "featured": false
@@ -155,7 +155,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "204 comments on Hacker News.",
+      "summary": "205 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -167,8 +167,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
           "points": 461,
-          "comments": 204,
-          "observedAt": "2026-12-03T20:48:40Z"
+          "comments": 205,
+          "observedAt": "2026-12-03T21:19:32Z"
         }
       ],
       "featured": false
@@ -176,7 +176,7 @@
     {
       "id": "57999e94e6d9508dab49",
       "title": "Hetzner Inference API",
-      "summary": "192 comments on Hacker News.",
+      "summary": "193 comments on Hacker News.",
       "publishedAt": "2026-12-01T08:51:47Z",
       "category": "research",
       "source": {
@@ -188,8 +188,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50712416",
           "points": 563,
-          "comments": 192,
-          "observedAt": "2026-12-03T16:24:56Z"
+          "comments": 193,
+          "observedAt": "2026-12-03T21:19:32Z"
         }
       ],
       "featured": false
