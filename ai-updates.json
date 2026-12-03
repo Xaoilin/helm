@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:49:17Z",
+  "updatedAt": "2026-12-03T17:21:43Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -49,6 +49,19 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#github-release-465721177"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "a29892d53308555c74f6",
+      "title": "Retiring GPT-5.6 Sol and Terra in Codex",
+      "summary": "On December 2, 2026, Codex removed [GPT-5.6 Sol and GPT-5.6 Terra](/codex/models#gpt-56-sol-and-terra-retirement) from the model picker for most users. You can keep working…",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement"
       },
       "discussions": [],
       "featured": false
@@ -161,9 +174,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 533,
+          "points": 534,
           "comments": 186,
-          "observedAt": "2026-12-03T16:24:56Z"
+          "observedAt": "2026-12-03T17:21:43Z"
         }
       ],
       "featured": false
@@ -463,27 +476,6 @@
           "points": 358,
           "comments": 97,
           "observedAt": "2026-11-28T20:15:54Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "02e27935986cfcf8fbc2",
-      "title": "LLM agents work for their parent companies, not for you",
-      "summary": "417 comments on Hacker News.",
-      "publishedAt": "2026-11-24T12:40:15Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50627340",
-          "points": 1035,
-          "comments": 417,
-          "observedAt": "2026-12-01T06:35:46Z"
         }
       ],
       "featured": false
