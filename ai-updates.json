@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:14:53Z",
+  "updatedAt": "2026-12-04T19:45:13Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -13,6 +13,19 @@
       },
       "discussions": [],
       "featured": true
+    },
+    {
+      "id": "638751a4bc9cb0180f0b",
+      "title": "Claude Code v2.1.337",
+      "summary": "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a…",
+      "publishedAt": "2026-12-04T19:25:32Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+      },
+      "discussions": [],
+      "featured": false
     },
     {
       "id": "1a452f0a1123426f85a6",
@@ -54,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 389,
+          "points": 393,
           "comments": 100,
-          "observedAt": "2026-12-04T19:14:53Z"
+          "observedAt": "2026-12-04T19:45:13Z"
         }
       ],
       "featured": false
@@ -88,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 787,
+          "points": 790,
           "comments": 611,
-          "observedAt": "2026-12-04T19:14:53Z"
+          "observedAt": "2026-12-04T19:45:13Z"
         }
       ],
       "featured": false
@@ -447,27 +460,6 @@
           "points": 998,
           "comments": 399,
           "observedAt": "2026-12-03T04:25:43Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "3eb502a85ddbf097c69e",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "370 comments on Hacker News.",
-      "publishedAt": "2026-11-27T19:42:25Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50670855",
-          "points": 466,
-          "comments": 370,
-          "observedAt": "2026-12-04T09:45:22Z"
         }
       ],
       "featured": false
