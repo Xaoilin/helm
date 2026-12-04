@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:15:55Z",
+  "updatedAt": "2026-12-04T17:45:27Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -13,6 +13,19 @@
       },
       "discussions": [],
       "featured": true
+    },
+    {
+      "id": "1a452f0a1123426f85a6",
+      "title": "Claude Platform: Inference hooks file checks",
+      "summary": "File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files…",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks"
+      },
+      "discussions": [],
+      "featured": false
     },
     {
       "id": "6bb170a6a3afcc1f447a",
@@ -41,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 380,
+          "points": 383,
           "comments": 96,
-          "observedAt": "2026-12-04T17:15:55Z"
+          "observedAt": "2026-12-04T17:45:27Z"
         }
       ],
       "featured": false
@@ -64,7 +77,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How far behind are open-weight models?",
-      "summary": "600 comments on Hacker News.",
+      "summary": "602 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -75,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 769,
-          "comments": 600,
-          "observedAt": "2026-12-04T17:15:55Z"
+          "points": 773,
+          "comments": 602,
+          "observedAt": "2026-12-04T17:45:27Z"
         }
       ],
       "featured": false
@@ -85,7 +98,7 @@
     {
       "id": "5e91394e5e1853add675",
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "189 comments on Hacker News.",
+      "summary": "192 comments on Hacker News.",
       "publishedAt": "2026-12-03T15:52:34Z",
       "category": "models",
       "source": {
@@ -96,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 549,
-          "comments": 189,
-          "observedAt": "2026-12-04T16:45:39Z"
+          "points": 553,
+          "comments": 192,
+          "observedAt": "2026-12-04T17:45:27Z"
         }
       ],
       "featured": false
@@ -210,7 +223,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "207 comments on Hacker News.",
+      "summary": "208 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -222,8 +235,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
           "points": 462,
-          "comments": 207,
-          "observedAt": "2026-12-04T09:45:22Z"
+          "comments": 208,
+          "observedAt": "2026-12-04T17:45:27Z"
         }
       ],
       "featured": false
@@ -457,19 +470,6 @@
           "observedAt": "2026-12-04T09:45:22Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "4429878c784dc5cc2cd1",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-01T15:56:55Z",
-      "category": "research",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/allenai/dr-tulu2"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
