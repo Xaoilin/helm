@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:45:34Z",
+  "updatedAt": "2026-12-04T04:17:20Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -43,7 +43,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How far behind are open-weight models?",
-      "summary": "455 comments on Hacker News.",
+      "summary": "459 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 564,
-          "comments": 455,
-          "observedAt": "2026-12-04T03:45:34Z"
+          "points": 574,
+          "comments": 459,
+          "observedAt": "2026-12-04T04:17:20Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 438,
+          "points": 444,
           "comments": 150,
-          "observedAt": "2026-12-04T03:45:34Z"
+          "observedAt": "2026-12-04T04:17:20Z"
         }
       ],
       "featured": false
