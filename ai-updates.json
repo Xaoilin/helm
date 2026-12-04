@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:45:45Z",
+  "updatedAt": "2026-12-04T19:14:53Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -43,7 +43,7 @@
     {
       "id": "23975f90e8151bd7184b",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "98 comments on Hacker News.",
+      "summary": "100 comments on Hacker News.",
       "publishedAt": "2026-12-03T20:30:54Z",
       "category": "models",
       "source": {
@@ -55,8 +55,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
           "points": 389,
-          "comments": 98,
-          "observedAt": "2026-12-04T18:45:45Z"
+          "comments": 100,
+          "observedAt": "2026-12-04T19:14:53Z"
         }
       ],
       "featured": false
@@ -77,7 +77,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How far behind are open-weight models?",
-      "summary": "609 comments on Hacker News.",
+      "summary": "611 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 781,
-          "comments": 609,
-          "observedAt": "2026-12-04T18:45:45Z"
+          "points": 787,
+          "comments": 611,
+          "observedAt": "2026-12-04T19:14:53Z"
         }
       ],
       "featured": false
@@ -310,19 +310,6 @@
       "featured": false
     },
     {
-      "id": "5eca8860eaebf67e9975",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/qwen4"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "67777179d913b4de496f",
       "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
       "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
@@ -370,6 +357,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
       },
       "discussions": [],
       "featured": false
