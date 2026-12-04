@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:45:39Z",
+  "updatedAt": "2026-12-04T17:15:55Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "23975f90e8151bd7184b",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "95 comments on Hacker News.",
+      "summary": "96 comments on Hacker News.",
       "publishedAt": "2026-12-03T20:30:54Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 379,
-          "comments": 95,
-          "observedAt": "2026-12-04T16:45:39Z"
+          "points": 380,
+          "comments": 96,
+          "observedAt": "2026-12-04T17:15:55Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How far behind are open-weight models?",
-      "summary": "596 comments on Hacker News.",
+      "summary": "600 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 763,
-          "comments": 596,
-          "observedAt": "2026-12-04T16:45:39Z"
+          "points": 769,
+          "comments": 600,
+          "observedAt": "2026-12-04T17:15:55Z"
         }
       ],
       "featured": false
