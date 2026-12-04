@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:45:20Z",
+  "updatedAt": "2026-12-04T16:19:14Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "23975f90e8151bd7184b",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "90 comments on Hacker News.",
+      "summary": "91 comments on Hacker News.",
       "publishedAt": "2026-12-03T20:30:54Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 372,
-          "comments": 90,
-          "observedAt": "2026-12-04T15:45:20Z"
+          "points": 375,
+          "comments": 91,
+          "observedAt": "2026-12-04T16:19:14Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How far behind are open-weight models?",
-      "summary": "590 comments on Hacker News.",
+      "summary": "595 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 751,
-          "comments": 590,
-          "observedAt": "2026-12-04T15:45:20Z"
+          "points": 757,
+          "comments": 595,
+          "observedAt": "2026-12-04T16:19:14Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "5e91394e5e1853add675",
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "185 comments on Hacker News.",
+      "summary": "188 comments on Hacker News.",
       "publishedAt": "2026-12-03T15:52:34Z",
       "category": "models",
       "source": {
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 539,
-          "comments": 185,
-          "observedAt": "2026-12-04T15:45:20Z"
+          "points": 546,
+          "comments": 188,
+          "observedAt": "2026-12-04T16:19:14Z"
         }
       ],
       "featured": false
@@ -278,7 +278,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "187 comments on Hacker News.",
+      "summary": "188 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -290,8 +290,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
           "points": 534,
-          "comments": 187,
-          "observedAt": "2026-12-04T01:36:17Z"
+          "comments": 188,
+          "observedAt": "2026-12-04T16:19:14Z"
         }
       ],
       "featured": false
