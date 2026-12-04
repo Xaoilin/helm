@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:01:14Z",
+  "updatedAt": "2026-12-04T01:36:17Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How Far Behind Are Open-Weight Models?",
-      "summary": "415 comments on Hacker News.",
+      "summary": "420 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 491,
-          "comments": 415,
-          "observedAt": "2026-12-04T01:01:14Z"
+          "points": 508,
+          "comments": 420,
+          "observedAt": "2026-12-04T01:36:17Z"
         }
       ],
       "featured": false
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 396,
+          "points": 404,
           "comments": 144,
-          "observedAt": "2026-12-04T01:01:14Z"
+          "observedAt": "2026-12-04T01:36:17Z"
         }
       ],
       "featured": false
@@ -244,7 +244,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "186 comments on Hacker News.",
+      "summary": "187 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -256,8 +256,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
           "points": 534,
-          "comments": 186,
-          "observedAt": "2026-12-03T17:21:43Z"
+          "comments": 187,
+          "observedAt": "2026-12-04T01:36:17Z"
         }
       ],
       "featured": false
