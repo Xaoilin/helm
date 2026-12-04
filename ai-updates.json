@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:17:43Z",
+  "updatedAt": "2026-12-04T10:45:14Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -28,6 +28,27 @@
       "featured": false
     },
     {
+      "id": "23975f90e8151bd7184b",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "summary": "72 comments on Hacker News.",
+      "publishedAt": "2026-12-03T20:30:54Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50751970",
+          "points": 341,
+          "comments": 72,
+          "observedAt": "2026-12-04T10:45:14Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "56d181441129aabe729d",
       "title": "Claude Code v2.1.336",
       "summary": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console…",
@@ -43,7 +64,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How far behind are open-weight models?",
-      "summary": "530 comments on Hacker News.",
+      "summary": "537 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -54,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 677,
-          "comments": 530,
-          "observedAt": "2026-12-04T10:17:43Z"
+          "points": 679,
+          "comments": 537,
+          "observedAt": "2026-12-04T10:45:14Z"
         }
       ],
       "featured": false
@@ -75,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 503,
+          "points": 506,
           "comments": 170,
-          "observedAt": "2026-12-04T10:17:43Z"
+          "observedAt": "2026-12-04T10:45:14Z"
         }
       ],
       "featured": false
@@ -276,19 +297,6 @@
       "featured": false
     },
     {
-      "id": "5eca8860eaebf67e9975",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/qwen4"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "67777179d913b4de496f",
       "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
       "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
@@ -336,6 +344,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
       },
       "discussions": [],
       "featured": false
@@ -449,27 +470,6 @@
         "url": "https://huggingface.co/blog/allenai/dr-tulu2"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "40cb249974695259a745",
-      "title": "AMD-specific fork of llama.cpp",
-      "summary": "110 comments on Hacker News.",
-      "publishedAt": "2026-11-26T17:11:29Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://devnull.land/amd-specific-llama-cpp"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50657265",
-          "points": 450,
-          "comments": 110,
-          "observedAt": "2026-12-01T07:03:23Z"
-        }
-      ],
       "featured": false
     }
   ]
