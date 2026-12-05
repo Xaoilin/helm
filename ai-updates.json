@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:45:40Z",
+  "updatedAt": "2026-12-05T17:14:56Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -12,7 +12,7 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
       },
       "discussions": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "638751a4bc9cb0180f0b",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50764475",
-          "points": 392,
+          "points": 393,
           "comments": 229,
-          "observedAt": "2026-12-05T16:45:40Z"
+          "observedAt": "2026-12-05T17:14:56Z"
         }
       ],
       "featured": false
