@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:21:19Z",
+  "updatedAt": "2026-12-05T02:45:05Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -111,7 +111,7 @@
     {
       "id": "5e91394e5e1853add675",
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "202 comments on Hacker News.",
+      "summary": "203 comments on Hacker News.",
       "publishedAt": "2026-12-03T15:52:34Z",
       "category": "models",
       "source": {
@@ -123,8 +123,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
           "points": 563,
-          "comments": 202,
-          "observedAt": "2026-12-05T02:21:19Z"
+          "comments": 203,
+          "observedAt": "2026-12-05T02:45:05Z"
         }
       ],
       "featured": false
