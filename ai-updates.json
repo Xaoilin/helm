@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:15:29Z",
+  "updatedAt": "2026-12-05T20:45:28Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50764475",
-          "points": 396,
+          "points": 397,
           "comments": 234,
-          "observedAt": "2026-12-05T20:15:29Z"
+          "observedAt": "2026-12-05T20:45:28Z"
         }
       ],
       "featured": false
@@ -122,9 +122,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 817,
+          "points": 819,
           "comments": 626,
-          "observedAt": "2026-12-05T18:45:12Z"
+          "observedAt": "2026-12-05T20:45:28Z"
         }
       ],
       "featured": false
@@ -132,7 +132,7 @@
     {
       "id": "5e91394e5e1853add675",
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "203 comments on Hacker News.",
+      "summary": "204 comments on Hacker News.",
       "publishedAt": "2026-12-03T15:52:34Z",
       "category": "models",
       "source": {
@@ -143,9 +143,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 566,
-          "comments": 203,
-          "observedAt": "2026-12-05T19:14:56Z"
+          "points": 567,
+          "comments": 204,
+          "observedAt": "2026-12-05T20:45:28Z"
         }
       ],
       "featured": false
