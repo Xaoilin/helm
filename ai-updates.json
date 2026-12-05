@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:16:42Z",
+  "updatedAt": "2026-12-05T09:45:34Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -25,6 +25,27 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "0c179031d1f4d108a156",
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": "210 comments on Hacker News.",
+      "publishedAt": "2026-12-04T18:03:19Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50764475",
+          "points": 359,
+          "comments": 210,
+          "observedAt": "2026-12-05T09:45:34Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -439,27 +460,6 @@
           "points": 323,
           "comments": 99,
           "observedAt": "2026-11-30T19:45:02Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "82d791fb8b445f867df4",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "summary": "399 comments on Hacker News.",
-      "publishedAt": "2026-11-28T10:37:40Z",
-      "category": "coding",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "points": 998,
-          "comments": 399,
-          "observedAt": "2026-12-03T04:25:43Z"
         }
       ],
       "featured": false
