@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:18:31Z",
+  "updatedAt": "2026-12-05T04:18:38Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 402,
+          "points": 403,
           "comments": 104,
-          "observedAt": "2026-12-05T03:18:31Z"
+          "observedAt": "2026-12-05T04:18:38Z"
         }
       ],
       "featured": false
@@ -111,7 +111,7 @@
     {
       "id": "5e91394e5e1853add675",
       "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "203 comments on Hacker News.",
+      "summary": "204 comments on Hacker News.",
       "publishedAt": "2026-12-03T15:52:34Z",
       "category": "models",
       "source": {
@@ -123,8 +123,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
           "points": 563,
-          "comments": 203,
-          "observedAt": "2026-12-05T02:45:05Z"
+          "comments": 204,
+          "observedAt": "2026-12-05T04:18:38Z"
         }
       ],
       "featured": false
@@ -323,19 +323,6 @@
       "featured": false
     },
     {
-      "id": "5eca8860eaebf67e9975",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/qwen4"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "67777179d913b4de496f",
       "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
       "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
@@ -383,6 +370,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
       },
       "discussions": [],
       "featured": false
