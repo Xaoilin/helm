@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:45:05Z",
+  "updatedAt": "2026-12-05T03:18:31Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 401,
+          "points": 402,
           "comments": 104,
-          "observedAt": "2026-12-05T01:17:43Z"
+          "observedAt": "2026-12-05T03:18:31Z"
         }
       ],
       "featured": false
@@ -101,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 802,
+          "points": 803,
           "comments": 624,
-          "observedAt": "2026-12-05T00:35:50Z"
+          "observedAt": "2026-12-05T03:18:31Z"
         }
       ],
       "featured": false
@@ -304,7 +304,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "188 comments on Hacker News.",
+      "summary": "189 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -316,8 +316,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
           "points": 534,
-          "comments": 188,
-          "observedAt": "2026-12-04T16:19:14Z"
+          "comments": 189,
+          "observedAt": "2026-12-05T03:18:31Z"
         }
       ],
       "featured": false
