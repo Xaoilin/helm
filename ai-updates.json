@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:15:19Z",
+  "updatedAt": "2026-12-05T11:44:58Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "0c179031d1f4d108a156",
       "title": "Claude still falls for old jailbreak exploits",
-      "summary": "217 comments on Hacker News.",
+      "summary": "218 comments on Hacker News.",
       "publishedAt": "2026-12-04T18:03:19Z",
       "category": "models",
       "source": {
@@ -42,8 +42,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50764475",
           "points": 370,
-          "comments": 217,
-          "observedAt": "2026-12-05T10:45:00Z"
+          "comments": 218,
+          "observedAt": "2026-12-05T11:44:58Z"
         }
       ],
       "featured": false
