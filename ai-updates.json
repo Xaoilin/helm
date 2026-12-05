@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:16:52Z",
+  "updatedAt": "2026-12-05T05:45:25Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -56,7 +56,7 @@
     {
       "id": "23975f90e8151bd7184b",
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "104 comments on Hacker News.",
+      "summary": "105 comments on Hacker News.",
       "publishedAt": "2026-12-03T20:30:54Z",
       "category": "models",
       "source": {
@@ -68,8 +68,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
           "points": 404,
-          "comments": 104,
-          "observedAt": "2026-12-05T05:16:52Z"
+          "comments": 105,
+          "observedAt": "2026-12-05T05:45:25Z"
         }
       ],
       "featured": false
