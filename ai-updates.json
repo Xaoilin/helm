@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:45:30Z",
+  "updatedAt": "2026-12-06T18:17:59Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -15,9 +15,30 @@
       "featured": false
     },
     {
+      "id": "cda010a8b1d6ea794a0f",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "summary": "115 comments on Hacker News.",
+      "publishedAt": "2026-12-06T16:04:41Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50784883",
+          "points": 415,
+          "comments": 115,
+          "observedAt": "2026-12-06T18:17:59Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "415333925118b1a867be",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "160 comments on Hacker News.",
+      "summary": "161 comments on Hacker News.",
       "publishedAt": "2026-12-05T15:38:36Z",
       "category": "coding",
       "source": {
@@ -29,8 +50,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
           "points": 474,
-          "comments": 160,
-          "observedAt": "2026-12-06T17:45:30Z"
+          "comments": 161,
+          "observedAt": "2026-12-06T18:17:59Z"
         }
       ],
       "featured": false
@@ -51,7 +72,7 @@
     {
       "id": "0c179031d1f4d108a156",
       "title": "Claude still falls for old jailbreak exploits",
-      "summary": "241 comments on Hacker News.",
+      "summary": "242 comments on Hacker News.",
       "publishedAt": "2026-12-04T18:03:19Z",
       "category": "models",
       "source": {
@@ -62,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50764475",
-          "points": 405,
-          "comments": 241,
-          "observedAt": "2026-12-06T15:15:36Z"
+          "points": 406,
+          "comments": 242,
+          "observedAt": "2026-12-06T18:17:59Z"
         }
       ],
       "featured": false
@@ -132,7 +153,7 @@
     {
       "id": "6c54eaa1795d28a12872",
       "title": "How far behind are open-weight models?",
-      "summary": "626 comments on Hacker News.",
+      "summary": "628 comments on Hacker News.",
       "publishedAt": "2026-12-03T16:22:57Z",
       "category": "models",
       "source": {
@@ -143,9 +164,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 821,
-          "comments": 626,
-          "observedAt": "2026-12-06T04:18:26Z"
+          "points": 822,
+          "comments": 628,
+          "observedAt": "2026-12-06T18:17:59Z"
         }
       ],
       "featured": false
@@ -357,9 +378,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 535,
+          "points": 536,
           "comments": 190,
-          "observedAt": "2026-12-06T15:45:26Z"
+          "observedAt": "2026-12-06T18:17:59Z"
         }
       ],
       "featured": false
@@ -449,19 +470,6 @@
           "observedAt": "2026-12-04T13:17:52Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "c86dc9c84cf7f4909bc1",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-03T15:55:32Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/allenai/molmo3"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
