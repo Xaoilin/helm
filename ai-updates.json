@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:23:38Z",
+  "updatedAt": "2026-12-06T06:46:32Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -17,7 +17,7 @@
     {
       "id": "415333925118b1a867be",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "129 comments on Hacker News.",
+      "summary": "130 comments on Hacker News.",
       "publishedAt": "2026-12-05T15:38:36Z",
       "category": "coding",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
-          "points": 371,
-          "comments": 129,
-          "observedAt": "2026-12-06T06:23:38Z"
+          "points": 374,
+          "comments": 130,
+          "observedAt": "2026-12-06T06:46:32Z"
         }
       ],
       "featured": false
@@ -357,11 +357,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
-          "points": 534,
+          "points": 535,
           "comments": 189,
-          "observedAt": "2026-12-05T03:18:31Z"
+          "observedAt": "2026-12-06T06:46:32Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -412,19 +425,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "5eca8860eaebf67e9975",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/qwen4"
       },
       "discussions": [],
       "featured": false
