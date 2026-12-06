@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:45:00Z",
+  "updatedAt": "2026-12-06T19:15:04Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -16,10 +16,10 @@
     },
     {
       "id": "cda010a8b1d6ea794a0f",
-      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "summary": "149 comments on Hacker News.",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "summary": "179 comments on Hacker News.",
       "publishedAt": "2026-12-06T16:04:41Z",
-      "category": "models",
+      "category": "research",
       "source": {
         "label": "Hacker News",
         "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 485,
-          "comments": 149,
-          "observedAt": "2026-12-06T18:45:00Z"
+          "points": 532,
+          "comments": 179,
+          "observedAt": "2026-12-06T19:15:04Z"
         }
       ],
       "featured": false
@@ -38,7 +38,7 @@
     {
       "id": "a433a1cb678b1666646b",
       "title": "LLM UI Smells and How to Avoid Them",
-      "summary": "173 comments on Hacker News.",
+      "summary": "177 comments on Hacker News.",
       "publishedAt": "2026-12-06T13:36:11Z",
       "category": "research",
       "source": {
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 368,
-          "comments": 173,
-          "observedAt": "2026-12-06T18:45:00Z"
+          "points": 402,
+          "comments": 177,
+          "observedAt": "2026-12-06T19:15:04Z"
         }
       ],
       "featured": false
@@ -407,6 +407,19 @@
       "featured": false
     },
     {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "67777179d913b4de496f",
       "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
       "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
@@ -454,19 +467,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "5eca8860eaebf67e9975",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/qwen4"
       },
       "discussions": [],
       "featured": false
