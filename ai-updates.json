@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:15:36Z",
+  "updatedAt": "2026-12-06T15:45:26Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -17,7 +17,7 @@
     {
       "id": "415333925118b1a867be",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "152 comments on Hacker News.",
+      "summary": "154 comments on Hacker News.",
       "publishedAt": "2026-12-05T15:38:36Z",
       "category": "coding",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
-          "points": 454,
-          "comments": 152,
-          "observedAt": "2026-12-06T15:15:36Z"
+          "points": 457,
+          "comments": 154,
+          "observedAt": "2026-12-06T15:45:26Z"
         }
       ],
       "featured": false
@@ -346,7 +346,7 @@
     {
       "id": "e392661cfcef10551344",
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "summary": "189 comments on Hacker News.",
+      "summary": "190 comments on Hacker News.",
       "publishedAt": "2026-11-30T13:00:19Z",
       "category": "models",
       "source": {
@@ -358,10 +358,23 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50699217",
           "points": 535,
-          "comments": 189,
-          "observedAt": "2026-12-06T06:46:32Z"
+          "comments": 190,
+          "observedAt": "2026-12-06T15:45:26Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -412,19 +425,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "5eca8860eaebf67e9975",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/qwen4"
       },
       "discussions": [],
       "featured": false
