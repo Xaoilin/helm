@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:18:26Z",
+  "updatedAt": "2026-12-06T04:44:55Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -17,7 +17,7 @@
     {
       "id": "415333925118b1a867be",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "124 comments on Hacker News.",
+      "summary": "127 comments on Hacker News.",
       "publishedAt": "2026-12-05T15:38:36Z",
       "category": "coding",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
-          "points": 351,
-          "comments": 124,
-          "observedAt": "2026-12-06T04:18:26Z"
+          "points": 356,
+          "comments": 127,
+          "observedAt": "2026-12-06T04:44:55Z"
         }
       ],
       "featured": false
