@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:45:31Z",
+  "updatedAt": "2026-12-06T20:16:27Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -17,7 +17,7 @@
     {
       "id": "cda010a8b1d6ea794a0f",
       "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-      "summary": "206 comments on Hacker News.",
+      "summary": "218 comments on Hacker News.",
       "publishedAt": "2026-12-06T16:04:41Z",
       "category": "research",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 558,
-          "comments": 206,
-          "observedAt": "2026-12-06T19:45:31Z"
+          "points": 587,
+          "comments": 218,
+          "observedAt": "2026-12-06T20:16:27Z"
         }
       ],
       "featured": false
@@ -38,7 +38,7 @@
     {
       "id": "a433a1cb678b1666646b",
       "title": "LLM UI Smells and How to Avoid Them",
-      "summary": "190 comments on Hacker News.",
+      "summary": "199 comments on Hacker News.",
       "publishedAt": "2026-12-06T13:36:11Z",
       "category": "research",
       "source": {
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 426,
-          "comments": 190,
-          "observedAt": "2026-12-06T19:45:31Z"
+          "points": 449,
+          "comments": 199,
+          "observedAt": "2026-12-06T20:16:27Z"
         }
       ],
       "featured": false
@@ -70,9 +70,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
-          "points": 474,
+          "points": 476,
           "comments": 161,
-          "observedAt": "2026-12-06T18:17:59Z"
+          "observedAt": "2026-12-06T20:16:27Z"
         }
       ],
       "featured": false
@@ -151,9 +151,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 407,
+          "points": 408,
           "comments": 106,
-          "observedAt": "2026-12-06T19:45:31Z"
+          "observedAt": "2026-12-06T20:16:27Z"
         }
       ],
       "featured": false
@@ -185,9 +185,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 822,
+          "points": 823,
           "comments": 628,
-          "observedAt": "2026-12-06T18:17:59Z"
+          "observedAt": "2026-12-06T20:16:27Z"
         }
       ],
       "featured": false
@@ -320,7 +320,7 @@
     {
       "id": "f703f48cf0ebf82b575b",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "208 comments on Hacker News.",
+      "summary": "209 comments on Hacker News.",
       "publishedAt": "2026-12-01T16:27:59Z",
       "category": "models",
       "source": {
@@ -332,8 +332,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50717029",
           "points": 464,
-          "comments": 208,
-          "observedAt": "2026-12-05T18:17:26Z"
+          "comments": 209,
+          "observedAt": "2026-12-06T20:16:27Z"
         }
       ],
       "featured": false
