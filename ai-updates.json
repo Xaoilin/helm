@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:45:30Z",
+  "updatedAt": "2026-12-07T08:23:47Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -17,7 +17,7 @@
     {
       "id": "cda010a8b1d6ea794a0f",
       "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "307 comments on Hacker News.",
+      "summary": "309 comments on Hacker News.",
       "publishedAt": "2026-12-06T16:04:41Z",
       "category": "research",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 869,
-          "comments": 307,
-          "observedAt": "2026-12-07T07:45:30Z"
+          "points": 877,
+          "comments": 309,
+          "observedAt": "2026-12-07T08:23:47Z"
         }
       ],
       "featured": false
@@ -38,7 +38,7 @@
     {
       "id": "a433a1cb678b1666646b",
       "title": "LLM UI smells and how to avoid them",
-      "summary": "299 comments on Hacker News.",
+      "summary": "303 comments on Hacker News.",
       "publishedAt": "2026-12-06T13:36:11Z",
       "category": "research",
       "source": {
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 911,
-          "comments": 299,
-          "observedAt": "2026-12-07T07:45:30Z"
+          "points": 922,
+          "comments": 303,
+          "observedAt": "2026-12-07T08:23:47Z"
         }
       ],
       "featured": false
@@ -70,9 +70,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
-          "points": 483,
+          "points": 484,
           "comments": 160,
-          "observedAt": "2026-12-07T06:58:56Z"
+          "observedAt": "2026-12-07T08:23:47Z"
         }
       ],
       "featured": false
@@ -407,19 +407,6 @@
       "featured": false
     },
     {
-      "id": "5eca8860eaebf67e9975",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/qwen4"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "67777179d913b4de496f",
       "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
       "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
@@ -467,6 +454,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
       },
       "discussions": [],
       "featured": false
