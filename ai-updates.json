@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:45:26Z",
+  "updatedAt": "2026-12-07T21:15:37Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "cda010a8b1d6ea794a0f",
       "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "338 comments on Hacker News.",
+      "summary": "339 comments on Hacker News.",
       "publishedAt": "2026-12-06T16:04:41Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 964,
-          "comments": 338,
-          "observedAt": "2026-12-07T19:47:15Z"
+          "points": 965,
+          "comments": 339,
+          "observedAt": "2026-12-07T21:15:37Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "a433a1cb678b1666646b",
       "title": "LLM UI smells and how to avoid them",
-      "summary": "345 comments on Hacker News.",
+      "summary": "346 comments on Hacker News.",
       "publishedAt": "2026-12-06T13:36:11Z",
       "category": "research",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1073,
-          "comments": 345,
-          "observedAt": "2026-12-07T20:45:26Z"
+          "points": 1076,
+          "comments": 346,
+          "observedAt": "2026-12-07T21:15:37Z"
         }
       ],
       "featured": false
