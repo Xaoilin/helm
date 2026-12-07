@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:45:02Z",
+  "updatedAt": "2026-12-07T22:16:39Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 966,
+          "points": 968,
           "comments": 339,
-          "observedAt": "2026-12-07T21:45:02Z"
+          "observedAt": "2026-12-07T22:16:39Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1077,
+          "points": 1079,
           "comments": 346,
-          "observedAt": "2026-12-07T21:45:02Z"
+          "observedAt": "2026-12-07T22:16:39Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "415333925118b1a867be",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "165 comments on Hacker News.",
+      "summary": "166 comments on Hacker News.",
       "publishedAt": "2026-12-05T15:38:36Z",
       "category": "coding",
       "source": {
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
-          "points": 486,
-          "comments": 165,
-          "observedAt": "2026-12-07T19:47:15Z"
+          "points": 487,
+          "comments": 166,
+          "observedAt": "2026-12-07T22:16:39Z"
         }
       ],
       "featured": false
@@ -130,9 +130,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50764475",
-          "points": 408,
+          "points": 409,
           "comments": 253,
-          "observedAt": "2026-12-07T19:47:15Z"
+          "observedAt": "2026-12-07T22:16:39Z"
         }
       ],
       "featured": false
@@ -211,9 +211,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 827,
+          "points": 828,
           "comments": 631,
-          "observedAt": "2026-12-07T17:15:52Z"
+          "observedAt": "2026-12-07T22:16:39Z"
         }
       ],
       "featured": false
@@ -433,6 +433,19 @@
       "featured": false
     },
     {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "67777179d913b4de496f",
       "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
       "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
@@ -454,19 +467,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "d630639f870089f46881",
-      "title": "Claude Platform: Claude Sonnet 4.5 retirement",
-      "summary": "We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API. All requests to this model on the Claude…",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement"
       },
       "discussions": [],
       "featured": false
