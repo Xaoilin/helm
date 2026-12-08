@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:44:55Z",
+  "updatedAt": "2026-12-08T16:19:12Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "115 comments on Hacker News.",
+      "summary": "118 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 405,
-          "comments": 115,
-          "observedAt": "2026-12-08T15:44:55Z"
+          "points": 410,
+          "comments": 118,
+          "observedAt": "2026-12-08T16:19:12Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "cda010a8b1d6ea794a0f",
       "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "344 comments on Hacker News.",
+      "summary": "345 comments on Hacker News.",
       "publishedAt": "2026-12-06T16:04:41Z",
       "category": "research",
       "source": {
@@ -76,8 +76,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
           "points": 977,
-          "comments": 344,
-          "observedAt": "2026-12-08T15:17:20Z"
+          "comments": 345,
+          "observedAt": "2026-12-08T16:19:12Z"
         }
       ],
       "featured": false
@@ -454,6 +454,19 @@
       "featured": false
     },
     {
+      "id": "5eca8860eaebf67e9975",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "67777179d913b4de496f",
       "title": "Claude Platform: Fast mode Claude Opus 4.8 removal",
       "summary": "We’ve removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: \"fast\" now return an error. Claude Opus 4.8 itself…",
@@ -462,19 +475,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "c2c406f1ba135460003c",
-      "title": "Claude Platform: Compliance api new projects experience",
-      "summary": "The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with…",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience"
       },
       "discussions": [],
       "featured": false
