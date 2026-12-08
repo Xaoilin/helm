@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:45:29Z",
+  "updatedAt": "2026-12-08T14:17:43Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "113 comments on Hacker News.",
+      "summary": "115 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 388,
-          "comments": 113,
-          "observedAt": "2026-12-08T13:45:29Z"
+          "points": 390,
+          "comments": 115,
+          "observedAt": "2026-12-08T14:17:43Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 976,
+          "points": 977,
           "comments": 342,
-          "observedAt": "2026-12-08T09:45:02Z"
+          "observedAt": "2026-12-08T14:17:43Z"
         }
       ],
       "featured": false
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1120,
+          "points": 1122,
           "comments": 351,
-          "observedAt": "2026-12-08T13:45:29Z"
+          "observedAt": "2026-12-08T14:17:43Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "415333925118b1a867be",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "169 comments on Hacker News.",
+      "summary": "170 comments on Hacker News.",
       "publishedAt": "2026-12-05T15:38:36Z",
       "category": "coding",
       "source": {
@@ -118,8 +118,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50774578",
           "points": 487,
-          "comments": 169,
-          "observedAt": "2026-12-08T05:45:38Z"
+          "comments": 170,
+          "observedAt": "2026-12-08T14:17:43Z"
         }
       ],
       "featured": false
