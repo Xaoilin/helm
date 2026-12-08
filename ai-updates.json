@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:19:12Z",
+  "updatedAt": "2026-12-08T16:45:18Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 410,
+          "points": 413,
           "comments": 118,
-          "observedAt": "2026-12-08T16:19:12Z"
+          "observedAt": "2026-12-08T16:45:18Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "cda010a8b1d6ea794a0f",
       "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "345 comments on Hacker News.",
+      "summary": "346 comments on Hacker News.",
       "publishedAt": "2026-12-06T16:04:41Z",
       "category": "research",
       "source": {
@@ -76,8 +76,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
           "points": 977,
-          "comments": 345,
-          "observedAt": "2026-12-08T16:19:12Z"
+          "comments": 346,
+          "observedAt": "2026-12-08T16:45:18Z"
         }
       ],
       "featured": false
@@ -253,9 +253,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 567,
+          "points": 568,
           "comments": 206,
-          "observedAt": "2026-12-08T04:18:53Z"
+          "observedAt": "2026-12-08T16:45:18Z"
         }
       ],
       "featured": false
