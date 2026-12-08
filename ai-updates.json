@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:23:01Z",
+  "updatedAt": "2026-12-08T12:45:26Z",
   "stories": [
     {
       "id": "8914fd3ef0b5b92c8744",
@@ -30,7 +30,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "110 comments on Hacker News.",
+      "summary": "111 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 382,
-          "comments": 110,
-          "observedAt": "2026-12-08T12:23:01Z"
+          "points": 384,
+          "comments": 111,
+          "observedAt": "2026-12-08T12:45:26Z"
         }
       ],
       "featured": false
