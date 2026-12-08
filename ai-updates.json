@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:45:34Z",
+  "updatedAt": "2026-12-08T21:15:33Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "352 comments on Hacker News.",
+      "summary": "369 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 469,
-          "comments": 352,
-          "observedAt": "2026-12-08T20:45:34Z"
+          "points": 497,
+          "comments": 369,
+          "observedAt": "2026-12-08T21:15:33Z"
         }
       ],
       "featured": false
@@ -114,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 429,
+          "points": 430,
           "comments": 119,
-          "observedAt": "2026-12-08T20:45:34Z"
+          "observedAt": "2026-12-08T21:15:33Z"
         }
       ],
       "featured": false
@@ -158,7 +158,7 @@
     {
       "id": "a433a1cb678b1666646b",
       "title": "LLM UI smells and how to avoid them",
-      "summary": "359 comments on Hacker News.",
+      "summary": "360 comments on Hacker News.",
       "publishedAt": "2026-12-06T13:36:11Z",
       "category": "research",
       "source": {
@@ -170,8 +170,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
           "points": 1130,
-          "comments": 359,
-          "observedAt": "2026-12-08T20:45:34Z"
+          "comments": 360,
+          "observedAt": "2026-12-08T21:15:33Z"
         }
       ],
       "featured": false
