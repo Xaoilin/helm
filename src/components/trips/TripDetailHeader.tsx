@@ -4,7 +4,7 @@ import TripStatusPill from './TripStatusPill';
 import './TripDetailHeader.css';
 
 export type TripsDetailTab = 'overview' | 'timeline' | 'bookings' | 'budget';
-export type TripsTab = TripsDetailTab | TripChecklistKind;
+export type TripsTab = TripsDetailTab | TripChecklistKind | 'flats';
 
 const TABS: Array<{ value: TripsTab; label: string }> = [
   { value: 'overview', label: 'Overview' },
@@ -13,6 +13,7 @@ const TABS: Array<{ value: TripsTab; label: string }> = [
   { value: 'budget', label: 'Budget' },
   { value: 'todo', label: 'To-do' },
   { value: 'packing', label: 'Packing' },
+  { value: 'flats', label: 'Flats' },
 ];
 
 /** The selected trip's title, dates, summary, actions and planner navigation. */

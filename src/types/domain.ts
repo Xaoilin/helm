@@ -393,6 +393,26 @@ export interface TripChecklistItem {
   completed: boolean;
 }
 
+export const TRIP_FLAT_STATUSES = ['saved', 'considering', 'contacted', 'viewing_scheduled', 'viewed', 'applying', 'applied', 'closed'] as const;
+export const TRIP_RENT_PERIODS = ['night', 'week', 'month', 'year'] as const;
+
+export interface TripFlat {
+  id: string;
+  title: string;
+  location: string;
+  listingUrl: string | null;
+  askingRent: number | null;
+  currency: string;
+  rentPeriod: (typeof TRIP_RENT_PERIODS)[number];
+  notes: string;
+  status: (typeof TRIP_FLAT_STATUSES)[number];
+  nextAction: string;
+  actionDate: string | null;
+  actionUrl: string | null;
+  viewingDate: string | null;
+  applicationDate: string | null;
+}
+
 export interface Trip {
   id: string;
   name: string;

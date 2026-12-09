@@ -6,6 +6,7 @@ import TripBudgetPanel from '../components/trips/TripBudgetPanel';
 import TripCalendarImportModal from '../components/trips/TripCalendarImportModal';
 import TripChecklistPanel from '../components/trips/TripChecklistPanel';
 import TripDetailHeader, { type TripsDetailTab, type TripsTab } from '../components/trips/TripDetailHeader';
+import TripFlatsPanel from '../components/trips/TripFlatsPanel';
 import TripEditModal from '../components/trips/TripEditModal';
 import TripItineraryEditor from '../components/trips/TripItineraryEditor';
 import TripLegEditor from '../components/trips/TripLegEditor';
@@ -40,31 +41,31 @@ export default function TripsSurface() {
 
   const [preferredTab, setPreferredTab] = useViewPreference<TripsDetailTab>('trips.tab', 'overview');
   const [overviewOnSelection, setOverviewOnSelection] = useState(false);
-  const [checklistTab, setChecklistTab] = useState<TripChecklistKind | null>(null);
+  const [tripSection, setTripSection] = useState<TripChecklistKind | 'flats' | null>(null);
   const [requestedTripId, setRequestedTripId] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [editor, setEditor] = useState<OpenEditor | null>(null);
   const calendarImport = useTripCalendarImport();
   const view = useTripPlannerView({ requestedTripId, searchQuery, today: todayStr, nowMs: now.getTime() });
   const { selectedTrip, legs, bookings, seedFor } = view;
-  const activeTab = checklistTab ?? (overviewOnSelection ? 'overview' : preferredTab);
+  const activeTab = tripSection ?? (overviewOnSelection ? 'overview' : preferredTab);
   const currency = selectedTrip?.budgetCurrency || TRIP_BUDGET.DEFAULT_CURRENCY;
   const closeEditor = () => setEditor(null);
 
   function selectTrip(tripId: string): void {
     setRequestedTripId(tripId);
     setOverviewOnSelection(true);
-    setChecklistTab(null);
+    setTripSection(null);
   }
 
   function setActiveTab(tab: TripsTab): void {
-    if (tab === 'todo' || tab === 'packing') {
-      setChecklistTab(tab);
+    if (tab === 'todo' || tab === 'packing' || tab === 'flats') {
+      setTripSection(tab);
       return;
     }
     setPreferredTab(tab);
     setOverviewOnSelection(false);
-    setChecklistTab(null);
+    setTripSection(null);
   }
 
   function editBookingById(bookingId: string): void {
@@ -80,6 +81,7 @@ export default function TripsSurface() {
           <TripOverviewTab
             legs={legs}
             nextBooking={view.nextBooking}
+            onShowFlats={() => setActiveTab('flats')}
             seedFor={seedFor}
           />
         );
@@ -122,6 +124,8 @@ export default function TripsSurface() {
             onEditBooking={editBookingById}
           />
         );
+      case 'flats':
+        return <TripFlatsPanel key={selectedTrip.id} tripId={selectedTrip.id} />;
       case 'todo':
       case 'packing':
         return <TripChecklistPanel key={selectedTrip.id} tripId={selectedTrip.id} kind={activeTab} />;
