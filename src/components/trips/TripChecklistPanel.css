@@ -126,8 +126,27 @@
   color: #a7afff;
 }
 
-.trip-checklist-row button {
+.trip-checklist-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.trip-checklist-row-actions button {
   max-width: 100%;
   overflow-wrap: anywhere;
   white-space: normal;
+}
+
+.trip-checklist-row-actions button[aria-disabled='true'] {
+  opacity: .6;
+  cursor: default;
+}
+
+@media (max-width: 560px) {
+  .trip-checklist-row-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
 }

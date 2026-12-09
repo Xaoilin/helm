@@ -2,6 +2,7 @@ import type { Page } from '@playwright/test';
 import { expect, test } from './support/helm-fixture';
 import type { Trip, TripChecklistItem } from '../src/types/domain';
 import { tripChecklistSchema } from '../src/services/backend/lifeContracts';
+import type { TripChecklistFields } from '../src/services/backend/lifeServiceApi';
 
 const timestamp = '2026-09-01T00:00:00.000Z';
 const trip: Trip = {
@@ -25,7 +26,8 @@ const seed: TripChecklistItem[] = [
 async function mockChecklist(page: Page) {
   const records = new Map([[trip.id, seed.map(item => ({ ...item }))], [otherTrip.id, []]]);
   const requestKeys: string[] = [];
-  const state = { reads: 0, completions: 0, denyRead: false, refuseAppend: false };
+  const edits: Array<{ itemId: string; fields: TripChecklistFields; key: string }> = [];
+  const state = { reads: 0, completions: 0, denyRead: false, refuseAppend: false, refuseEdit: false };
   await page.route(checklistPath, async route => {
     const request = route.request();
     const [, tripId, itemId] = checklistPath.exec(new URL(request.url()).pathname)!;
@@ -46,6 +48,14 @@ async function mockChecklist(page: Page) {
         const created = request.postDataJSON().items as TripChecklistItem[];
         expect(created).toHaveLength(1);
         items.push(...created.map(item => ({ ...item, completed: false })));
+      } else if (method === 'PUT') {
+        const fields = request.postDataJSON() as TripChecklistFields;
+        edits.push({ itemId, fields, key: request.headers()['idempotency-key'] });
+        if (state.refuseEdit) {
+          return route.fulfill({ status: 422, json: { code: 'edit_failed', message: 'Please retry saving these changes.' } });
+        }
+        const item = items.find(entry => entry.id === itemId)!;
+        Object.assign(item, { ...fields, dueDate: fields.dueDate, sourceUrl: fields.sourceUrl });
       } else if (method === 'PATCH') {
         state.completions += 1;
         const item = items.find(entry => entry.id === itemId)!;
@@ -56,7 +66,7 @@ async function mockChecklist(page: Page) {
     }
     return route.fulfill({ json: tripChecklistSchema.parse({ items: records.get(tripId) }) });
   });
-  return { records, requestKeys, state };
+  return { records, requestKeys, edits, state };
 }
 
 test('opens separate trip lists and confirms checked state, adding and removing through the service', async ({ page, scenario }, testInfo) => {
@@ -207,4 +217,83 @@ test('opens a to-do description as a bullet list without checking the task', asy
   await expect(details.getByRole('listitem')).toHaveCount(0);
   await expect(checkbox).not.toBeChecked();
   expect(state.completions).toBe(0);
+});
+
+test('edits To-do and Packing items in place and preserves completion', async ({ page, scenario }, testInfo) => {
+  await scenario({ initialSurface: 'trips', now: timestamp, stores: { trips: [trip] } });
+  const service = await mockChecklist(page);
+  const original = service.records.get(trip.id)!.find(item => item.id === 'train')!;
+  original.completed = true;
+  original.sourceUrl = 'https://example.test/train';
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto('/');
+  const tabs = page.getByRole('navigation', { name: 'Trip sections' });
+  await tabs.getByRole('button', { name: 'To-do' }).click();
+  const todo = page.getByRole('region', { name: 'To-do', exact: true });
+  const editTask = todo.getByRole('button', { name: 'Edit Check the airport train schedule' });
+  await editTask.focus();
+  await editTask.press('Enter');
+  const dialog = page.getByRole('dialog', { name: 'Edit task' });
+  const title = dialog.getByLabel('Title', { exact: true });
+  await expect(title).toBeFocused();
+  await expect(title).toHaveValue(original.title);
+  await expect(dialog.getByLabel('Phase')).toHaveValue('before_departure');
+  await expect(dialog.getByLabel('Notes (optional)')).toHaveValue(original.notes);
+  await expect(dialog.getByLabel('Due date (optional)')).toHaveValue('2026-09-30');
+  await expect(dialog.getByLabel('Source link (optional)')).toHaveValue('https://example.test/train');
+  await expect(dialog.getByRole('button', { name: 'Save changes' })).toBeInViewport();
+  await page.screenshot({ path: testInfo.outputPath('trip-edit-task-320.png') });
+  await dialog.getByRole('button', { name: 'Cancel' }).click();
+  await expect(editTask).toBeFocused();
+  expect(service.edits).toHaveLength(0);
+
+  await editTask.press('Enter');
+  await title.fill('Confirm the airport train timetable');
+  await dialog.getByLabel('Phase').selectOption('after_arrival');
+  await dialog.getByLabel('Notes (optional)').fill('- Check the replacement service.');
+  await dialog.getByLabel('Due date (optional)').fill('');
+  await dialog.getByLabel('Source link (optional)').fill('');
+  service.state.refuseEdit = true;
+  await dialog.getByRole('button', { name: 'Save changes' }).click();
+  await expect(dialog.getByRole('alert')).toHaveText('Please retry saving these changes.');
+  await expect(title).toHaveValue('Confirm the airport train timetable');
+  service.state.refuseEdit = false;
+  await dialog.getByRole('button', { name: 'Save changes' }).click();
+  await expect(dialog).toBeHidden();
+  const afterArrival = todo.getByRole('region', { name: 'After arrival' });
+  await expect(afterArrival.getByRole('checkbox', { name: 'Confirm the airport train timetable' })).toBeChecked();
+  await expect(afterArrival.getByRole('button', { name: 'Edit Confirm the airport train timetable' })).toBeFocused();
+  await expect(afterArrival.locator('time, a')).toHaveCount(0);
+  await expect(todo.getByRole('checkbox', { name: 'Check the airport train schedule' })).toHaveCount(0);
+  await expect(todo.getByRole('checkbox', { name: 'Confirm the airport train timetable' })).toHaveCount(1);
+  expect(service.edits).toHaveLength(2);
+  expect(service.edits[0]).toEqual(service.edits[1]);
+  expect(service.edits[1]).toMatchObject({
+    itemId: 'train',
+    fields: { group: 'after_arrival', title: 'Confirm the airport train timetable', notes: '- Check the replacement service.' },
+  });
+  expect(Object.keys(service.edits[1].fields).sort()).toEqual(['group', 'notes', 'title']);
+  expect(original).toMatchObject({ id: 'train', kind: 'todo', completed: true });
+  await afterArrival.scrollIntoViewIfNeeded();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.screenshot({ path: testInfo.outputPath('trip-edit-todo-320.png') });
+
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await tabs.getByRole('button', { name: 'Packing' }).click();
+  const packing = page.getByRole('region', { name: 'Packing', exact: true });
+  await packing.getByRole('button', { name: 'Edit Travel adapter' }).click();
+  const itemDialog = page.getByRole('dialog', { name: 'Edit item' });
+  await expect(itemDialog.getByLabel('Category')).toHaveValue('technology');
+  await expect(itemDialog.getByLabel('Notes (optional)')).toHaveValue('One for each room.');
+  await itemDialog.getByLabel('Title', { exact: true }).fill('Universal travel adapter');
+  await itemDialog.getByLabel('Due date (optional)').fill('2026-10-02');
+  await page.screenshot({ path: testInfo.outputPath('trip-edit-item-1440.png') });
+  await itemDialog.getByRole('button', { name: 'Save changes' }).click();
+  await expect(packing.getByRole('checkbox', { name: 'Universal travel adapter' })).toBeChecked();
+  await expect(packing.getByRole('checkbox', { name: 'Universal travel adapter' })).toHaveCount(1);
+  await expect(packing.locator('time')).toHaveAttribute('datetime', '2026-10-02');
+  expect(service.records.get(trip.id)?.find(item => item.id === 'plug')).toMatchObject({
+    id: 'plug', kind: 'packing', title: 'Universal travel adapter', completed: true,
+  });
+  await page.screenshot({ path: testInfo.outputPath('trip-edit-packing-1440.png') });
 });

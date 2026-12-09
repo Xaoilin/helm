@@ -1,56 +1,62 @@
 import { useId, useRef, useState, type FormEvent } from 'react';
 import { newWriteKey } from '../../services/backend/idempotencyKeys';
-import type { TripChecklistInput } from '../../services/backend/lifeServiceApi';
-import type { TripChecklistGroup, TripChecklistKind } from '../../types/domain';
+import type { TripChecklistFields } from '../../services/backend/lifeServiceApi';
+import type { TripChecklistGroup, TripChecklistItem, TripChecklistKind } from '../../types/domain';
 import EditorDialog from '../ui/EditorDialog';
 import { checklistGroupLabels, checklistGroups, checklistItemLabels, isChecklistSourceUrl } from './tripChecklistLabels';
 
 interface TripChecklistEditorProps {
   kind: TripChecklistKind;
+  item?: TripChecklistItem;
   saving: boolean;
   canWrite: boolean;
   error: string | null;
   onClose: () => void;
-  onSave: (item: TripChecklistInput, idempotencyKey: string) => Promise<void>;
+  onSave: (fields: TripChecklistFields, idempotencyKey: string) => Promise<void>;
+  restoreFocusFallback?: () => void;
 }
 
-export default function TripChecklistEditor({ kind, saving, canWrite, error, onClose, onSave }: TripChecklistEditorProps) {
+export default function TripChecklistEditor({ kind, item, saving, canWrite, error, onClose, onSave,
+  restoreFocusFallback }: TripChecklistEditorProps) {
   const formId = useId();
-  const [itemId] = useState(newWriteKey);
-  const [title, setTitle] = useState('');
-  const [group, setGroup] = useState<TripChecklistGroup>(checklistGroups[kind][0]);
-  const [notes, setNotes] = useState('');
-  const [dueDate, setDueDate] = useState('');
-  const [sourceUrl, setSourceUrl] = useState('');
+  const initialGroup = item?.group ?? checklistGroups[kind][0];
+  const [title, setTitle] = useState(item?.title ?? '');
+  const [group, setGroup] = useState<TripChecklistGroup>(initialGroup);
+  const [notes, setNotes] = useState(item?.notes ?? '');
+  const [dueDate, setDueDate] = useState(item?.dueDate ?? '');
+  const [sourceUrl, setSourceUrl] = useState(item?.sourceUrl ?? '');
   const lastSubmission = useRef<{ payload: string; key: string } | null>(null);
   const invalidSource = Boolean(sourceUrl.trim()) && !isChecklistSourceUrl(sourceUrl.trim());
-  const action = `Add ${checklistItemLabels[kind]}`;
-  const dirty = Boolean(title || notes || dueDate || sourceUrl || group !== checklistGroups[kind][0]);
+  const editorTitle = `${item ? 'Edit' : 'Add'} ${checklistItemLabels[kind]}`;
+  const dirty = title !== (item?.title ?? '') || group !== initialGroup
+    || notes !== (item?.notes ?? '') || dueDate !== (item?.dueDate ?? '') || sourceUrl !== (item?.sourceUrl ?? '');
+  const canSubmit = canWrite && Boolean(title.trim()) && !invalidSource && dirty;
 
   async function submit(event: FormEvent): Promise<void> {
     event.preventDefault();
-    if (!canWrite || !title.trim() || invalidSource) return;
-    const item: TripChecklistInput = {
-      id: itemId, kind, group, title: title.trim(), notes: notes.trim(),
+    if (!canSubmit) return;
+    const fields: TripChecklistFields = {
+      group, title: title.trim(), notes: notes.trim(),
       dueDate: dueDate || undefined, sourceUrl: sourceUrl.trim() || undefined,
     };
-    const payload = JSON.stringify(item);
+    const payload = JSON.stringify(fields);
     if (lastSubmission.current?.payload !== payload) lastSubmission.current = { payload, key: newWriteKey() };
-    await onSave(item, lastSubmission.current.key);
+    await onSave(fields, lastSubmission.current.key);
   }
 
   return (
     <EditorDialog
-      title={action}
+      title={editorTitle}
       onClose={onClose}
       initialFocus=".trip-checklist-title-input"
+      restoreFocusFallback={restoreFocusFallback}
       dirty={dirty}
       busy={saving}
       actions={requestClose => (
         <>
           <button type="button" className="btn btn-secondary" disabled={saving} onClick={requestClose}>Cancel</button>
-          <button type="submit" className="btn btn-primary" form={formId} disabled={!canWrite || !title.trim() || invalidSource}>
-            {saving ? 'Adding…' : action}
+          <button type="submit" className="btn btn-primary" form={formId} disabled={!canSubmit}>
+            {saving ? 'Saving…' : item ? 'Save changes' : editorTitle}
           </button>
         </>
       )}
@@ -69,7 +75,7 @@ export default function TripChecklistEditor({ kind, saving, canWrite, error, onC
               {checklistGroups[kind].map(value => <option value={value} key={value}>{checklistGroupLabels[value]}</option>)}
             </select>
           </div>
-          {kind === 'todo' && (
+          {(kind === 'todo' || item) && (
             <div className="form-group">
               <label htmlFor={`${formId}-due`}>Due date (optional)</label>
               <input id={`${formId}-due`} className="form-input" type="date" value={dueDate} onChange={event => setDueDate(event.target.value)} />

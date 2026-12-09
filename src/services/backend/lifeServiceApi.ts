@@ -160,6 +160,7 @@ export type ItineraryInput = Omit<TripItineraryItem, 'id' | 'createdAt' | 'updat
 export type BookingInput = Omit<TripBooking, 'id' | 'createdAt' | 'updatedAt'>;
 export type BudgetEntryInput = Omit<TripBudgetEntry, 'id' | 'createdAt' | 'updatedAt'>;
 export type TripChecklistInput = Omit<TripChecklistItem, 'notes' | 'completed'> & Partial<Pick<TripChecklistItem, 'notes' | 'completed'>>;
+export type TripChecklistFields = Pick<TripChecklistItem, 'group' | 'title' | 'notes' | 'dueDate' | 'sourceUrl'>;
 
 /** The app keeps unknown dates as empty strings; the service takes them as absent. */
 function blankToNull<T extends object>(value: T): T {
@@ -177,6 +178,12 @@ export async function getTripChecklist(tripId: string): Promise<TripChecklistIte
 export async function appendTripChecklistItem(tripId: string, item: TripChecklistInput, idempotencyKey: string): Promise<TripChecklistItem[]> {
   return (await callService(LIFE_BACKEND_URL, 'POST', path('trips', tripId, 'checklist', 'items'), tripChecklistSchema,
     { items: [item] }, { idempotencyKey })).items;
+}
+
+export async function updateTripChecklistItem(tripId: string, itemId: string, fields: TripChecklistFields,
+  idempotencyKey: string): Promise<TripChecklistItem[]> {
+  return (await callService(LIFE_BACKEND_URL, 'PUT', path('trips', tripId, 'checklist', 'items', itemId),
+    tripChecklistSchema, fields, { idempotencyKey })).items;
 }
 
 export async function setTripChecklistItemCompleted(tripId: string, itemId: string, completed: boolean): Promise<TripChecklistItem[]> {
