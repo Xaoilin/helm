@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:18:08Z",
+  "updatedAt": "2026-12-09T21:45:03Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "148 comments on Hacker News.",
+      "summary": "150 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 407,
-          "comments": 148,
-          "observedAt": "2026-12-09T21:18:08Z"
+          "points": 415,
+          "comments": 150,
+          "observedAt": "2026-12-09T21:45:03Z"
         }
       ],
       "featured": false
@@ -231,9 +231,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 482,
+          "points": 484,
           "comments": 190,
-          "observedAt": "2026-12-09T21:18:08Z"
+          "observedAt": "2026-12-09T21:45:03Z"
         }
       ],
       "featured": false
@@ -252,9 +252,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1066,
+          "points": 1072,
           "comments": 664,
-          "observedAt": "2026-12-09T21:18:08Z"
+          "observedAt": "2026-12-09T21:45:03Z"
         }
       ],
       "featured": false
@@ -273,9 +273,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 492,
+          "points": 493,
           "comments": 416,
-          "observedAt": "2026-12-09T21:18:08Z"
+          "observedAt": "2026-12-09T21:45:03Z"
         }
       ],
       "featured": false
@@ -346,9 +346,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 443,
+          "points": 444,
           "comments": 128,
-          "observedAt": "2026-12-09T20:18:53Z"
+          "observedAt": "2026-12-09T21:45:03Z"
         }
       ],
       "featured": false
@@ -401,9 +401,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1146,
+          "points": 1147,
           "comments": 366,
-          "observedAt": "2026-12-09T21:18:08Z"
+          "observedAt": "2026-12-09T21:45:03Z"
         }
       ],
       "featured": false
