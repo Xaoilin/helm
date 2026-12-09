@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:16:01Z",
+  "updatedAt": "2026-12-09T19:45:28Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -38,6 +38,27 @@
         "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "b5c656f20056f3c178e8",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "summary": "132 comments on Hacker News.",
+      "publishedAt": "2026-12-09T14:59:58Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://weightspacelabs.ai/theta/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50823377",
+          "points": 366,
+          "comments": 132,
+          "observedAt": "2026-12-09T19:45:28Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -147,7 +168,7 @@
     {
       "id": "c065b1239f22ca6f3462",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "189 comments on Hacker News.",
+      "summary": "190 comments on Hacker News.",
       "publishedAt": "2026-12-08T19:57:30Z",
       "category": "research",
       "source": {
@@ -158,9 +179,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 470,
-          "comments": 189,
-          "observedAt": "2026-12-09T19:16:01Z"
+          "points": 475,
+          "comments": 190,
+          "observedAt": "2026-12-09T19:45:28Z"
         }
       ],
       "featured": false
@@ -168,7 +189,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "662 comments on Hacker News.",
+      "summary": "663 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -179,9 +200,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1046,
-          "comments": 662,
-          "observedAt": "2026-12-09T19:16:01Z"
+          "points": 1048,
+          "comments": 663,
+          "observedAt": "2026-12-09T19:45:28Z"
         }
       ],
       "featured": false
@@ -189,7 +210,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "414 comments on Hacker News.",
+      "summary": "416 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -200,9 +221,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 473,
-          "comments": 414,
-          "observedAt": "2026-12-09T19:16:01Z"
+          "points": 484,
+          "comments": 416,
+          "observedAt": "2026-12-09T19:45:28Z"
         }
       ],
       "featured": false
@@ -448,19 +469,6 @@
           "observedAt": "2026-12-08T20:17:13Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "56d181441129aabe729d",
-      "title": "Claude Code v2.1.336",
-      "summary": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console…",
-      "publishedAt": "2026-12-03T20:16:11Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
