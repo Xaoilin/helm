@@ -14,15 +14,26 @@ import {
 
 import { approveOAuthConsent } from '../services/oauthConsent';
 
-type ConsentArea = 'Inventory' | 'Employment' | 'Equity' | 'Finance' | 'Trips' | 'Trip Checklists';
-
-const CONSENT_AREA_DOMAINS: Record<ConsentArea, OAuthClientDomain> = {
+const CONSENT_AREA_DOMAINS = {
   Inventory: 'inventory',
   Employment: 'employment',
   Equity: 'equity',
   Finance: 'finance',
   Trips: 'trips',
   'Trip Checklists': 'checklists',
+  'Edit Trip Checklists': 'checklistedit',
+} satisfies Record<string, OAuthClientDomain>;
+
+type ConsentArea = keyof typeof CONSENT_AREA_DOMAINS;
+const CONSENT_AREAS = Object.keys(CONSENT_AREA_DOMAINS) as ConsentArea[];
+const CONSENT_AREA_DESCRIPTIONS: Record<ConsentArea, string> = {
+  Inventory: 'Owned items, materials and open needs',
+  Employment: 'Jobs, applications, updates and next actions',
+  Equity: 'Stocks, options, plans and next actions',
+  Finance: 'Banking reviews, spending and loans',
+  Trips: 'Travel plans, routes and bookings',
+  'Trip Checklists': 'Read and add to-do and packing items and their steps',
+  'Edit Trip Checklists': 'Read and edit existing to-do and packing items',
 };
 
 function errorMessage(error: unknown): string {
@@ -98,6 +109,7 @@ export default function OAuthConsentPage() {
   let redirectHost = details.redirect_uri;
   try { redirectHost = new URL(details.redirect_uri).host; } catch { /* show the server-validated redirect */ }
   const requestedScope = details.scope.trim() || 'Account identity';
+  const checklistScope = access === 'Trip Checklists' || access === 'Edit Trip Checklists';
   return (
     <ConsentShell>
       <div className="oauth-consent-client"><div aria-hidden="true">S1</div><span>wants to connect</span><strong>{details.client.name || 'Codex client'}</strong></div>
@@ -105,20 +117,23 @@ export default function OAuthConsentPage() {
       <p className="oauth-consent-account">Signed in as {details.user.email || auth.authUser.email}</p>
       <fieldset className="oauth-consent-domains" disabled={busy !== null}>
         <legend>Approve one area</legend>
-        {(['Inventory', 'Employment', 'Equity', 'Finance', 'Trips', 'Trip Checklists'] as const).map(domain => (
+        {CONSENT_AREAS.map(domain => (
           <label key={domain}>
             <input type="radio" name="client-access" value={domain} checked={access === domain} onChange={() => setAccess(domain)} />
-            <span><strong>{domain}</strong><small>{{ Inventory: 'Owned items, materials and open needs', Employment: 'Jobs, applications, updates and next actions', Equity: 'Stocks, options, plans and next actions', Finance: 'Banking reviews, spending and loans', Trips: 'Travel plans, routes and bookings', 'Trip Checklists': 'To-do and packing items' }[domain]}</small></span>
+            <span><strong>{domain}</strong><small>{CONSENT_AREA_DESCRIPTIONS[domain]}</small></span>
           </label>
         ))}
       </fieldset>
       {access && (
       <div className="oauth-consent-boundary">
         <h2>With {access} access, this client can</h2>
-        {access === 'Trip Checklists' ? (
+        {checklistScope ? (
           <ul>
             <li>Read To-do and Packing items on an individual trip by its ID.</li>
-            <li>Add new checklist items to the trip you choose.</li>
+            <li>{access === 'Edit Trip Checklists'
+              ? 'Edit the title, notes, group, due date and source link of existing items.'
+              : 'Add new checklist items to the trip you choose.'}</li>
+            {access === 'Trip Checklists' && <li>Add steps to checklist items on that trip.</li>}
           </ul>
         ) : access === 'Trips' ? (
           <ul>
@@ -149,9 +164,15 @@ export default function OAuthConsentPage() {
         )}
         <h2>This approval does not allow</h2>
         <ul>
-          <li>Access to {access === 'Trip Checklists' ? 'Trip bookings, Inventory, Employment, Equity and finance records' : access === 'Trips' ? 'Inventory, Employment, Equity and finance records' : access === 'Finance' ? 'Inventory, Employment, Equity and other finance records' : access === 'Equity' ? 'Inventory, Employment, banking and other finance data' : `${access === 'Employment' ? 'Inventory' : 'Employment'}, Equity and other finance data`}, chats, calendars, secrets, settings, or account snapshots.</li>
+          <li>Access to {checklistScope ? 'Trip bookings, Inventory, Employment, Equity and finance records' : access === 'Trips' ? 'Inventory, Employment, Equity and finance records' : access === 'Finance' ? 'Inventory, Employment, Equity and other finance records' : access === 'Equity' ? 'Inventory, Employment, banking and other finance data' : `${access === 'Employment' ? 'Inventory' : 'Employment'}, Equity and other finance data`}, chats, calendars, secrets, settings, or account snapshots.</li>
           <li>Access to another Sabah One account.</li>
-          <li>{access === 'Trip Checklists' ? 'Changing or removing existing checklist items, making reservations or payments.' : access === 'Trips' ? 'Changing existing trip records, making reservations or payments.' : access === 'Finance' ? 'Accessing banks directly, moving money, taking loans or making repayments.' : access === 'Equity' ? 'Trading shares, exercising options, moving money or contacting your employer.' : access === 'Employment' ? 'Reading your email, sending messages or submitting job applications.' : 'Automatic purchases.'}</li>
+          <li>{access === 'Edit Trip Checklists'
+            ? 'Adding, checking off or removing checklist items or their steps, making reservations or payments.'
+            : access === 'Trip Checklists' ? 'Editing, checking off or removing existing items or steps, making reservations or payments.'
+              : access === 'Trips' ? 'Changing existing trip records, making reservations or payments.'
+                : access === 'Finance' ? 'Accessing banks directly, moving money, taking loans or making repayments.'
+                  : access === 'Equity' ? 'Trading shares, exercising options, moving money or contacting your employer.'
+                    : access === 'Employment' ? 'Reading your email, sending messages or submitting job applications.' : 'Automatic purchases.'}</li>
         </ul>
       </div>
       )}

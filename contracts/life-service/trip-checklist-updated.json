@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "PUT",
+    "path": "/api/life/v1/trips/fixture-trip/checklist/items/fixture-task"
+  },
+  "status": 200,
+  "body": {
+    "items": [
+      {
+        "id": "fixture-packing",
+        "kind": "packing",
+        "group": "technology",
+        "title": "Travel adapter",
+        "notes": "",
+        "completed": true
+      },
+      {
+        "id": "fixture-task",
+        "kind": "todo",
+        "group": "before_departure",
+        "title": "Confirm the airport train timetable",
+        "notes": "Check the replacement service.",
+        "completed": false
+      }
+    ]
+  }
+}

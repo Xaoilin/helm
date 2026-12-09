@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react';
+
 interface DescriptionBlock {
   bullets: boolean;
   lines: string[];
@@ -24,16 +26,21 @@ function descriptionBlocks(notes: string): DescriptionBlock[] {
   return blocks;
 }
 
-export default function TripChecklistDescription({ title, notes }: { title: string; notes: string }) {
+export default function TripChecklistDescription({ title, notes, children }: { title: string; notes: string; children: ReactNode }) {
   return (
     <details className="trip-checklist-description">
       <summary aria-label={`Details for ${title}`}>Details</summary>
-      <div className="trip-checklist-description-body trip-checklist-muted">
-        {descriptionBlocks(notes).map(({ bullets, lines }, index) => bullets ? (
-          <ul key={index}>
-            {lines.map((line, lineIndex) => <li key={lineIndex}>{line}</li>)}
-          </ul>
-        ) : <p key={index}>{lines.join('\n')}</p>)}
+      <div className="trip-checklist-description-body">
+        {notes.trim() && (
+          <div className="trip-checklist-note-blocks trip-checklist-muted">
+            {descriptionBlocks(notes).map(({ bullets, lines }, index) => bullets ? (
+              <ul key={index}>
+                {lines.map((line, lineIndex) => <li key={lineIndex}>{line}</li>)}
+              </ul>
+            ) : <p key={index}>{lines.join('\n')}</p>)}
+          </div>
+        )}
+        {children}
       </div>
     </details>
   );

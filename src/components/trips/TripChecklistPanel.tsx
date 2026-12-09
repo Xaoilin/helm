@@ -1,33 +1,37 @@
-import { useId, useState } from 'react';
+import { useId, useRef, useState } from 'react';
+import { newWriteKey } from '../../services/backend/idempotencyKeys';
 import {
-  appendTripChecklistItem, deleteTripChecklistItem, setTripChecklistItemCompleted,
-  type TripChecklistInput,
+  appendTripChecklistItem, deleteTripChecklistItem, setTripChecklistItemCompleted, updateTripChecklistItem,
+  type TripChecklistFields,
 } from '../../services/backend/lifeServiceApi';
 import { formatDate } from '../../services/tripDisplay';
 import type { TripChecklistItem, TripChecklistKind } from '../../types/domain';
 import { ServiceStatusBanner } from '../common/ServiceStatusBanner';
 import TripChecklistDescription from './TripChecklistDescription';
 import TripChecklistEditor from './TripChecklistEditor';
+import TripChecklistSteps, { type TripChecklistStepActions } from './TripChecklistSteps';
 import { checklistGroupLabels, checklistGroups, checklistItemLabels, checklistLabels, isChecklistSourceUrl } from './tripChecklistLabels';
 import { useTripChecklist } from './useTripChecklist';
 import './TripChecklistPanel.css';
 
 interface TripChecklistRowProps {
+  tripId: string;
   item: TripChecklistItem;
-  disabled: boolean;
+  checklist: TripChecklistStepActions;
   onToggle: (item: TripChecklistItem, completed: boolean) => void;
+  onEdit: (item: TripChecklistItem) => void;
   onRemove: (item: TripChecklistItem) => void;
 }
 
-function TripChecklistRow({ item, disabled, onToggle, onRemove }: TripChecklistRowProps) {
+function TripChecklistRow({ tripId, item, checklist, onToggle, onEdit, onRemove }: TripChecklistRowProps) {
   const checkboxId = useId();
+  const disabled = !checklist.canWrite;
   return (
     <li className="trip-checklist-row">
       <input id={checkboxId} type="checkbox" checked={item.completed} disabled={disabled}
         onChange={event => onToggle(item, event.target.checked)} />
       <div className="trip-checklist-row-details">
         <label htmlFor={checkboxId} className="trip-checklist-item-title">{item.title}</label>
-        {item.kind === 'packing' && item.notes && <p className="trip-checklist-notes trip-checklist-muted">{item.notes}</p>}
         {(item.dueDate || item.sourceUrl) && (
           <div className="trip-checklist-item-meta trip-checklist-muted">
             {item.dueDate && <time dateTime={item.dueDate}>Due {formatDate(item.dueDate)}</time>}
@@ -37,16 +41,29 @@ function TripChecklistRow({ item, disabled, onToggle, onRemove }: TripChecklistR
           </div>
         )}
       </div>
-      <button type="button" className="btn btn-secondary btn-sm" onClick={() => onRemove(item)} disabled={disabled}
-        aria-label={`Remove ${item.title}`}>Remove</button>
-      {item.kind === 'todo' && item.notes.trim() && <TripChecklistDescription title={item.title} notes={item.notes} />}
+      <div className="trip-checklist-row-actions">
+        <button type="button" className="btn btn-secondary btn-sm" aria-disabled={disabled}
+          onClick={() => { if (!disabled) onEdit(item); }} aria-label={`Edit ${item.title}`} data-edit-item={item.id}>Edit</button>
+        <button type="button" className="btn btn-secondary btn-sm" onClick={() => onRemove(item)} disabled={disabled}
+          aria-label={`Remove ${item.title}`}>Remove</button>
+      </div>
+      <TripChecklistDescription title={item.title} notes={item.notes}>
+        <TripChecklistSteps tripId={tripId} item={item} checklist={checklist} />
+      </TripChecklistDescription>
     </li>
   );
 }
 
+interface ChecklistEditorTarget {
+  id: string;
+  kind: TripChecklistKind;
+  item?: TripChecklistItem;
+}
+
 export default function TripChecklistPanel({ tripId, kind }: { tripId: string; kind: TripChecklistKind }) {
   const headingId = useId();
-  const [addingKind, setAddingKind] = useState<TripChecklistKind | null>(null);
+  const panelRef = useRef<HTMLElement>(null);
+  const [editor, setEditor] = useState<ChecklistEditorTarget | null>(null);
   const checklist = useTripChecklist(tripId);
   const activeItems = checklist.items?.filter(item => item.kind === kind) ?? [];
   const completedCount = activeItems.filter(item => item.completed).length;
@@ -59,26 +76,39 @@ export default function TripChecklistPanel({ tripId, kind }: { tripId: string; k
     }
   }
 
-  async function add(item: TripChecklistInput, idempotencyKey: string): Promise<void> {
-    const confirmed = await checklist.save(() => appendTripChecklistItem(tripId, item, idempotencyKey));
-    if (confirmed) setAddingKind(null);
+  function openEditor(item?: TripChecklistItem): void {
+    checklist.clearWriteError();
+    setEditor({ id: item?.id ?? newWriteKey(), kind, item });
+  }
+
+  async function save(fields: TripChecklistFields, idempotencyKey: string): Promise<void> {
+    if (!editor) return;
+    const { item, id, kind } = editor;
+    const confirmed = await checklist.save(() => item
+      ? updateTripChecklistItem(tripId, id, fields, idempotencyKey)
+      : appendTripChecklistItem(tripId, { ...fields, id, kind }, idempotencyKey));
+    if (confirmed) setEditor(null);
+  }
+
+  function restoreEditorFocus(): void {
+    if (!editor) return;
+    const panel = panelRef.current;
+    const action = panel?.querySelector<HTMLButtonElement>(`[data-edit-item="${CSS.escape(editor.id)}"]`);
+    (action ?? panel)?.focus();
   }
 
   return (
-    <section className="trip-checklist" aria-labelledby={headingId} aria-busy={checklist.loading || checklist.saving}>
+    <section className="trip-checklist" ref={panelRef} tabIndex={-1} aria-labelledby={headingId} aria-busy={checklist.loading || checklist.saving}>
       <div className="card trip-checklist-header">
         <div>
           <h3 id={headingId}>{checklistLabels[kind]}</h3>
           {activeItems.length > 0 && <p className="trip-checklist-muted">{completedCount} of {activeItems.length} checked</p>}
         </div>
-        <button type="button" className="btn btn-primary" disabled={!canWrite} onClick={() => {
-          checklist.clearWriteError();
-          setAddingKind(kind);
-        }}>Add {checklistItemLabels[kind]}</button>
+        <button type="button" className="btn btn-primary" disabled={!canWrite} onClick={() => openEditor()}>Add {checklistItemLabels[kind]}</button>
       </div>
 
       <ServiceStatusBanner label="Checklist could not be loaded" error={checklist.loadError} onRetry={() => { void checklist.refresh(); }} />
-      {!addingKind && checklist.writeError &&
+      {!editor && checklist.writeError &&
         <p className="info-box warning" role="alert">Checklist change could not be saved. {checklist.writeError}</p>}
       {!checklist.items && checklist.loading && <p className="trip-checklist-muted" role="status">Loading checklist…</p>}
       {checklist.items && activeItems.length === 0 && <p className="card trip-checklist-empty">No {kind === 'todo' ? 'tasks' : 'packing items'} yet.</p>}
@@ -88,16 +118,16 @@ export default function TripChecklistPanel({ tripId, kind }: { tripId: string; k
           <h4 id={`${headingId}-${group}`}>{checklistGroupLabels[group]}</h4>
           <ul>
             {items.map(item => (
-              <TripChecklistRow key={item.id} item={item} disabled={!canWrite} onRemove={remove}
+              <TripChecklistRow key={item.id} tripId={tripId} item={item} checklist={checklist} onEdit={openEditor} onRemove={remove}
                 onToggle={(entry, completed) => { void checklist.save(() => setTripChecklistItemCompleted(tripId, entry.id, completed)); }} />
             ))}
           </ul>
         </section>
       ))}
 
-      {addingKind && <TripChecklistEditor
-        kind={addingKind} saving={checklist.saving} canWrite={canWrite} error={checklist.writeError}
-        onClose={() => { checklist.clearWriteError(); setAddingKind(null); }} onSave={add}
+      {editor && <TripChecklistEditor
+        kind={editor.kind} item={editor.item} saving={checklist.saving} canWrite={canWrite} error={checklist.writeError}
+        onClose={() => { checklist.clearWriteError(); setEditor(null); }} onSave={save} restoreFocusFallback={restoreEditorFocus}
       />}
     </section>
   );
