@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:45:28Z",
+  "updatedAt": "2026-12-09T20:18:53Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "132 comments on Hacker News.",
+      "summary": "140 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 366,
-          "comments": 132,
-          "observedAt": "2026-12-09T19:45:28Z"
+          "points": 381,
+          "comments": 140,
+          "observedAt": "2026-12-09T20:18:53Z"
         }
       ],
       "featured": false
@@ -189,7 +189,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "663 comments on Hacker News.",
+      "summary": "664 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -200,9 +200,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1048,
-          "comments": 663,
-          "observedAt": "2026-12-09T19:45:28Z"
+          "points": 1053,
+          "comments": 664,
+          "observedAt": "2026-12-09T20:18:53Z"
         }
       ],
       "featured": false
@@ -221,9 +221,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 484,
+          "points": 487,
           "comments": 416,
-          "observedAt": "2026-12-09T19:45:28Z"
+          "observedAt": "2026-12-09T20:18:53Z"
         }
       ],
       "featured": false
@@ -283,7 +283,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "127 comments on Hacker News.",
+      "summary": "128 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -295,8 +295,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
           "points": 443,
-          "comments": 127,
-          "observedAt": "2026-12-09T16:47:06Z"
+          "comments": 128,
+          "observedAt": "2026-12-09T20:18:53Z"
         }
       ],
       "featured": false
