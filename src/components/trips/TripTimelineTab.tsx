@@ -68,6 +68,13 @@ export default function TripTimelineTab({
         <button className="btn btn-primary" onClick={() => onOpenLegEditor()}>+ Add Destination</button>
       </div>
 
+      {trip.notes && (
+        <section className="card" aria-labelledby="trip-notes-heading" style={{ padding: 18, marginBottom: 0 }}>
+          <h3 id="trip-notes-heading" style={{ fontSize: 16, margin: '0 0 8px' }}>Trip Notes</h3>
+          <p style={{ margin: 0, fontSize: 13, lineHeight: 1.7, color: '#9ea4c5', whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{trip.notes}</p>
+        </section>
+      )}
+
       {legs.length === 0 ? (
         <div className="empty-state" role="status">
           <div className="empty-icon">&#127963;&#65039;</div>

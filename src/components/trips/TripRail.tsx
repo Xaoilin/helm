@@ -19,7 +19,7 @@ export default function TripRail({
   onSelect: (tripId: string) => void;
 }) {
   return (
-    <aside className="card" style={{ padding: 18, display: 'grid', gap: 14, alignContent: 'start' }}>
+    <aside className="card" style={{ padding: 18, marginBottom: 0, display: 'grid', gap: 14, alignContent: 'start' }}>
       <input
         className="form-input"
         value={searchQuery}
@@ -53,7 +53,6 @@ export default function TripRail({
                 <TripStatusPill status={trip.status} />
               </div>
               <div style={{ fontSize: 12, color: '#8b8fa3' }}>{formatTripRange(trip.startDate, trip.endDate)}</div>
-              <div style={{ fontSize: 12, color: '#9ea4c5' }}>{trip.summary || 'No summary yet.'}</div>
               <div style={{ fontSize: 12, color: '#6b6f85' }}>
                 {tripLegs.length === 0
                   ? 'No destinations yet'

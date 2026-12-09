@@ -198,5 +198,10 @@ test('Plan Trip keeps aligned spacing and readable states at large text', async 
   await page.screenshot({ path: testInfo.outputPath('trip-large-text-320x568.png') });
   await next.click();
   await expect(steps.locator('[aria-current="step"]')).toHaveText('route');
-  await expect(dialog.getByLabel('Start date for destination 1')).toBeAttached();
+  const destination = dialog.getByRole('group', { name: 'Destination 1', exact: true });
+  await expect(destination.getByLabel('Arrival date', { exact: true })).toBeAttached();
+  const departure = destination.getByLabel('Departure date', { exact: true });
+  await departure.scrollIntoViewIfNeeded();
+  await expect(departure).toBeInViewport({ ratio: 1 });
+  await page.screenshot({ path: testInfo.outputPath('trip-route-320x568.png') });
 });

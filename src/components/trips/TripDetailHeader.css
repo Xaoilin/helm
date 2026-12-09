@@ -1,0 +1,25 @@
+.trip-sections.tabs {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .trip-sections.tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .trip-sections .tab {
+    padding-inline: 6px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 370px) {
+  .trip-sections.tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -59,7 +59,7 @@ export function useTripPlannerView({ requestedTripId, searchQuery, today, nowMs 
   const itineraryByDay = useMemo(() => groupItineraryByDay(itinerary), [itinerary]);
   const bookingsByDay = useMemo(() => groupBookingsByDay(legs, bookings), [legs, bookings]);
   const nextBooking = useMemo(
-    () => bookings.find(booking => isUpcomingBooking(booking, nowMs)) || bookings[0] || null,
+    () => bookings.find(booking => isUpcomingBooking(booking, nowMs)) ?? null,
     [bookings, nowMs],
   );
 
