@@ -124,9 +124,9 @@ export default function TripPlanWizard({ today, onClose, onCreated }: {
       {step === 'route' && (
         <div style={{ display: 'grid', gap: 12 }}>
           {draft.routeDrafts.map((leg, index) => (
-            <div key={leg.id} className="card" style={{ padding: 14, display: 'grid', gap: 10, background: '#141926' }}>
+            <div key={leg.id} className="card" role="group" aria-labelledby={`destination-${leg.id}`} style={{ padding: 14, display: 'grid', gap: 10, background: '#141926' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, alignItems: 'center' }}>
-                <div style={{ fontWeight: 700 }}>Destination {index + 1}</div>
+                <div id={`destination-${leg.id}`} style={{ fontWeight: 700 }}>Destination {index + 1}</div>
                 {draft.routeDrafts.length > 1 && <button className="btn btn-danger btn-sm" onClick={() => removeRouteDraft(leg.id)}>Remove</button>}
               </div>
               <div className="editor-field-grid">
@@ -134,8 +134,14 @@ export default function TripPlanWizard({ today, onClose, onCreated }: {
                 <input aria-label={`City for destination ${index + 1}`} className="form-input" value={leg.city} onChange={event => updateRouteDraft(leg.id, { city: event.target.value })} placeholder="City" />
               </div>
               <div className="editor-field-grid">
-                <input aria-label={`Start date for destination ${index + 1}`} className="form-input" type="date" value={leg.startDate} onChange={event => updateRouteDraft(leg.id, { startDate: event.target.value })} />
-                <input aria-label={`End date for destination ${index + 1}`} className="form-input" type="date" value={leg.endDate} onChange={event => updateRouteDraft(leg.id, { endDate: event.target.value })} />
+                <div className="form-group">
+                  <label htmlFor={`arrival-${leg.id}`}>Arrival date</label>
+                  <input id={`arrival-${leg.id}`} className="form-input" type="date" value={leg.startDate} onChange={event => updateRouteDraft(leg.id, { startDate: event.target.value })} />
+                </div>
+                <div className="form-group">
+                  <label htmlFor={`departure-${leg.id}`}>Departure date</label>
+                  <input id={`departure-${leg.id}`} className="form-input" type="date" value={leg.endDate} onChange={event => updateRouteDraft(leg.id, { endDate: event.target.value })} />
+                </div>
               </div>
             </div>
           ))}

@@ -37,7 +37,9 @@ export default function TripsSurface() {
   const now = new Date();
   const todayStr = toLocalDateStr(now);
 
-  const [activeTab, setActiveTab] = useViewPreference<TripsTab>('trips.tab', 'overview');
+  const [preferredTab, setPreferredTab] = useViewPreference<TripsTab>('trips.tab', 'overview');
+  const [overviewOnSelection, setOverviewOnSelection] = useState(false);
+  const activeTab = overviewOnSelection ? 'overview' : preferredTab;
   const [requestedTripId, setRequestedTripId] = useState<string | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [editor, setEditor] = useState<OpenEditor | null>(null);
@@ -49,6 +51,12 @@ export default function TripsSurface() {
 
   function selectTrip(tripId: string): void {
     setRequestedTripId(tripId);
+    setOverviewOnSelection(true);
+  }
+
+  function setActiveTab(tab: TripsTab): void {
+    setPreferredTab(tab);
+    setOverviewOnSelection(false);
   }
 
   function editBookingById(bookingId: string): void {
@@ -62,15 +70,9 @@ export default function TripsSurface() {
       case 'overview':
         return (
           <TripOverviewTab
-            trip={selectedTrip}
             legs={legs}
-            bookingCount={bookings.length}
-            planCount={view.itinerary.length}
             nextBooking={view.nextBooking}
             seedFor={seedFor}
-            currency={currency}
-            budgetTotals={view.budgetTotals}
-            ledgerCount={view.budgetLedger.length}
           />
         );
       case 'timeline':
@@ -181,8 +183,6 @@ export default function TripsSurface() {
                 <>
                   <TripDetailHeader
                     trip={selectedTrip}
-                    destinationCount={legs.length}
-                    bookingCount={bookings.length}
                     activeTab={activeTab}
                     onTabChange={setActiveTab}
                     onEdit={() => setEditor({ type: 'trip' })}
