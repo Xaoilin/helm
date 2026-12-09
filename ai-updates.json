@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:18:01Z",
+  "updatedAt": "2026-12-09T22:45:01Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "154 comments on Hacker News.",
+      "summary": "155 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 434,
-          "comments": 154,
-          "observedAt": "2026-12-09T22:18:01Z"
+          "points": 441,
+          "comments": 155,
+          "observedAt": "2026-12-09T22:45:01Z"
         }
       ],
       "featured": false
@@ -231,9 +231,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 487,
+          "points": 488,
           "comments": 193,
-          "observedAt": "2026-12-09T22:18:01Z"
+          "observedAt": "2026-12-09T22:45:01Z"
         }
       ],
       "featured": false
@@ -252,9 +252,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1075,
+          "points": 1077,
           "comments": 664,
-          "observedAt": "2026-12-09T22:18:01Z"
+          "observedAt": "2026-12-09T22:45:01Z"
         }
       ],
       "featured": false
@@ -262,7 +262,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "416 comments on Hacker News.",
+      "summary": "417 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -273,9 +273,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 493,
-          "comments": 416,
-          "observedAt": "2026-12-09T21:45:03Z"
+          "points": 494,
+          "comments": 417,
+          "observedAt": "2026-12-09T22:45:01Z"
         }
       ],
       "featured": false
