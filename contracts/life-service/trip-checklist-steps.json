@@ -12,6 +12,8 @@
         "group": "technology",
         "title": "Travel adapter",
         "notes": "",
+        "dueDate": null,
+        "sourceUrl": null,
         "completed": true,
         "steps": [
           {
