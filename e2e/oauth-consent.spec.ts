@@ -47,6 +47,7 @@ for (const width of [1440, 390]) {
     const checklists = page.getByRole('radio', { name: /^Trip Checklists/ });
     await checklists.check();
     await expect(page.getByText('Add new checklist items to the trip you choose.')).toBeVisible();
+    await expect(page.getByText('Add steps to checklist items on that trip.')).toBeVisible();
     const allowChecklists = page.getByRole('button', { name: 'Allow Trip Checklists' });
     await expect(allowChecklists).toBeEnabled();
     await allowChecklists.scrollIntoViewIfNeeded();

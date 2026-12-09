@@ -382,6 +382,12 @@ export const TRIP_PACKING_GROUPS = ['documents', 'technology', 'clothing', 'toil
 export type TripChecklistKind = 'todo' | 'packing';
 export type TripChecklistGroup = (typeof TRIP_TODO_GROUPS)[number] | (typeof TRIP_PACKING_GROUPS)[number];
 
+export interface TripChecklistStep {
+  id: string;
+  title: string;
+  completed: boolean;
+}
+
 export interface TripChecklistItem {
   id: string;
   kind: TripChecklistKind;
@@ -391,6 +397,7 @@ export interface TripChecklistItem {
   dueDate?: string;
   sourceUrl?: string;
   completed: boolean;
+  steps?: TripChecklistStep[];
 }
 
 export interface Trip {
