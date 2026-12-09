@@ -40,6 +40,12 @@ const stores = {
     startDate: '2026-08-29', endDate: '2026-08-30', budgetCurrency: 'GBP', budgetTotal: 20000, ...dates }],
   tripLegs: [{ id: 'leg', tripId: 'weekend', country: 'United Kingdom', city: 'Cambridge',
     startDate: '2026-08-29', endDate: '2026-08-30', sortOrder: 0, ...dates }],
+  tripChecklists: { weekend: [
+    { id: 'ticket', kind: 'todo', group: 'before_departure', title: 'Check the exhibition admission time',
+      notes: 'Have the ticket to hand.', dueDate: '2026-08-29', sourceUrl: 'https://example.test/exhibition', completed: false },
+    { id: 'chargers', kind: 'packing', group: 'technology', title: 'Charging cable and travel adapter',
+      notes: 'One small travel pouch for both.', completed: true },
+  ] },
   knowledgeTopics: [{ id: 'workshop', name: 'Workshop notes', description: '', icon: '📓', color: '#8491aa', sortOrder: 0, ...dates }],
   knowledgeEntries: [{ id: 'checklist', topicId: 'workshop', title: 'The workshop checklist',
     content: 'Bring the catalogue and multimeter.', sources: [], tags: ['workshop'], ...dates }],
@@ -171,6 +177,12 @@ for (const surface of Object.keys(views) as (keyof typeof views)[]) {
       await tab.click();
       if (surface === 'finance' && label === 'Overview') {
         await main.locator('summary').filter({ hasText: 'What needs to change' }).first().click();
+      }
+      if (surface === 'trips' && label === 'To-do') {
+        await expect(main.getByRole('checkbox', { name: 'Check the exhibition admission time' })).toBeVisible();
+      }
+      if (surface === 'trips' && label === 'Packing') {
+        await expect(main.getByRole('checkbox', { name: 'Charging cable and travel adapter' })).toBeChecked();
       }
       await checkLayout(page, main, `${surface} / ${label}`);
     }
