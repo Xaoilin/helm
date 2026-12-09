@@ -5,6 +5,7 @@
  * `contracts/life-service/*.json` holds one example per response.
  */
 import { z } from 'zod';
+import { TRIP_PACKING_GROUPS, TRIP_TODO_GROUPS } from '../../types/domain';
 import type {
   EmploymentApplication,
   EmploymentHistoryEntry,
@@ -176,6 +177,22 @@ export const acquisitionSchema = z.object({ need: inventoryNeedSchema, item: inv
 
 // ── Trips ──
 
+const tripChecklistFields = {
+  id: z.string(),
+  title: z.string(),
+  notes: z.string().nullish().transform(value => value ?? ''),
+  dueDate: optional(isoDate).optional(),
+  sourceUrl: optional(z.string()).optional(),
+  completed: z.boolean(),
+};
+
+export const tripChecklistSchema = z.object({
+  items: z.array(z.discriminatedUnion('kind', [
+    z.object({ ...tripChecklistFields, kind: z.literal('todo'), group: z.enum(TRIP_TODO_GROUPS) }),
+    z.object({ ...tripChecklistFields, kind: z.literal('packing'), group: z.enum(TRIP_PACKING_GROUPS) }),
+  ])),
+});
+
 const budgetStatus = z.enum(['planned', 'paid']);
 const budgetCategory = z.enum(['transport', 'food', 'events', 'rent', 'shopping', 'fees', 'other']);
 
@@ -340,6 +357,7 @@ export const LIFE_CONTRACT_SCHEMAS: Record<string, z.ZodType> = {
   'life-service/need-open': inventoryNeedSchema,
   'life-service/need-acquired': acquisitionSchema,
   'life-service/trips': tripsSchema,
+  'life-service/trip-checklist': tripChecklistSchema,
   'life-service/trip-plan-created': tripBundleSchema,
   'life-service/trip-saved': tripBundleSchema,
   'life-service/leg-saved': tripBundleSchema,

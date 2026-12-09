@@ -377,6 +377,22 @@ export type TripTransportMode = 'flight' | 'train' | 'bus' | 'ferry' | 'car' | '
 export type TripBudgetCategory = 'transport' | 'food' | 'events' | 'rent' | 'shopping' | 'fees' | 'other';
 export type TripBudgetEntryStatus = 'planned' | 'paid';
 
+export const TRIP_TODO_GROUPS = ['before_departure', 'arrival', 'after_arrival', 'day_one'] as const;
+export const TRIP_PACKING_GROUPS = ['documents', 'technology', 'clothing', 'toiletries', 'gifts', 'travel_essentials'] as const;
+export type TripChecklistKind = 'todo' | 'packing';
+export type TripChecklistGroup = (typeof TRIP_TODO_GROUPS)[number] | (typeof TRIP_PACKING_GROUPS)[number];
+
+export interface TripChecklistItem {
+  id: string;
+  kind: TripChecklistKind;
+  group: TripChecklistGroup;
+  title: string;
+  notes: string;
+  dueDate?: string;
+  sourceUrl?: string;
+  completed: boolean;
+}
+
 export interface Trip {
   id: string;
   name: string;

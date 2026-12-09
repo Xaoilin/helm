@@ -1,0 +1,98 @@
+.trip-checklist {
+  min-width: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.trip-checklist :is(.trip-checklist-header, .trip-checklist-group, .trip-checklist-empty) {
+  margin: 0;
+  padding: 16px 18px;
+}
+
+.trip-checklist-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.trip-checklist :is(h3, h4) {
+  margin: 0;
+}
+
+.trip-checklist-muted {
+  color: #9ea4c5;
+  font-size: 13px;
+}
+
+.trip-checklist-header p {
+  margin: 4px 0 0;
+}
+
+.trip-checklist-group ul {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.trip-checklist-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: start;
+  padding: 12px;
+  border: 1px solid #23283c;
+  border-radius: 12px;
+  background: #141926;
+}
+
+.trip-checklist-row input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  margin: 3px 0 0;
+  accent-color: #6570ff;
+}
+
+.trip-checklist-row :is(label, input[type='checkbox']):not(:disabled) {
+  cursor: pointer;
+}
+
+.trip-checklist-row-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.trip-checklist-item-title {
+  display: block;
+  font-weight: 600;
+}
+
+.trip-checklist-row input[type='checkbox']:checked + div .trip-checklist-item-title {
+  color: #9ea4c5;
+  text-decoration: line-through;
+}
+
+.trip-checklist-notes {
+  margin: 4px 0 0;
+  white-space: pre-wrap;
+}
+
+.trip-checklist-item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 6px;
+}
+
+.trip-checklist-item-meta a {
+  color: #a7afff;
+}
+
+.trip-checklist-row button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
