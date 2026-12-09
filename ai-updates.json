@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:46:17Z",
+  "updatedAt": "2026-12-09T16:22:33Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "c065b1239f22ca6f3462",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "177 comments on Hacker News.",
+      "summary": "179 comments on Hacker News.",
       "publishedAt": "2026-12-08T19:57:30Z",
       "category": "research",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 432,
-          "comments": 177,
-          "observedAt": "2026-12-09T15:46:17Z"
+          "points": 441,
+          "comments": 179,
+          "observedAt": "2026-12-09T16:22:33Z"
         }
       ],
       "featured": false
@@ -77,7 +77,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "641 comments on Hacker News.",
+      "summary": "647 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 987,
-          "comments": 641,
-          "observedAt": "2026-12-09T15:46:17Z"
+          "points": 999,
+          "comments": 647,
+          "observedAt": "2026-12-09T16:22:33Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "388 comments on Hacker News.",
+      "summary": "395 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 443,
-          "comments": 388,
-          "observedAt": "2026-12-09T15:46:17Z"
+          "points": 450,
+          "comments": 395,
+          "observedAt": "2026-12-09T16:22:33Z"
         }
       ],
       "featured": false
@@ -237,9 +237,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1143,
+          "points": 1144,
           "comments": 365,
-          "observedAt": "2026-12-09T15:46:17Z"
+          "observedAt": "2026-12-09T16:22:33Z"
         }
       ],
       "featured": false
