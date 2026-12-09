@@ -44,6 +44,14 @@ for (const width of [1440, 390]) {
     await expect(page.getByRole('radio', { name: /Inventory/ })).not.toBeChecked();
     await page.screenshot({ path: testInfo.outputPath(`consent-unselected-${width}.png`), fullPage: true });
 
+    const trips = page.getByRole('radio', { name: /Trips/ });
+    await trips.check();
+    await expect(page.getByText('Read an individual trip by its ID.')).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Allow Trips' })).toBeEnabled();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.getByRole('button', { name: 'Allow Trips' }).scrollIntoViewIfNeeded();
+    await page.screenshot({ path: testInfo.outputPath(`consent-trips-${width}.png`) });
+
     const employment = page.getByRole('radio', { name: /Employment/ });
     await employment.focus();
     await employment.press('Space');

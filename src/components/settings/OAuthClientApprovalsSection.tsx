@@ -27,6 +27,12 @@ const SECTION_COPY: Record<OAuthClientDomain, OAuthClientSectionCopy> = {
     boundary: 'This connection does not grant banking access or permission to trade shares, exercise options, move money or contact your employer.',
     revokedMessage: clientName => `${clientName} can no longer access Equity. Other approvals are unchanged.`,
   },
+  trips: {
+    area: 'Trips',
+    description: 'These clients can create trip plans and read individual trips by ID.',
+    boundary: 'Trips access covers planning records. Reservations and payments stay with you.',
+    revokedMessage: clientName => clientName + ' can no longer access Trips.',
+  },
   finance: {
     area: 'Finance',
     description: 'These clients can read and maintain your dated banking review, monthly spending, budget assumptions and loans. Finance access is approved separately from Inventory, Employment and Equity.',
