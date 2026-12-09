@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:25:39Z",
+  "updatedAt": "2026-12-09T08:47:18Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "561 comments on Hacker News.",
+      "summary": "564 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -67,9 +67,30 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 846,
-          "comments": 561,
-          "observedAt": "2026-12-09T08:25:39Z"
+          "points": 853,
+          "comments": 564,
+          "observedAt": "2026-12-09T08:47:18Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "98f6b37d8224c59bd761",
+      "title": "Local LLM development is here?",
+      "summary": "326 comments on Hacker News.",
+      "publishedAt": "2026-12-08T11:43:29Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50806994",
+          "points": 356,
+          "comments": 326,
+          "observedAt": "2026-12-09T08:47:18Z"
         }
       ],
       "featured": false
@@ -331,9 +352,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50748168",
-          "points": 831,
+          "points": 832,
           "comments": 632,
-          "observedAt": "2026-12-09T05:46:51Z"
+          "observedAt": "2026-12-09T08:47:18Z"
         }
       ],
       "featured": false
@@ -446,19 +467,6 @@
       "source": {
         "label": "Claude Code",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "a65a484546ff728e74a1",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-01T17:01:46Z",
-      "category": "research",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
       },
       "discussions": [],
       "featured": false
