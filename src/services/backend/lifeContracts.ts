@@ -18,6 +18,7 @@ import type {
   TripItineraryItem,
   TripLeg,
 } from '../../types/domain';
+import { tripFlatsSchema } from './tripFlatsContract';
 import { apiErrorSchema } from './contracts';
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/u);
@@ -362,6 +363,7 @@ export const LIFE_CONTRACT_SCHEMAS: Record<string, z.ZodType> = {
   'life-service/need-open': inventoryNeedSchema,
   'life-service/need-acquired': acquisitionSchema,
   'life-service/trips': tripsSchema,
+  'life-service/trip-flats': tripFlatsSchema,
   'life-service/trip-checklist': tripChecklistSchema,
   'life-service/trip-checklist-updated': tripChecklistSchema,
   'life-service/trip-checklist-steps': tripChecklistSchema,

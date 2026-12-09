@@ -244,7 +244,7 @@ async function installAccessRoutes(page: Page, account: { authenticated: boolean
     } else if (path.endsWith('/signout')) {
       signedIn = false;
       await route.fulfill({ headers, status: 204 });
-    } else if (/\/agents\/(inventory|employment|equity|finance|trips|checklists|checklistedit)\/clients$/.test(path)) {
+    } else if (/\/agents\/(inventory|employment|equity|finance|trips|checklists|checklistedit|flats)\/clients$/.test(path)) {
       await route.fulfill({ headers, json: [] });
     } else await route.fulfill({ headers, status: 404, json: { message: 'Unconfigured synthetic access endpoint.' } });
   });
