@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:50:08Z",
+  "updatedAt": "2026-12-09T13:21:01Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "c065b1239f22ca6f3462",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "154 comments on Hacker News.",
+      "summary": "159 comments on Hacker News.",
       "publishedAt": "2026-12-08T19:57:30Z",
       "category": "research",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 389,
-          "comments": 154,
-          "observedAt": "2026-12-09T12:50:08Z"
+          "points": 399,
+          "comments": 159,
+          "observedAt": "2026-12-09T13:21:01Z"
         }
       ],
       "featured": false
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 924,
+          "points": 936,
           "comments": 599,
-          "observedAt": "2026-12-09T12:50:08Z"
+          "observedAt": "2026-12-09T13:21:01Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "356 comments on Hacker News.",
+      "summary": "365 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 403,
-          "comments": 356,
-          "observedAt": "2026-12-09T12:50:08Z"
+          "points": 416,
+          "comments": 365,
+          "observedAt": "2026-12-09T13:21:01Z"
         }
       ],
       "featured": false
@@ -171,7 +171,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "126 comments on Hacker News.",
+      "summary": "127 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -183,8 +183,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
           "points": 441,
-          "comments": 126,
-          "observedAt": "2026-12-09T12:50:08Z"
+          "comments": 127,
+          "observedAt": "2026-12-09T13:21:01Z"
         }
       ],
       "featured": false
@@ -237,9 +237,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1141,
+          "points": 1142,
           "comments": 364,
-          "observedAt": "2026-12-09T10:20:59Z"
+          "observedAt": "2026-12-09T13:21:01Z"
         }
       ],
       "featured": false
