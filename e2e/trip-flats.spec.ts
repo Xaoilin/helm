@@ -124,3 +124,40 @@ test('saves and edits a per-trip shortlist, retains agreed dates, and confirms c
   await expect(panel).toContainText('No flats saved');
   expect(records.get(trip.id)).toEqual([]);
 });
+
+test('opens six viewing questions on an empty shortlist and keeps them accessible on a phone', async ({ page, scenario }, testInfo) => {
+  await scenario({ initialSurface: 'trips', now: timestamp, stores: { trips: [trip] } });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Flats shortlist' }).click();
+  const panel = page.getByRole('region', { name: 'Flats shortlist' });
+  await expect(panel).toContainText('No flats saved');
+  const checklist = panel.locator('details', { has: page.locator('summary', { hasText: 'Viewing checklist' }) });
+  const toggle = checklist.locator('summary');
+  const items = checklist.getByRole('listitem');
+  await expect(items).toHaveCount(6);
+  for (const [i, words] of [
+    ['first rent payment', 'fees', 'refundable deposits'],
+    ['rent, bills and fees', 'summer and in winter', 'Which bills are included'],
+    ['internet included', 'provider', 'fibre', 'speed', 'setup and monthly costs'],
+    ['sets up and pays', 'water and electricity', 'deposit', 'recent bill'],
+    ['chiller', 'supplies it', 'standing charge', 'peak summer bill'],
+    ['routine repairs', 'out-of-hours emergency', 'Who pays'],
+  ].entries()) {
+    for (const word of words) await expect(items.nth(i)).toContainText(word);
+  }
+  for (const width of [1440, 320]) {
+    await page.setViewportSize({ width, height: width === 1440 ? 900 : 740 });
+    await toggle.scrollIntoViewIfNeeded();
+    await expect(toggle).toBeInViewport();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.screenshot({ path: testInfo.outputPath('viewing-questions-' + width + '.png') });
+    await items.last().scrollIntoViewIfNeeded();
+    await expect(items.last()).toBeInViewport();
+    if (width === 320) await page.screenshot({ path: testInfo.outputPath('viewing-questions-last-320.png') });
+  }
+  await toggle.focus();
+  await toggle.press('Enter');
+  await expect(items.first()).toBeHidden();
+  await toggle.press('Space');
+  await expect(items.first()).toBeVisible();
+});

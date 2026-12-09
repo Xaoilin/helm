@@ -57,3 +57,39 @@
   .trip-flat-row { grid-template-columns: minmax(0, 1fr); }
   .trip-flat-buttons { grid-column: 1; grid-row: auto; margin-top: 3px; }
 }
+
+.trip-viewing-checklist {
+  container-type: inline-size;
+  border: 1px solid #30364b;
+  border-radius: 12px;
+  background: #141926;
+}
+.trip-viewing-checklist summary {
+  padding: 12px 14px;
+  border-radius: inherit;
+  color: #c5cbff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.trip-viewing-checklist summary:focus-visible {
+  outline: 2px solid #a7afff;
+  outline-offset: 2px;
+}
+.trip-viewing-checklist ul {
+  display: grid;
+  gap: 14px 22px;
+  margin: 0 14px;
+  padding: 14px 0;
+  border-top: 1px solid #30364b;
+  list-style: none;
+}
+.trip-viewing-checklist li {
+  min-width: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.trip-viewing-checklist p { margin-top: 3px; color: #b1b7ce; }
+@container (min-width: 560px) {
+  .trip-viewing-checklist ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

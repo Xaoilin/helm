@@ -6,6 +6,7 @@ import { ServiceStatusBanner } from '../common/ServiceStatusBanner';
 import { isChecklistSourceUrl as isPublicLink } from './tripChecklistLabels';
 import { flatStatusLabels } from './tripFlatLabels';
 import TripFlatEditor from './TripFlatEditor';
+import TripViewingChecklist from './TripViewingChecklist';
 import { useTripItems } from './useTripItems';
 import './TripFlatsPanel.css';
 
@@ -67,6 +68,7 @@ export default function TripFlatsPanel({ tripId }: { tripId: string }) {
           {count > 0 && <p>{count} {count === 1 ? 'flat' : 'flats'} saved</p>}</div>
         <button type="button" className="btn btn-primary" disabled={!flats.canWrite} onClick={() => edit('new')}>Add flat</button>
       </header>
+      <TripViewingChecklist open={flats.items?.length === 0} />
       <ServiceStatusBanner label="Flats could not be loaded" error={flats.loadError} onRetry={() => { void flats.refresh(); }} />
       {!editor && flats.writeError && <p className="info-box warning" role="alert">{flats.writeError}</p>}
       {!flats.items && flats.loading && <p role="status" className="trip-flats-empty">Loading flats…</p>}
