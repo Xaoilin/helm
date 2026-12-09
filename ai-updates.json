@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:44:42Z",
+  "updatedAt": "2026-12-09T00:36:21Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "450 comments on Hacker News.",
+      "summary": "463 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 596,
-          "comments": 450,
-          "observedAt": "2026-12-08T23:44:42Z"
+          "points": 621,
+          "comments": 463,
+          "observedAt": "2026-12-09T00:36:21Z"
         }
       ],
       "featured": false
@@ -127,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 434,
+          "points": 435,
           "comments": 121,
-          "observedAt": "2026-12-08T22:45:23Z"
+          "observedAt": "2026-12-09T00:36:21Z"
         }
       ],
       "featured": false
@@ -182,9 +182,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1131,
+          "points": 1132,
           "comments": 363,
-          "observedAt": "2026-12-08T23:15:05Z"
+          "observedAt": "2026-12-09T00:36:21Z"
         }
       ],
       "featured": false
