@@ -29,14 +29,14 @@ const SECTION_COPY: Record<OAuthClientDomain, OAuthClientSectionCopy> = {
   },
   checklists: {
     area: 'Trip Checklists',
-    description: 'These clients can read and add To-do and Packing items to an individual trip by ID.',
-    boundary: 'Editing existing items requires separate approval. Checking off and removing them are done in Sabah One.',
+    description: 'These clients can read and add To-do and Packing items and their steps on an individual trip by ID.',
+    boundary: 'Editing item fields requires separate approval. Checking off, editing steps and removing items are done in Sabah One.',
     revokedMessage: clientName => clientName + ' can no longer access Trip Checklists.',
   },
   checklistedit: {
     area: 'Edit Trip Checklists',
     description: 'These clients can read and edit existing To-do and Packing items on an individual trip by ID.',
-    boundary: 'Adding items requires separate approval. Checking off and removing items are done in Sabah One.',
+    boundary: 'Adding items and steps requires separate approval. Checking off, editing steps and removing items are done in Sabah One.',
     revokedMessage: clientName => clientName + ' can no longer edit Trip Checklists.',
   },
   trips: {

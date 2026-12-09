@@ -184,6 +184,11 @@ const tripChecklistFields = {
   dueDate: optional(isoDate).optional(),
   sourceUrl: optional(z.string()).optional(),
   completed: z.boolean(),
+  steps: z.array(z.object({
+    id: z.string(),
+    title: z.string(),
+    completed: z.boolean(),
+  })).optional(),
 };
 
 export const tripChecklistSchema = z.object({
@@ -359,6 +364,7 @@ export const LIFE_CONTRACT_SCHEMAS: Record<string, z.ZodType> = {
   'life-service/trips': tripsSchema,
   'life-service/trip-checklist': tripChecklistSchema,
   'life-service/trip-checklist-updated': tripChecklistSchema,
+  'life-service/trip-checklist-steps': tripChecklistSchema,
   'life-service/trip-plan-created': tripBundleSchema,
   'life-service/trip-saved': tripBundleSchema,
   'life-service/leg-saved': tripBundleSchema,

@@ -32,7 +32,7 @@ const CONSENT_AREA_DESCRIPTIONS: Record<ConsentArea, string> = {
   Equity: 'Stocks, options, plans and next actions',
   Finance: 'Banking reviews, spending and loans',
   Trips: 'Travel plans, routes and bookings',
-  'Trip Checklists': 'Read and add to-do and packing items',
+  'Trip Checklists': 'Read and add to-do and packing items and their steps',
   'Edit Trip Checklists': 'Read and edit existing to-do and packing items',
 };
 
@@ -133,6 +133,7 @@ export default function OAuthConsentPage() {
             <li>{access === 'Edit Trip Checklists'
               ? 'Edit the title, notes, group, due date and source link of existing items.'
               : 'Add new checklist items to the trip you choose.'}</li>
+            {access === 'Trip Checklists' && <li>Add steps to checklist items on that trip.</li>}
           </ul>
         ) : access === 'Trips' ? (
           <ul>
@@ -166,8 +167,8 @@ export default function OAuthConsentPage() {
           <li>Access to {checklistScope ? 'Trip bookings, Inventory, Employment, Equity and finance records' : access === 'Trips' ? 'Inventory, Employment, Equity and finance records' : access === 'Finance' ? 'Inventory, Employment, Equity and other finance records' : access === 'Equity' ? 'Inventory, Employment, banking and other finance data' : `${access === 'Employment' ? 'Inventory' : 'Employment'}, Equity and other finance data`}, chats, calendars, secrets, settings, or account snapshots.</li>
           <li>Access to another Sabah One account.</li>
           <li>{access === 'Edit Trip Checklists'
-            ? 'Adding, checking off or removing checklist items, making reservations or payments.'
-            : access === 'Trip Checklists' ? 'Changing or removing existing checklist items, making reservations or payments.'
+            ? 'Adding, checking off or removing checklist items or their steps, making reservations or payments.'
+            : access === 'Trip Checklists' ? 'Editing, checking off or removing existing items or steps, making reservations or payments.'
               : access === 'Trips' ? 'Changing existing trip records, making reservations or payments.'
                 : access === 'Finance' ? 'Accessing banks directly, moving money, taking loans or making repayments.'
                   : access === 'Equity' ? 'Trading shares, exercising options, moving money or contacting your employer.'

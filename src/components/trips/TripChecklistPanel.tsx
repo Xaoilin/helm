@@ -9,27 +9,29 @@ import type { TripChecklistItem, TripChecklistKind } from '../../types/domain';
 import { ServiceStatusBanner } from '../common/ServiceStatusBanner';
 import TripChecklistDescription from './TripChecklistDescription';
 import TripChecklistEditor from './TripChecklistEditor';
+import TripChecklistSteps, { type TripChecklistStepActions } from './TripChecklistSteps';
 import { checklistGroupLabels, checklistGroups, checklistItemLabels, checklistLabels, isChecklistSourceUrl } from './tripChecklistLabels';
 import { useTripChecklist } from './useTripChecklist';
 import './TripChecklistPanel.css';
 
 interface TripChecklistRowProps {
+  tripId: string;
   item: TripChecklistItem;
-  disabled: boolean;
+  checklist: TripChecklistStepActions;
   onToggle: (item: TripChecklistItem, completed: boolean) => void;
   onEdit: (item: TripChecklistItem) => void;
   onRemove: (item: TripChecklistItem) => void;
 }
 
-function TripChecklistRow({ item, disabled, onToggle, onEdit, onRemove }: TripChecklistRowProps) {
+function TripChecklistRow({ tripId, item, checklist, onToggle, onEdit, onRemove }: TripChecklistRowProps) {
   const checkboxId = useId();
+  const disabled = !checklist.canWrite;
   return (
     <li className="trip-checklist-row">
       <input id={checkboxId} type="checkbox" checked={item.completed} disabled={disabled}
         onChange={event => onToggle(item, event.target.checked)} />
       <div className="trip-checklist-row-details">
         <label htmlFor={checkboxId} className="trip-checklist-item-title">{item.title}</label>
-        {item.kind === 'packing' && item.notes && <p className="trip-checklist-notes trip-checklist-muted">{item.notes}</p>}
         {(item.dueDate || item.sourceUrl) && (
           <div className="trip-checklist-item-meta trip-checklist-muted">
             {item.dueDate && <time dateTime={item.dueDate}>Due {formatDate(item.dueDate)}</time>}
@@ -45,7 +47,9 @@ function TripChecklistRow({ item, disabled, onToggle, onEdit, onRemove }: TripCh
         <button type="button" className="btn btn-secondary btn-sm" onClick={() => onRemove(item)} disabled={disabled}
           aria-label={`Remove ${item.title}`}>Remove</button>
       </div>
-      {item.kind === 'todo' && item.notes.trim() && <TripChecklistDescription title={item.title} notes={item.notes} />}
+      <TripChecklistDescription title={item.title} notes={item.notes}>
+        <TripChecklistSteps tripId={tripId} item={item} checklist={checklist} />
+      </TripChecklistDescription>
     </li>
   );
 }
@@ -114,7 +118,7 @@ export default function TripChecklistPanel({ tripId, kind }: { tripId: string; k
           <h4 id={`${headingId}-${group}`}>{checklistGroupLabels[group]}</h4>
           <ul>
             {items.map(item => (
-              <TripChecklistRow key={item.id} item={item} disabled={!canWrite} onEdit={openEditor} onRemove={remove}
+              <TripChecklistRow key={item.id} tripId={tripId} item={item} checklist={checklist} onEdit={openEditor} onRemove={remove}
                 onToggle={(entry, completed) => { void checklist.save(() => setTripChecklistItemCompleted(tripId, entry.id, completed)); }} />
             ))}
           </ul>
