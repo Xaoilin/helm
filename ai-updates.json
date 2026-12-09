@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:47:06Z",
+  "updatedAt": "2026-12-09T17:17:32Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -23,6 +23,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "e0742ed766802478c950",
+      "title": "7 ways to take the stress out of wedding planning with Gemini",
+      "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating…",
+      "publishedAt": "2026-12-09T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
       },
       "discussions": [],
       "featured": false
@@ -93,6 +106,19 @@
       "featured": false
     },
     {
+      "id": "31972ba53e0dd791659c",
+      "title": "Claude Platform: Admin api ip allowlist",
+      "summary": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.…",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "1749ffef3284df76e4f7",
       "title": "Codex CLI Release: 0.175.0",
       "summary": "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586) /diff now shows…",
@@ -121,7 +147,7 @@
     {
       "id": "c065b1239f22ca6f3462",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "181 comments on Hacker News.",
+      "summary": "183 comments on Hacker News.",
       "publishedAt": "2026-12-08T19:57:30Z",
       "category": "research",
       "source": {
@@ -132,9 +158,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 445,
-          "comments": 181,
-          "observedAt": "2026-12-09T16:47:06Z"
+          "points": 449,
+          "comments": 183,
+          "observedAt": "2026-12-09T17:17:32Z"
         }
       ],
       "featured": false
@@ -142,7 +168,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "648 comments on Hacker News.",
+      "summary": "651 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -153,9 +179,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1005,
-          "comments": 648,
-          "observedAt": "2026-12-09T16:47:06Z"
+          "points": 1013,
+          "comments": 651,
+          "observedAt": "2026-12-09T17:17:32Z"
         }
       ],
       "featured": false
@@ -163,7 +189,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "398 comments on Hacker News.",
+      "summary": "400 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -174,9 +200,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 454,
-          "comments": 398,
-          "observedAt": "2026-12-09T16:47:06Z"
+          "points": 458,
+          "comments": 400,
+          "observedAt": "2026-12-09T17:17:32Z"
         }
       ],
       "featured": false
@@ -443,40 +469,6 @@
           "observedAt": "2026-12-09T08:47:18Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "5e91394e5e1853add675",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "206 comments on Hacker News.",
-      "publishedAt": "2026-12-03T15:52:34Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50747624",
-          "points": 569,
-          "comments": 206,
-          "observedAt": "2026-12-09T04:22:54Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "f72d1d40936600152823",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
