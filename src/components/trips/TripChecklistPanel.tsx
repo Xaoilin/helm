@@ -6,6 +6,7 @@ import {
 import { formatDate } from '../../services/tripDisplay';
 import type { TripChecklistItem, TripChecklistKind } from '../../types/domain';
 import { ServiceStatusBanner } from '../common/ServiceStatusBanner';
+import TripChecklistDescription from './TripChecklistDescription';
 import TripChecklistEditor from './TripChecklistEditor';
 import { checklistGroupLabels, checklistGroups, checklistItemLabels, checklistLabels, isChecklistSourceUrl } from './tripChecklistLabels';
 import { useTripChecklist } from './useTripChecklist';
@@ -26,7 +27,7 @@ function TripChecklistRow({ item, disabled, onToggle, onRemove }: TripChecklistR
         onChange={event => onToggle(item, event.target.checked)} />
       <div className="trip-checklist-row-details">
         <label htmlFor={checkboxId} className="trip-checklist-item-title">{item.title}</label>
-        {item.notes && <p className="trip-checklist-notes trip-checklist-muted">{item.notes}</p>}
+        {item.kind === 'packing' && item.notes && <p className="trip-checklist-notes trip-checklist-muted">{item.notes}</p>}
         {(item.dueDate || item.sourceUrl) && (
           <div className="trip-checklist-item-meta trip-checklist-muted">
             {item.dueDate && <time dateTime={item.dueDate}>Due {formatDate(item.dueDate)}</time>}
@@ -38,6 +39,7 @@ function TripChecklistRow({ item, disabled, onToggle, onRemove }: TripChecklistR
       </div>
       <button type="button" className="btn btn-secondary btn-sm" onClick={() => onRemove(item)} disabled={disabled}
         aria-label={`Remove ${item.title}`}>Remove</button>
+      {item.kind === 'todo' && item.notes.trim() && <TripChecklistDescription title={item.title} notes={item.notes} />}
     </li>
   );
 }

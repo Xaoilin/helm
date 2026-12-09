@@ -13,7 +13,8 @@ const otherTrip: Trip = { ...trip, id: 'other-trip', name: 'Weekend break', star
 const checklistPath = /\/api\/life\/v1\/trips\/([^/]+)\/checklist(?:\/items(?:\/([^/]+))?)?$/u;
 const seed: TripChecklistItem[] = [
   { id: 'train', kind: 'todo', group: 'before_departure', title: 'Check the airport train schedule',
-    notes: 'Allow time for the connection.', dueDate: '2026-09-30', completed: false },
+    notes: 'Allow time for the connection.\n\n- Check the first train departure.\n• Save the station map to your phone.\n* Keep <em>ticket numbers</em> handy.',
+    dueDate: '2026-09-30', completed: false },
   { id: 'key', kind: 'todo', group: 'arrival', title: 'Pick up the apartment key',
     notes: 'The entrance is by the square.', sourceUrl: 'https://example.test/arrival', completed: false },
   { id: 'walking', kind: 'todo', group: 'day_one', title: 'Plan a walking route', notes: '', completed: false },
@@ -24,7 +25,7 @@ const seed: TripChecklistItem[] = [
 async function mockChecklist(page: Page) {
   const records = new Map([[trip.id, seed.map(item => ({ ...item }))], [otherTrip.id, []]]);
   const requestKeys: string[] = [];
-  const state = { reads: 0, denyRead: false, refuseAppend: false };
+  const state = { reads: 0, completions: 0, denyRead: false, refuseAppend: false };
   await page.route(checklistPath, async route => {
     const request = route.request();
     const [, tripId, itemId] = checklistPath.exec(new URL(request.url()).pathname)!;
@@ -46,6 +47,7 @@ async function mockChecklist(page: Page) {
         expect(created).toHaveLength(1);
         items.push(...created.map(item => ({ ...item, completed: false })));
       } else if (method === 'PATCH') {
+        state.completions += 1;
         const item = items.find(entry => entry.id === itemId)!;
         item.completed = request.postDataJSON().completed;
       } else if (method === 'DELETE') {
@@ -170,4 +172,39 @@ test('shows a failed checklist load with retry and no editable stale data', asyn
   await todo.getByRole('button', { name: 'Retry' }).click();
   await expect(todo.getByRole('checkbox', { name: 'Check the airport train schedule' })).toBeEnabled();
   await expect(todo.getByRole('alert')).toHaveCount(0);
+});
+
+test('opens a to-do description as a bullet list without checking the task', async ({ page, scenario }, testInfo) => {
+  await scenario({ initialSurface: 'trips', now: timestamp, stores: { trips: [trip] } });
+  const { state } = await mockChecklist(page);
+  const tabs = page.getByRole('navigation', { name: 'Trip sections' });
+  await page.goto('/');
+  await tabs.getByRole('button', { name: 'To-do', exact: true }).click();
+  const group = page.getByRole('region', { name: 'Before departure' });
+  const checkbox = group.getByRole('checkbox', { name: 'Check the airport train schedule' });
+  const details = group.locator('details');
+  const summary = details.locator('summary');
+  await expect(summary).toHaveAccessibleName('Details for Check the airport train schedule');
+  await expect(details.getByText('Check the first train departure.')).toBeHidden();
+  await summary.press('Enter');
+  await expect(details.getByRole('listitem')).toHaveText([
+    'Check the first train departure.',
+    'Save the station map to your phone.',
+    'Keep <em>ticket numbers</em> handy.',
+  ]);
+  await expect(details.locator('em')).toHaveCount(0);
+  await expect(group.locator('time')).toHaveAttribute('datetime', '2026-09-30');
+  await expect(checkbox).not.toBeChecked();
+  expect(state.completions).toBe(0);
+
+  for (const width of [320, 390]) {
+    await page.setViewportSize({ width, height: 900 });
+    await group.scrollIntoViewIfNeeded();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.screenshot({ path: testInfo.outputPath(`trip-todo-description-${width}.png`) });
+  }
+  await summary.click();
+  await expect(details.getByRole('listitem')).toHaveCount(0);
+  await expect(checkbox).not.toBeChecked();
+  expect(state.completions).toBe(0);
 });

@@ -30,7 +30,7 @@
   margin: 4px 0 0;
 }
 
-.trip-checklist-group ul {
+.trip-checklist-group > ul {
   display: grid;
   gap: 8px;
   margin: 12px 0 0;
@@ -78,6 +78,41 @@
 .trip-checklist-notes {
   margin: 4px 0 0;
   white-space: pre-wrap;
+}
+
+.trip-checklist-description {
+  grid-column: 2 / -1;
+  min-width: 0;
+}
+
+.trip-checklist-description summary {
+  width: fit-content;
+  padding: 4px 2px;
+  border-radius: 3px;
+  color: #a7afff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trip-checklist-description-body {
+  display: grid;
+  gap: 8px;
+  padding-block: 4px;
+  overflow-wrap: anywhere;
+}
+
+.trip-checklist-description-body p {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.trip-checklist-description-body ul {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding-inline-start: 18px;
+  list-style: disc;
 }
 
 .trip-checklist-item-meta {
