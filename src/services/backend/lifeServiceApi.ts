@@ -16,6 +16,7 @@ import type {
   TripBooking,
   TripBudgetEntry,
   TripChecklistItem,
+  TripChecklistStep,
   TripItineraryItem,
   TripLeg,
 } from '../../types/domain';
@@ -159,7 +160,7 @@ export type LegInput = Pick<TripLeg, 'tripId' | 'country' | 'city' | 'startDate'
 export type ItineraryInput = Omit<TripItineraryItem, 'id' | 'createdAt' | 'updatedAt'>;
 export type BookingInput = Omit<TripBooking, 'id' | 'createdAt' | 'updatedAt'>;
 export type BudgetEntryInput = Omit<TripBudgetEntry, 'id' | 'createdAt' | 'updatedAt'>;
-export type TripChecklistInput = Omit<TripChecklistItem, 'notes' | 'completed'> & Partial<Pick<TripChecklistItem, 'notes' | 'completed'>>;
+export type TripChecklistInput = Omit<TripChecklistItem, 'notes' | 'completed' | 'steps'> & Partial<Pick<TripChecklistItem, 'notes' | 'completed'>>;
 export type TripChecklistFields = Pick<TripChecklistItem, 'group' | 'title' | 'notes' | 'dueDate' | 'sourceUrl'>;
 
 /** The app keeps unknown dates as empty strings; the service takes them as absent. */
@@ -192,6 +193,22 @@ export async function setTripChecklistItemCompleted(tripId: string, itemId: stri
 
 export async function deleteTripChecklistItem(tripId: string, itemId: string): Promise<TripChecklistItem[]> {
   return (await write('DELETE', path('trips', tripId, 'checklist', 'items', itemId), tripChecklistSchema)).items;
+}
+
+export async function appendTripChecklistStep(tripId: string, itemId: string, step: Pick<TripChecklistStep, 'id' | 'title'>,
+  idempotencyKey: string): Promise<TripChecklistItem[]> {
+  return (await callService(LIFE_BACKEND_URL, 'POST', path('trips', tripId, 'checklist', 'items', itemId, 'steps'),
+    tripChecklistSchema, { steps: [step] }, { idempotencyKey })).items;
+}
+
+export async function updateTripChecklistStep(tripId: string, itemId: string, stepId: string,
+  fields: Partial<Pick<TripChecklistStep, 'title' | 'completed'>>, idempotencyKey = newWriteKey()): Promise<TripChecklistItem[]> {
+  return (await callService(LIFE_BACKEND_URL, 'PATCH', path('trips', tripId, 'checklist', 'items', itemId, 'steps', stepId),
+    tripChecklistSchema, fields, { idempotencyKey })).items;
+}
+
+export async function deleteTripChecklistStep(tripId: string, itemId: string, stepId: string): Promise<TripChecklistItem[]> {
+  return (await write('DELETE', path('trips', tripId, 'checklist', 'items', itemId, 'steps', stepId), tripChecklistSchema)).items;
 }
 
 /** Creates a trip with its route (in order) and first bookings together; bookings name legs by their plan IDs. */
