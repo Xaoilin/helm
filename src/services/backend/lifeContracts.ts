@@ -358,6 +358,7 @@ export const LIFE_CONTRACT_SCHEMAS: Record<string, z.ZodType> = {
   'life-service/need-acquired': acquisitionSchema,
   'life-service/trips': tripsSchema,
   'life-service/trip-checklist': tripChecklistSchema,
+  'life-service/trip-checklist-updated': tripChecklistSchema,
   'life-service/trip-plan-created': tripBundleSchema,
   'life-service/trip-saved': tripBundleSchema,
   'life-service/leg-saved': tripBundleSchema,

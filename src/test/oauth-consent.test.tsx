@@ -48,7 +48,7 @@ function renderConsentPage() {
 }
 
 async function chooseAndAllow(area: string) {
-  fireEvent.click(await screen.findByRole('radio', { name: new RegExp(area) }));
+  fireEvent.click(await screen.findByRole('radio', { name: new RegExp(`^${area}`) }));
   fireEvent.click(screen.getByRole('button', { name: `Allow ${area}` }));
 }
 
@@ -79,6 +79,7 @@ describe('separate domain OAuth consent', () => {
     ['Finance', 'finance'],
     ['Trips', 'trips'],
     ['Trip Checklists', 'checklists'],
+    ['Edit Trip Checklists', 'checklistedit'],
   ] as const)('approves only the selected %s area', async (area, domain) => {
     renderConsentPage();
     await chooseAndAllow(area);
@@ -95,6 +96,7 @@ describe('separate domain OAuth consent', () => {
     ['Finance', 'finance'],
     ['Trips', 'trips'],
     ['Trip Checklists', 'checklists'],
+    ['Edit Trip Checklists', 'checklistedit'],
   ] as const)('rolls back %s alone when OAuth approval fails', async (area, domain) => {
     mocks.submitOAuthAuthorization.mockRejectedValue(new Error('Authorization expired'));
     renderConsentPage();
@@ -135,6 +137,18 @@ describe('separate domain OAuth consent', () => {
     expect(screen.getByText(/Read your dated banking review/)).toBeInTheDocument();
     expect(screen.getByText(/Accessing banks directly, moving money/)).toBeInTheDocument();
     expect(screen.getByText(/Access to Inventory, Employment, Equity and other finance records/)).toBeInTheDocument();
+  });
+
+  it('describes checklist editing as a separate existing-item grant', async () => {
+    renderConsentPage();
+    const editAccess = await screen.findByRole('radio', { name: /^Edit Trip Checklists/ });
+    expect(editAccess).not.toBeChecked();
+    fireEvent.click(editAccess);
+    expect(screen.getByRole('radio', { name: /^Trip Checklists/ })).not.toBeChecked();
+    expect(screen.getByText(/Edit the title, notes, group, due date and source link/)).toBeInTheDocument();
+    expect(screen.getByText(/Adding, checking off or removing checklist items/)).toBeInTheDocument();
+    expect(screen.queryByText('Add new checklist items to the trip you choose.')).not.toBeInTheDocument();
+    expect(mocks.approveOAuthClientAccess).not.toHaveBeenCalled();
   });
 
   it('denies without approving any area', async () => {

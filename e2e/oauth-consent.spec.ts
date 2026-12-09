@@ -44,7 +44,7 @@ for (const width of [1440, 390]) {
     await expect(page.getByRole('radio', { name: /Inventory/ })).not.toBeChecked();
     await page.screenshot({ path: testInfo.outputPath(`consent-unselected-${width}.png`), fullPage: true });
 
-    const checklists = page.getByRole('radio', { name: /Trip Checklists/ });
+    const checklists = page.getByRole('radio', { name: /^Trip Checklists/ });
     await checklists.check();
     await expect(page.getByText('Add new checklist items to the trip you choose.')).toBeVisible();
     const allowChecklists = page.getByRole('button', { name: 'Allow Trip Checklists' });
@@ -52,6 +52,20 @@ for (const width of [1440, 390]) {
     await allowChecklists.scrollIntoViewIfNeeded();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     await page.screenshot({ path: testInfo.outputPath(`consent-checklists-${width}.png`) });
+
+    const editWidth = width === 390 ? 320 : width;
+    await page.setViewportSize({ width: editWidth, height: 844 });
+    const checklistEdit = page.getByRole('radio', { name: /^Edit Trip Checklists/ });
+    await expect(checklistEdit).not.toBeChecked();
+    await checklistEdit.check();
+    await expect(checklists).not.toBeChecked();
+    await expect(page.getByText(/Edit the title, notes, group, due date and source link/)).toBeVisible();
+    const allowChecklistEdit = page.getByRole('button', { name: 'Allow Edit Trip Checklists' });
+    await expect(allowChecklistEdit).toBeEnabled();
+    await allowChecklistEdit.scrollIntoViewIfNeeded();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.screenshot({ path: testInfo.outputPath(`consent-checklistedit-${editWidth}.png`) });
+    await page.setViewportSize({ width, height: 844 });
 
     const trips = page.getByRole('radio', { name: /Trips/ });
     await trips.check();
