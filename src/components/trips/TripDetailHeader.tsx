@@ -1,15 +1,18 @@
 import { formatTripRange } from '../../services/tripDisplay';
-import type { Trip } from '../../types/domain';
+import type { Trip, TripChecklistKind } from '../../types/domain';
 import TripStatusPill from './TripStatusPill';
 import './TripDetailHeader.css';
 
-export type TripsTab = 'overview' | 'timeline' | 'bookings' | 'budget';
+export type TripsDetailTab = 'overview' | 'timeline' | 'bookings' | 'budget';
+export type TripsTab = TripsDetailTab | TripChecklistKind;
 
 const TABS: Array<{ value: TripsTab; label: string }> = [
   { value: 'overview', label: 'Overview' },
   { value: 'timeline', label: 'Timeline' },
   { value: 'bookings', label: 'Bookings' },
   { value: 'budget', label: 'Budget' },
+  { value: 'todo', label: 'To-do' },
+  { value: 'packing', label: 'Packing' },
 ];
 
 /** The selected trip's title, dates, summary, actions and planner navigation. */

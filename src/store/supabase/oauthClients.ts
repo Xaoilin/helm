@@ -1,15 +1,15 @@
 /**
  * One gateway for the per-domain OAuth client allowlists (Inventory,
- * Employment, Equity, Finance and Trips). Each domain approves and revokes clients
+ * Employment, Equity, Finance, Trips and Trip Checklists). Each domain approves and revokes clients
  * through its own Spring access-service endpoint.
  */
 import { observeOperationalOperation } from '../../services/operationalTelemetry';
 import { accessRequest } from './client';
 import { asRecord } from './json';
 
-export type OAuthClientDomain = 'inventory' | 'employment' | 'equity' | 'finance' | 'trips';
+export type OAuthClientDomain = 'inventory' | 'employment' | 'equity' | 'finance' | 'trips' | 'checklists';
 
-export const OAUTH_CLIENT_DOMAINS: readonly OAuthClientDomain[] = ['inventory', 'employment', 'equity', 'finance', 'trips'];
+export const OAUTH_CLIENT_DOMAINS: readonly OAuthClientDomain[] = ['inventory', 'employment', 'equity', 'finance', 'trips', 'checklists'];
 
 export interface OAuthClientApproval {
   clientId: string;

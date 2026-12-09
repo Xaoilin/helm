@@ -1,0 +1,29 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/life/v1/trips/fixture-trip/checklist"
+  },
+  "status": 200,
+  "body": {
+    "items": [
+      {
+        "id": "fixture-packing",
+        "kind": "packing",
+        "group": "technology",
+        "title": "Travel adapter",
+        "notes": "",
+        "completed": true
+      },
+      {
+        "id": "fixture-task",
+        "kind": "todo",
+        "group": "before_departure",
+        "title": "Check the airport train schedule",
+        "notes": "Allow time for the connection.",
+        "dueDate": "2026-09-30",
+        "sourceUrl": "https://example.test/transport",
+        "completed": false
+      }
+    ]
+  }
+}

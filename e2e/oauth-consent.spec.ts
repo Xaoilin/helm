@@ -44,6 +44,15 @@ for (const width of [1440, 390]) {
     await expect(page.getByRole('radio', { name: /Inventory/ })).not.toBeChecked();
     await page.screenshot({ path: testInfo.outputPath(`consent-unselected-${width}.png`), fullPage: true });
 
+    const checklists = page.getByRole('radio', { name: /Trip Checklists/ });
+    await checklists.check();
+    await expect(page.getByText('Add new checklist items to the trip you choose.')).toBeVisible();
+    const allowChecklists = page.getByRole('button', { name: 'Allow Trip Checklists' });
+    await expect(allowChecklists).toBeEnabled();
+    await allowChecklists.scrollIntoViewIfNeeded();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.screenshot({ path: testInfo.outputPath(`consent-checklists-${width}.png`) });
+
     const trips = page.getByRole('radio', { name: /Trips/ });
     await trips.check();
     await expect(page.getByText('Read an individual trip by its ID.')).toBeVisible();

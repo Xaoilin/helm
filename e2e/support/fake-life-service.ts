@@ -14,6 +14,7 @@ import type {
   Trip,
   TripBooking,
   TripBudgetEntry,
+  TripChecklistItem,
   TripItineraryItem,
   TripLeg,
 } from '../../src/types/domain';
@@ -29,6 +30,7 @@ import {
   jobsSchema,
   savedItemsSchema,
   tripBundleSchema,
+  tripChecklistSchema,
   tripsSchema,
 } from '../../src/services/backend/lifeContracts';
 
@@ -45,6 +47,7 @@ export interface FakeLifeSeed {
   tripItineraryItems?: TripItineraryItem[];
   tripBookings?: TripBooking[];
   tripBudgetEntries?: TripBudgetEntry[];
+  tripChecklists?: Record<string, TripChecklistItem[]>;
 }
 
 export interface FakeLife {
@@ -57,6 +60,7 @@ export interface FakeLife {
   itineraryItems: Json[];
   bookings: Json[];
   budgetEntries: Json[];
+  tripChecklists: ReadonlyMap<string, TripChecklistItem[]>;
 }
 
 /** Undefined optional values become null and empty trip dates become null, as the service sends them. */
@@ -93,6 +97,7 @@ export function createFakeLife(seed: FakeLifeSeed = {}): FakeLife {
     itineraryItems: (seed.tripItineraryItems ?? []).map(item => withNulls(item as unknown as Json, ['startTime', 'endTime', 'location'])),
     bookings: (seed.tripBookings ?? []).map(booking => withNulls(booking as unknown as Json, BOOKING_FIELDS)),
     budgetEntries: (seed.tripBudgetEntries ?? []).map(entry => toService(entry)),
+    tripChecklists: new Map(Object.entries(seed.tripChecklists ?? {})),
   };
 }
 
@@ -245,6 +250,10 @@ export async function handleLife(route: Route, life: FakeLife, method: string, p
   }
 
   if (domain === 'trips') {
+    if (id === 'checklist') {
+      if (method !== 'GET' || action || !life.trips.some(trip => trip.id === kind)) return notFound();
+      return reply(route, 200, { items: life.tripChecklists.get(kind) ?? [] }, tripChecklistSchema);
+    }
     if (method === 'GET' && !kind) {
       return reply(route, 200, { trips: life.trips.map(trip => ({ ...trip, budget: budget(life, trip) })),
         legs: life.legs, itineraryItems: life.itineraryItems, bookings: life.bookings,

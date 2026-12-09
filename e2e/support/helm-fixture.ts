@@ -216,6 +216,7 @@ function lifeFromScenario(stores: Record<string, unknown> | undefined): FakeLife
     tripItineraryItems: list('tripItineraryItems'),
     tripBookings: list('tripBookings'),
     tripBudgetEntries: list('tripBudgetEntries'),
+    tripChecklists: stores?.tripChecklists as FakeLifeSeed['tripChecklists'],
   };
 }
 
