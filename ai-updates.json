@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:17:19Z",
+  "updatedAt": "2026-12-09T01:45:32Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "470 comments on Hacker News.",
+      "summary": "477 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 645,
-          "comments": 470,
-          "observedAt": "2026-12-09T01:17:19Z"
+          "points": 655,
+          "comments": 477,
+          "observedAt": "2026-12-09T01:45:32Z"
         }
       ],
       "featured": false
@@ -116,7 +116,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "121 comments on Hacker News.",
+      "summary": "122 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -128,8 +128,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
           "points": 436,
-          "comments": 121,
-          "observedAt": "2026-12-09T01:17:19Z"
+          "comments": 122,
+          "observedAt": "2026-12-09T01:45:32Z"
         }
       ],
       "featured": false
