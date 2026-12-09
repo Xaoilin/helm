@@ -150,7 +150,7 @@ test('opens separate trip lists and confirms checked state, adding and removing 
 
   for (const width of [1440, 390, 320]) {
     await page.setViewportSize({ width, height: 900 });
-    await expect(tabs.getByRole('button')).toHaveCount(6);
+    await expect(tabs.getByRole('button')).toHaveCount(7);
     expect(await tabs.evaluate(nav => nav.scrollWidth <= nav.clientWidth)).toBe(true);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (width === 320) {

@@ -5,10 +5,12 @@ import type { TripBooking, TripLeg } from '../../types/domain';
 export default function TripOverviewTab({
   legs,
   nextBooking,
+  onShowFlats,
   seedFor,
 }: {
   legs: TripLeg[];
   nextBooking: TripBooking | null;
+  onShowFlats: () => void;
   seedFor: (booking: TripBooking) => BookingSeed;
 }) {
   const nextSeed = nextBooking ? seedFor(nextBooking) : {};
@@ -16,7 +18,10 @@ export default function TripOverviewTab({
   return (
     <div className="trip-detail-grid" style={{ alignItems: 'start' }}>
       <section className="card" aria-labelledby="trip-route-heading" style={{ padding: 18, marginBottom: 0, display: 'grid', gap: 12 }}>
-        <h3 id="trip-route-heading" style={{ fontSize: 16, margin: 0 }}>Route</h3>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
+          <h3 id="trip-route-heading" style={{ fontSize: 16, margin: 0 }}>Route</h3>
+          <button className="btn btn-secondary btn-sm" onClick={onShowFlats}>Flats shortlist</button>
+        </div>
         {legs.length > 0 ? (
           <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
             {legs.map(leg => (

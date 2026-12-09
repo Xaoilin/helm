@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/api/life/v1/trips/fixture-trip/flats"
+  },
+  "status": 200,
+  "body": {
+    "items": [
+      {
+        "id": "fixture-flat",
+        "title": "Example apartment",
+        "location": "Al Barsha",
+        "listingUrl": "https://example.test/apartment",
+        "askingRent": 78000,
+        "currency": "AED",
+        "rentPeriod": "year",
+        "notes": "Ask whether cooling is included.",
+        "status": "viewing_scheduled",
+        "nextAction": "View the apartment",
+        "actionDate": "2027-01-05",
+        "actionUrl": "https://example.test/building",
+        "viewingDate": "2027-01-05",
+        "applicationDate": "2027-01-09"
+      }
+    ]
+  }
+}

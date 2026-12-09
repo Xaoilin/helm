@@ -22,6 +22,7 @@ const CONSENT_AREA_DOMAINS = {
   Trips: 'trips',
   'Trip Checklists': 'checklists',
   'Edit Trip Checklists': 'checklistedit',
+  'Trip Flats': 'flats',
 } satisfies Record<string, OAuthClientDomain>;
 
 type ConsentArea = keyof typeof CONSENT_AREA_DOMAINS;
@@ -34,6 +35,7 @@ const CONSENT_AREA_DESCRIPTIONS: Record<ConsentArea, string> = {
   Trips: 'Travel plans, routes and bookings',
   'Trip Checklists': 'Read and add to-do and packing items and their steps',
   'Edit Trip Checklists': 'Read and edit existing to-do and packing items',
+  'Trip Flats': 'Saved listings, viewings and application dates',
 };
 
 function errorMessage(error: unknown): string {
@@ -127,7 +129,12 @@ export default function OAuthConsentPage() {
       {access && (
       <div className="oauth-consent-boundary">
         <h2>With {access} access, this client can</h2>
-        {checklistScope ? (
+        {access === 'Trip Flats' ? (
+          <ul>
+            <li>Read, add and edit entries in an individual trip’s flat shortlist.</li>
+            <li>Record rent, links, notes, next actions and agreed dates.</li>
+          </ul>
+        ) : checklistScope ? (
           <ul>
             <li>Read To-do and Packing items on an individual trip by its ID.</li>
             <li>{access === 'Edit Trip Checklists'
@@ -164,9 +171,9 @@ export default function OAuthConsentPage() {
         )}
         <h2>This approval does not allow</h2>
         <ul>
-          <li>Access to {checklistScope ? 'Trip bookings, Inventory, Employment, Equity and finance records' : access === 'Trips' ? 'Inventory, Employment, Equity and finance records' : access === 'Finance' ? 'Inventory, Employment, Equity and other finance records' : access === 'Equity' ? 'Inventory, Employment, banking and other finance data' : `${access === 'Employment' ? 'Inventory' : 'Employment'}, Equity and other finance data`}, chats, calendars, secrets, settings, or account snapshots.</li>
+          <li>Access to {checklistScope || access === 'Trip Flats' ? 'Trip bookings, Inventory, Employment, Equity and finance records' : access === 'Trips' ? 'Inventory, Employment, Equity and finance records' : access === 'Finance' ? 'Inventory, Employment, Equity and other finance records' : access === 'Equity' ? 'Inventory, Employment, banking and other finance data' : `${access === 'Employment' ? 'Inventory' : 'Employment'}, Equity and other finance data`}, chats, calendars, secrets, settings, or account snapshots.</li>
           <li>Access to another Sabah One account.</li>
-          <li>{access === 'Edit Trip Checklists'
+          <li>{access === 'Trip Flats' ? 'Contacting property agents, making offers, submitting applications or removing listings.' : access === 'Edit Trip Checklists'
             ? 'Adding, checking off or removing checklist items or their steps, making reservations or payments.'
             : access === 'Trip Checklists' ? 'Editing, checking off or removing existing items or steps, making reservations or payments.'
               : access === 'Trips' ? 'Changing existing trip records, making reservations or payments.'

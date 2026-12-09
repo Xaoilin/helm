@@ -80,6 +80,7 @@ describe('separate domain OAuth consent', () => {
     ['Trips', 'trips'],
     ['Trip Checklists', 'checklists'],
     ['Edit Trip Checklists', 'checklistedit'],
+    ['Trip Flats', 'flats'],
   ] as const)('approves only the selected %s area', async (area, domain) => {
     renderConsentPage();
     await chooseAndAllow(area);
@@ -97,6 +98,7 @@ describe('separate domain OAuth consent', () => {
     ['Trips', 'trips'],
     ['Trip Checklists', 'checklists'],
     ['Edit Trip Checklists', 'checklistedit'],
+    ['Trip Flats', 'flats'],
   ] as const)('rolls back %s alone when OAuth approval fails', async (area, domain) => {
     mocks.submitOAuthAuthorization.mockRejectedValue(new Error('Authorization expired'));
     renderConsentPage();

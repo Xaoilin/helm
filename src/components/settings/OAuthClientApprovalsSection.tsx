@@ -33,6 +33,12 @@ const SECTION_COPY: Record<OAuthClientDomain, OAuthClientSectionCopy> = {
     boundary: 'Editing item fields requires separate approval. Checking off, editing steps and removing items are done in Sabah One.',
     revokedMessage: clientName => clientName + ' can no longer access Trip Checklists.',
   },
+  flats: {
+    area: 'Trip Flats',
+    description: 'Approved clients can read, add and edit saved flats for an individual trip by ID.',
+    boundary: 'You handle property enquiries, offers and applications yourself. Remove a flat from the shortlist in Trips.',
+    revokedMessage: clientName => clientName + ' can no longer access Trip Flats.',
+  },
   checklistedit: {
     area: 'Edit Trip Checklists',
     description: 'These clients can read and edit existing To-do and Packing items on an individual trip by ID.',

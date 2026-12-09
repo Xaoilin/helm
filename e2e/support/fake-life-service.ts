@@ -18,6 +18,7 @@ import type {
   TripItineraryItem,
   TripLeg,
 } from '../../src/types/domain';
+import { tripFlatsSchema } from '../../src/services/backend/tripFlatsContract';
 import { apiErrorSchema } from '../../src/services/backend/contracts';
 import {
   acquisitionSchema,
@@ -250,6 +251,10 @@ export async function handleLife(route: Route, life: FakeLife, method: string, p
   }
 
   if (domain === 'trips') {
+    if (id === 'flats') {
+      if (method !== 'GET' || action || !life.trips.some(trip => trip.id === kind)) return notFound();
+      return reply(route, 200, { items: [] }, tripFlatsSchema);
+    }
     if (id === 'checklist') {
       if (method !== 'GET' || action || !life.trips.some(trip => trip.id === kind)) return notFound();
       return reply(route, 200, { items: life.tripChecklists.get(kind) ?? [] }, tripChecklistSchema);

@@ -68,6 +68,15 @@ for (const width of [1440, 390]) {
     await page.screenshot({ path: testInfo.outputPath(`consent-checklistedit-${editWidth}.png`) });
     await page.setViewportSize({ width, height: 844 });
 
+    const flats = page.getByRole('radio', { name: /Trip Flats/ });
+    await flats.check();
+    await expect(checklistEdit).not.toBeChecked();
+    await expect(page.getByText(/Read, add and edit entries in an individual trip/)).toBeVisible();
+    const allowFlats = page.getByRole('button', { name: 'Allow Trip Flats' });
+    await allowFlats.scrollIntoViewIfNeeded();
+    await expect(allowFlats).toBeInViewport();
+    await page.screenshot({ path: testInfo.outputPath(`consent-flats-${width}.png`) });
+
     const trips = page.getByRole('radio', { name: /Trips/ });
     await trips.check();
     await expect(page.getByText('Read an individual trip by its ID.')).toBeVisible();
