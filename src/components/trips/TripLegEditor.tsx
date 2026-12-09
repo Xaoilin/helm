@@ -47,11 +47,11 @@ export default function TripLegEditor({ trip, orderedLegs, leg, onClose }: {
       </div>
       <div className="editor-field-grid">
         <div className="form-group">
-          <label htmlFor="leg-start">Start Date</label>
+          <label htmlFor="leg-start">Arrival date</label>
           <input id="leg-start" className="form-input" type="date" value={form.startDate} onChange={event => update({ startDate: event.target.value })} />
         </div>
         <div className="form-group">
-          <label htmlFor="leg-end">End Date</label>
+          <label htmlFor="leg-end">Departure date</label>
           <input id="leg-end" className="form-input" type="date" value={form.endDate} onChange={event => update({ endDate: event.target.value })} />
         </div>
       </div>
