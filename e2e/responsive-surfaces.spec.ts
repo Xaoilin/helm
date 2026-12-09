@@ -181,6 +181,9 @@ for (const surface of Object.keys(views) as (keyof typeof views)[]) {
       if (surface === 'trips' && label === 'To-do') {
         await expect(main.getByRole('checkbox', { name: 'Check the exhibition admission time' })).toBeVisible();
       }
+      if (surface === 'trips' && label === 'Flats') {
+        await expect(main.getByText('No flats saved for this trip yet.')).toBeVisible();
+      }
       if (surface === 'trips' && label === 'Packing') {
         await expect(main.getByRole('checkbox', { name: 'Charging cable and travel adapter' })).toBeChecked();
       }
