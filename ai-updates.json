@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:18:53Z",
+  "updatedAt": "2026-12-09T20:45:11Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -28,6 +28,19 @@
       "featured": false
     },
     {
+      "id": "4c4af2f7b88d62ce61c9",
+      "title": "Claude Code v2.1.341",
+      "summary": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed…",
+      "publishedAt": "2026-12-09T20:25:55Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "e0742ed766802478c950",
       "title": "7 ways to take the stress out of wedding planning with Gemini",
       "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating…",
@@ -43,7 +56,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "140 comments on Hacker News.",
+      "summary": "143 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -54,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 381,
-          "comments": 140,
-          "observedAt": "2026-12-09T20:18:53Z"
+          "points": 395,
+          "comments": 143,
+          "observedAt": "2026-12-09T20:45:11Z"
         }
       ],
       "featured": false
@@ -101,6 +114,32 @@
       "featured": false
     },
     {
+      "id": "a9e5e4c68a8ffb3f663c",
+      "title": "Claude Platform: Managed agents async tools",
+      "summary": "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your…",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-async-tools"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "cae74c8e218cecf420de",
+      "title": "Claude Platform: Custom tool permission policies",
+      "summary": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask…",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "6841a3ee802dd63a006e",
       "title": "Claude Platform: Compliance api sensitivity labels",
       "summary": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat…",
@@ -122,6 +161,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "4d96ce576dbf92980f18",
+      "title": "Claude Platform: Async tools",
+      "summary": "We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result…",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#async-tools"
       },
       "discussions": [],
       "featured": false
@@ -179,9 +231,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 475,
+          "points": 478,
           "comments": 190,
-          "observedAt": "2026-12-09T19:45:28Z"
+          "observedAt": "2026-12-09T20:45:11Z"
         }
       ],
       "featured": false
@@ -200,9 +252,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1053,
+          "points": 1058,
           "comments": 664,
-          "observedAt": "2026-12-09T20:18:53Z"
+          "observedAt": "2026-12-09T20:45:11Z"
         }
       ],
       "featured": false
@@ -221,9 +273,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 487,
+          "points": 491,
           "comments": 416,
-          "observedAt": "2026-12-09T20:18:53Z"
+          "observedAt": "2026-12-09T20:45:11Z"
         }
       ],
       "featured": false
@@ -401,74 +453,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "0c179031d1f4d108a156",
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "253 comments on Hacker News.",
-      "publishedAt": "2026-12-04T18:03:19Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50764475",
-          "points": 410,
-          "comments": 253,
-          "observedAt": "2026-12-09T09:22:56Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "1a452f0a1123426f85a6",
-      "title": "Claude Platform: Inference hooks file checks",
-      "summary": "File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files…",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "6bb170a6a3afcc1f447a",
-      "title": "Codex CLI Release: 0.174.0",
-      "summary": "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env <ENV_ID> to choose an environment for…",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-468588976"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "23975f90e8151bd7184b",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "106 comments on Hacker News.",
-      "publishedAt": "2026-12-03T20:30:54Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50751970",
-          "points": 410,
-          "comments": 106,
-          "observedAt": "2026-12-08T20:17:13Z"
-        }
-      ],
       "featured": false
     }
   ]
