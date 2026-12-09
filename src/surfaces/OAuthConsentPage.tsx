@@ -14,13 +14,14 @@ import {
 
 import { approveOAuthConsent } from '../services/oauthConsent';
 
-type ConsentArea = 'Inventory' | 'Employment' | 'Equity' | 'Finance';
+type ConsentArea = 'Inventory' | 'Employment' | 'Equity' | 'Finance' | 'Trips';
 
 const CONSENT_AREA_DOMAINS: Record<ConsentArea, OAuthClientDomain> = {
   Inventory: 'inventory',
   Employment: 'employment',
   Equity: 'equity',
   Finance: 'finance',
+  Trips: 'trips',
 };
 
 function errorMessage(error: unknown): string {
@@ -103,17 +104,22 @@ export default function OAuthConsentPage() {
       <p className="oauth-consent-account">Signed in as {details.user.email || auth.authUser.email}</p>
       <fieldset className="oauth-consent-domains" disabled={busy !== null}>
         <legend>Approve one area</legend>
-        {(['Inventory', 'Employment', 'Equity', 'Finance'] as const).map(domain => (
+        {(['Inventory', 'Employment', 'Equity', 'Finance', 'Trips'] as const).map(domain => (
           <label key={domain}>
             <input type="radio" name="client-access" value={domain} checked={access === domain} onChange={() => setAccess(domain)} />
-            <span><strong>{domain}</strong><small>{{ Inventory: 'Owned items, materials and open needs', Employment: 'Jobs, applications, updates and next actions', Equity: 'Stocks, options, plans and next actions', Finance: 'Banking reviews, spending and loans' }[domain]}</small></span>
+            <span><strong>{domain}</strong><small>{{ Inventory: 'Owned items, materials and open needs', Employment: 'Jobs, applications, updates and next actions', Equity: 'Stocks, options, plans and next actions', Finance: 'Banking reviews, spending and loans', Trips: 'Travel plans, routes and bookings' }[domain]}</small></span>
           </label>
         ))}
       </fieldset>
       {access && (
       <div className="oauth-consent-boundary">
         <h2>With {access} access, this client can</h2>
-        {access === 'Finance' ? (
+        {access === 'Trips' ? (
+          <ul>
+            <li>Create a trip plan with destinations and bookings you approve.</li>
+            <li>Read an individual trip by its ID.</li>
+          </ul>
+        ) : access === 'Finance' ? (
           <ul>
             <li>Read your dated banking review, monthly spending, budget assumptions and loan records.</li>
             <li>Maintain that review and its sources when you ask or through an automation you authorize.</li>
@@ -137,9 +143,9 @@ export default function OAuthConsentPage() {
         )}
         <h2>This approval does not allow</h2>
         <ul>
-          <li>Access to {access === 'Finance' ? 'Inventory, Employment, Equity and other finance records' : access === 'Equity' ? 'Inventory, Employment, banking and other finance data' : `${access === 'Employment' ? 'Inventory' : 'Employment'}, Equity and other finance data`}, chats, calendars, secrets, settings, or account snapshots.</li>
+          <li>Access to {access === 'Trips' ? 'Inventory, Employment, Equity and finance records' : access === 'Finance' ? 'Inventory, Employment, Equity and other finance records' : access === 'Equity' ? 'Inventory, Employment, banking and other finance data' : `${access === 'Employment' ? 'Inventory' : 'Employment'}, Equity and other finance data`}, chats, calendars, secrets, settings, or account snapshots.</li>
           <li>Access to another Sabah One account.</li>
-          <li>{access === 'Finance' ? 'Accessing banks directly, moving money, taking loans or making repayments.' : access === 'Equity' ? 'Trading shares, exercising options, moving money or contacting your employer.' : access === 'Employment' ? 'Reading your email, sending messages or submitting job applications.' : 'Automatic purchases.'}</li>
+          <li>{access === 'Trips' ? 'Changing existing trip records, making reservations or payments.' : access === 'Finance' ? 'Accessing banks directly, moving money, taking loans or making repayments.' : access === 'Equity' ? 'Trading shares, exercising options, moving money or contacting your employer.' : access === 'Employment' ? 'Reading your email, sending messages or submitting job applications.' : 'Automatic purchases.'}</li>
         </ul>
       </div>
       )}
