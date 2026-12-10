@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:28:09Z",
+  "updatedAt": "2026-12-10T02:49:01Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "165 comments on Hacker News.",
+      "summary": "167 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 488,
-          "comments": 165,
-          "observedAt": "2026-12-10T02:28:09Z"
+          "points": 490,
+          "comments": 167,
+          "observedAt": "2026-12-10T02:49:01Z"
         }
       ],
       "featured": false
@@ -348,7 +348,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "128 comments on Hacker News.",
+      "summary": "129 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -360,8 +360,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
           "points": 444,
-          "comments": 128,
-          "observedAt": "2026-12-09T21:45:03Z"
+          "comments": 129,
+          "observedAt": "2026-12-10T02:49:01Z"
         }
       ],
       "featured": false
