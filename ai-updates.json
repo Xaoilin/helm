@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:32:12Z",
+  "updatedAt": "2026-12-10T06:57:14Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 400,
+          "points": 406,
           "comments": 130,
-          "observedAt": "2026-12-10T06:32:12Z"
+          "observedAt": "2026-12-10T06:57:14Z"
         }
       ],
       "featured": false
@@ -77,7 +77,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "173 comments on Hacker News.",
+      "summary": "175 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 527,
-          "comments": 173,
-          "observedAt": "2026-12-10T06:32:12Z"
+          "points": 532,
+          "comments": 175,
+          "observedAt": "2026-12-10T06:57:14Z"
         }
       ],
       "featured": false
@@ -286,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1088,
+          "points": 1090,
           "comments": 670,
-          "observedAt": "2026-12-10T06:32:12Z"
+          "observedAt": "2026-12-10T06:57:14Z"
         }
       ],
       "featured": false
@@ -435,9 +435,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1149,
+          "points": 1150,
           "comments": 366,
-          "observedAt": "2026-12-10T06:32:12Z"
+          "observedAt": "2026-12-10T06:57:14Z"
         }
       ],
       "featured": false
