@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:48:36Z",
+  "updatedAt": "2026-12-10T19:18:02Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -54,11 +54,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 450,
+          "points": 474,
           "comments": 72,
-          "observedAt": "2026-12-10T18:48:36Z"
+          "observedAt": "2026-12-10T19:18:02Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "d1ff275a78e746f15a14",
+      "title": "Claude Platform: Admin api project tags",
+      "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List…",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -88,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 443,
+          "points": 444,
           "comments": 152,
-          "observedAt": "2026-12-10T18:48:36Z"
+          "observedAt": "2026-12-10T19:18:02Z"
         }
       ],
       "featured": false
@@ -111,7 +124,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "193 comments on Hacker News.",
+      "summary": "194 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -122,9 +135,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 591,
-          "comments": 193,
-          "observedAt": "2026-12-10T18:48:36Z"
+          "points": 592,
+          "comments": 194,
+          "observedAt": "2026-12-10T19:18:02Z"
         }
       ],
       "featured": false
@@ -320,9 +333,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1100,
+          "points": 1101,
           "comments": 676,
-          "observedAt": "2026-12-10T18:23:11Z"
+          "observedAt": "2026-12-10T19:18:02Z"
         }
       ],
       "featured": false
@@ -432,27 +445,6 @@
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "cda010a8b1d6ea794a0f",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "348 comments on Hacker News.",
-      "publishedAt": "2026-12-06T16:04:41Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 979,
-          "comments": 348,
-          "observedAt": "2026-12-10T13:46:11Z"
-        }
-      ],
       "featured": false
     }
   ]
