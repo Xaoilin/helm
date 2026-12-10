@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:45:54Z",
+  "updatedAt": "2026-12-10T00:42:19Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "155 comments on Hacker News.",
+      "summary": "159 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 457,
-          "comments": 155,
-          "observedAt": "2026-12-09T23:45:54Z"
+          "points": 470,
+          "comments": 159,
+          "observedAt": "2026-12-10T00:42:19Z"
         }
       ],
       "featured": false
@@ -109,6 +109,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#security-posture-out-of-beta"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "e8f24eb6ff04200637ef",
+      "title": "Claude Platform: Opentelemetry destination api key limits",
+      "summary": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable…",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-destination-api-key-limits"
       },
       "discussions": [],
       "featured": false
@@ -220,7 +233,7 @@
     {
       "id": "c065b1239f22ca6f3462",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "193 comments on Hacker News.",
+      "summary": "195 comments on Hacker News.",
       "publishedAt": "2026-12-08T19:57:30Z",
       "category": "research",
       "source": {
@@ -231,9 +244,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 492,
-          "comments": 193,
-          "observedAt": "2026-12-09T23:45:54Z"
+          "points": 493,
+          "comments": 195,
+          "observedAt": "2026-12-10T00:42:19Z"
         }
       ],
       "featured": false
@@ -241,7 +254,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "665 comments on Hacker News.",
+      "summary": "666 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -252,9 +265,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1077,
-          "comments": 665,
-          "observedAt": "2026-12-09T23:45:54Z"
+          "points": 1078,
+          "comments": 666,
+          "observedAt": "2026-12-10T00:42:19Z"
         }
       ],
       "featured": false
@@ -273,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 495,
+          "points": 496,
           "comments": 418,
-          "observedAt": "2026-12-09T23:45:54Z"
+          "observedAt": "2026-12-10T00:42:19Z"
         }
       ],
       "featured": false
@@ -380,9 +393,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
-          "points": 978,
+          "points": 979,
           "comments": 349,
-          "observedAt": "2026-12-09T18:20:52Z"
+          "observedAt": "2026-12-10T00:42:19Z"
         }
       ],
       "featured": false
@@ -440,19 +453,6 @@
           "observedAt": "2026-12-08T18:20:24Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "638751a4bc9cb0180f0b",
-      "title": "Claude Code v2.1.337",
-      "summary": "Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a…",
-      "publishedAt": "2026-12-04T19:25:32Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
