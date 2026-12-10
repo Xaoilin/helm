@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:45:47Z",
+  "updatedAt": "2026-12-10T22:19:36Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -23,6 +23,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "9383ff8e5d104f1ef5d3",
+      "title": "Claude Code v2.1.345",
+      "summary": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run…",
+      "publishedAt": "2026-12-10T22:04:55Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
       },
       "discussions": [],
       "featured": false
@@ -54,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 566,
+          "points": 575,
           "comments": 82,
-          "observedAt": "2026-12-10T21:45:47Z"
+          "observedAt": "2026-12-10T22:19:36Z"
         }
       ],
       "featured": false
@@ -114,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 446,
+          "points": 447,
           "comments": 153,
-          "observedAt": "2026-12-10T21:18:38Z"
+          "observedAt": "2026-12-10T22:19:36Z"
         }
       ],
       "featured": false
@@ -184,7 +197,7 @@
     {
       "id": "bf8106ae5dfec154c238",
       "title": "Claude Platform: Security posture out of beta",
-      "summary": "Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
+      "summary": "Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
       "publishedAt": "2026-12-09T00:00:00Z",
       "category": "models",
       "source": {
@@ -424,27 +437,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "e0e03f2247270836d6e8",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "130 comments on Hacker News.",
-      "publishedAt": "2026-12-07T19:49:54Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://cohere.com/blog/transcribe-2"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 445,
-          "comments": 130,
-          "observedAt": "2026-12-10T20:19:02Z"
-        }
-      ],
       "featured": false
     }
   ]
