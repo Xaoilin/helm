@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:45:22Z",
+  "updatedAt": "2026-12-10T21:18:38Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "77 comments on Hacker News.",
+      "summary": "80 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -54,11 +54,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 537,
-          "comments": 77,
-          "observedAt": "2026-12-10T20:45:22Z"
+          "points": 556,
+          "comments": 80,
+          "observedAt": "2026-12-10T21:18:38Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "ccf4fccbb8adff2dba11",
+      "title": "Claude Platform: Opentelemetry message batch spans",
+      "summary": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many…",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -90,7 +103,7 @@
     {
       "id": "4b9f1658a18c9b77efce",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "152 comments on Hacker News.",
+      "summary": "153 comments on Hacker News.",
       "publishedAt": "2026-12-09T18:24:12Z",
       "category": "models",
       "source": {
@@ -101,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 445,
-          "comments": 152,
-          "observedAt": "2026-12-10T20:19:02Z"
+          "points": 446,
+          "comments": 153,
+          "observedAt": "2026-12-10T21:18:38Z"
         }
       ],
       "featured": false
@@ -432,19 +445,6 @@
           "observedAt": "2026-12-10T20:19:02Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "cc0676b033594f75df68",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "publishedAt": "2026-12-07T18:00:00Z",
-      "category": "research",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
