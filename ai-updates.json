@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:49:01Z",
+  "updatedAt": "2026-12-10T03:23:49Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 490,
+          "points": 501,
           "comments": 167,
-          "observedAt": "2026-12-10T02:49:01Z"
+          "observedAt": "2026-12-10T03:23:49Z"
         }
       ],
       "featured": false
@@ -233,7 +233,7 @@
     {
       "id": "c065b1239f22ca6f3462",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "198 comments on Hacker News.",
+      "summary": "200 comments on Hacker News.",
       "publishedAt": "2026-12-08T19:57:30Z",
       "category": "research",
       "source": {
@@ -244,9 +244,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 495,
-          "comments": 198,
-          "observedAt": "2026-12-10T02:28:09Z"
+          "points": 496,
+          "comments": 200,
+          "observedAt": "2026-12-10T03:23:49Z"
         }
       ],
       "featured": false
@@ -286,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 496,
+          "points": 497,
           "comments": 420,
-          "observedAt": "2026-12-10T02:28:09Z"
+          "observedAt": "2026-12-10T03:23:49Z"
         }
       ],
       "featured": false
