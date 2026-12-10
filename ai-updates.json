@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:18:02Z",
+  "updatedAt": "2026-12-10T19:45:33Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "72 comments on Hacker News.",
+      "summary": "74 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 474,
-          "comments": 72,
-          "observedAt": "2026-12-10T19:18:02Z"
+          "points": 500,
+          "comments": 74,
+          "observedAt": "2026-12-10T19:45:33Z"
         }
       ],
       "featured": false
@@ -135,9 +135,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 592,
+          "points": 593,
           "comments": 194,
-          "observedAt": "2026-12-10T19:18:02Z"
+          "observedAt": "2026-12-10T19:45:33Z"
         }
       ],
       "featured": false
@@ -427,9 +427,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
-          "points": 444,
+          "points": 445,
           "comments": 129,
-          "observedAt": "2026-12-10T02:49:01Z"
+          "observedAt": "2026-12-10T19:45:33Z"
         }
       ],
       "featured": false
