@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:50:02Z",
+  "updatedAt": "2026-12-10T04:23:40Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -41,6 +41,27 @@
       "featured": false
     },
     {
+      "id": "4b9f1658a18c9b77efce",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "summary": "128 comments on Hacker News.",
+      "publishedAt": "2026-12-09T18:24:12Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50826435",
+          "points": 367,
+          "comments": 128,
+          "observedAt": "2026-12-10T04:23:40Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "e0742ed766802478c950",
       "title": "7 ways to take the stress out of wedding planning with Gemini",
       "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating…",
@@ -67,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 504,
+          "points": 507,
           "comments": 168,
-          "observedAt": "2026-12-10T03:50:02Z"
+          "observedAt": "2026-12-10T04:23:40Z"
         }
       ],
       "featured": false
@@ -244,9 +265,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 496,
+          "points": 497,
           "comments": 203,
-          "observedAt": "2026-12-10T03:50:02Z"
+          "observedAt": "2026-12-10T04:23:40Z"
         }
       ],
       "featured": false
@@ -265,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1081,
+          "points": 1082,
           "comments": 670,
-          "observedAt": "2026-12-10T02:28:09Z"
+          "observedAt": "2026-12-10T04:23:40Z"
         }
       ],
       "featured": false
@@ -286,9 +307,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 497,
+          "points": 498,
           "comments": 420,
-          "observedAt": "2026-12-10T03:23:49Z"
+          "observedAt": "2026-12-10T04:23:40Z"
         }
       ],
       "featured": false
@@ -432,27 +453,6 @@
         "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "415333925118b1a867be",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "170 comments on Hacker News.",
-      "publishedAt": "2026-12-05T15:38:36Z",
-      "category": "coding",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://mistral.ai/products/vibe/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50774578",
-          "points": 489,
-          "comments": 170,
-          "observedAt": "2026-12-08T18:20:24Z"
-        }
-      ],
       "featured": false
     }
   ]
