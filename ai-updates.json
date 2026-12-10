@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:18:38Z",
+  "updatedAt": "2026-12-10T21:45:47Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "80 comments on Hacker News.",
+      "summary": "82 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 556,
-          "comments": 80,
-          "observedAt": "2026-12-10T21:18:38Z"
+          "points": 566,
+          "comments": 82,
+          "observedAt": "2026-12-10T21:45:47Z"
         }
       ],
       "featured": false
@@ -356,7 +356,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "424 comments on Hacker News.",
+      "summary": "425 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -368,8 +368,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
           "points": 507,
-          "comments": 424,
-          "observedAt": "2026-12-10T20:45:22Z"
+          "comments": 425,
+          "observedAt": "2026-12-10T21:45:47Z"
         }
       ],
       "featured": false
