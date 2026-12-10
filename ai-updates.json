@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:45:33Z",
+  "updatedAt": "2026-12-10T20:19:02Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "74 comments on Hacker News.",
+      "summary": "76 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 500,
-          "comments": 74,
-          "observedAt": "2026-12-10T19:45:33Z"
+          "points": 523,
+          "comments": 76,
+          "observedAt": "2026-12-10T20:19:02Z"
         }
       ],
       "featured": false
@@ -101,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 444,
+          "points": 445,
           "comments": 152,
-          "observedAt": "2026-12-10T19:18:02Z"
+          "observedAt": "2026-12-10T20:19:02Z"
         }
       ],
       "featured": false
@@ -135,9 +135,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 593,
+          "points": 595,
           "comments": 194,
-          "observedAt": "2026-12-10T19:45:33Z"
+          "observedAt": "2026-12-10T20:19:02Z"
         }
       ],
       "featured": false
@@ -322,7 +322,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "676 comments on Hacker News.",
+      "summary": "677 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -334,8 +334,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
           "points": 1101,
-          "comments": 676,
-          "observedAt": "2026-12-10T19:18:02Z"
+          "comments": 677,
+          "observedAt": "2026-12-10T20:19:02Z"
         }
       ],
       "featured": false
@@ -354,9 +354,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 506,
+          "points": 507,
           "comments": 423,
-          "observedAt": "2026-12-10T17:46:01Z"
+          "observedAt": "2026-12-10T20:19:02Z"
         }
       ],
       "featured": false
@@ -416,7 +416,7 @@
     {
       "id": "e0e03f2247270836d6e8",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary": "129 comments on Hacker News.",
+      "summary": "130 comments on Hacker News.",
       "publishedAt": "2026-12-07T19:49:54Z",
       "category": "models",
       "source": {
@@ -428,8 +428,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50799662",
           "points": 445,
-          "comments": 129,
-          "observedAt": "2026-12-10T19:45:33Z"
+          "comments": 130,
+          "observedAt": "2026-12-10T20:19:02Z"
         }
       ],
       "featured": false
