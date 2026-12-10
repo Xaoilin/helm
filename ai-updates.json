@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:45:46Z",
+  "updatedAt": "2026-12-10T17:20:10Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -28,6 +28,40 @@
       "featured": false
     },
     {
+      "id": "c003f20a5c0256ef1f9d",
+      "title": "Hand off more to-dos with new connected apps in Gemini.",
+      "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done.…",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "5085980f99ddc5d7ba29",
+      "title": "Qwen-SVG",
+      "summary": "59 comments on Hacker News.",
+      "publishedAt": "2026-12-10T12:50:21Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/QwenLM/Qwen-SVG"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50837516",
+          "points": 376,
+          "comments": 59,
+          "observedAt": "2026-12-10T17:20:10Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "4c4af2f7b88d62ce61c9",
       "title": "Claude Code v2.1.341",
       "summary": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed…",
@@ -43,7 +77,7 @@
     {
       "id": "4b9f1658a18c9b77efce",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "148 comments on Hacker News.",
+      "summary": "150 comments on Hacker News.",
       "publishedAt": "2026-12-09T18:24:12Z",
       "category": "models",
       "source": {
@@ -54,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 442,
-          "comments": 148,
-          "observedAt": "2026-12-10T16:45:46Z"
+          "points": 443,
+          "comments": 150,
+          "observedAt": "2026-12-10T17:20:10Z"
         }
       ],
       "featured": false
@@ -77,7 +111,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "190 comments on Hacker News.",
+      "summary": "192 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -88,9 +122,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 587,
-          "comments": 190,
-          "observedAt": "2026-12-10T16:45:46Z"
+          "points": 589,
+          "comments": 192,
+          "observedAt": "2026-12-10T17:20:10Z"
         }
       ],
       "featured": false
@@ -275,7 +309,7 @@
     {
       "id": "d499cbfade67042be702",
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "673 comments on Hacker News.",
+      "summary": "675 comments on Hacker News.",
       "publishedAt": "2026-12-08T14:48:53Z",
       "category": "models",
       "source": {
@@ -287,8 +321,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
           "points": 1100,
-          "comments": 673,
-          "observedAt": "2026-12-10T15:18:55Z"
+          "comments": 675,
+          "observedAt": "2026-12-10T17:20:10Z"
         }
       ],
       "featured": false
@@ -296,7 +330,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "421 comments on Hacker News.",
+      "summary": "422 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -307,9 +341,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 504,
-          "comments": 421,
-          "observedAt": "2026-12-10T14:46:37Z"
+          "points": 505,
+          "comments": 422,
+          "observedAt": "2026-12-10T17:20:10Z"
         }
       ],
       "featured": false
@@ -419,40 +453,6 @@
           "observedAt": "2026-12-10T13:46:11Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "a433a1cb678b1666646b",
-      "title": "LLM UI smells and how to avoid them",
-      "summary": "367 comments on Hacker News.",
-      "publishedAt": "2026-12-06T13:36:11Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50783703",
-          "points": 1151,
-          "comments": 367,
-          "observedAt": "2026-12-10T16:45:46Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "361e2de483d07cc46886",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "category": "research",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
