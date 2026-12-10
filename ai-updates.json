@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:19:02Z",
+  "updatedAt": "2026-12-10T20:45:22Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "76 comments on Hacker News.",
+      "summary": "77 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 523,
-          "comments": 76,
-          "observedAt": "2026-12-10T20:19:02Z"
+          "points": 537,
+          "comments": 77,
+          "observedAt": "2026-12-10T20:45:22Z"
         }
       ],
       "featured": false
@@ -124,7 +124,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "194 comments on Hacker News.",
+      "summary": "195 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -136,8 +136,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
           "points": 595,
-          "comments": 194,
-          "observedAt": "2026-12-10T20:19:02Z"
+          "comments": 195,
+          "observedAt": "2026-12-10T20:45:22Z"
         }
       ],
       "featured": false
@@ -343,7 +343,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "423 comments on Hacker News.",
+      "summary": "424 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -355,8 +355,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
           "points": 507,
-          "comments": 423,
-          "observedAt": "2026-12-10T20:19:02Z"
+          "comments": 424,
+          "observedAt": "2026-12-10T20:45:22Z"
         }
       ],
       "featured": false
