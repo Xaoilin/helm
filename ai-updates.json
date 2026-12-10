@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:21:28Z",
+  "updatedAt": "2026-12-10T14:46:37Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "4b9f1658a18c9b77efce",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "146 comments on Hacker News.",
+      "summary": "147 comments on Hacker News.",
       "publishedAt": "2026-12-09T18:24:12Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 434,
-          "comments": 146,
-          "observedAt": "2026-12-10T14:21:28Z"
+          "points": 435,
+          "comments": 147,
+          "observedAt": "2026-12-10T14:46:37Z"
         }
       ],
       "featured": false
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 573,
+          "points": 577,
           "comments": 185,
-          "observedAt": "2026-12-10T14:21:28Z"
+          "observedAt": "2026-12-10T14:46:37Z"
         }
       ],
       "featured": false
@@ -296,7 +296,7 @@
     {
       "id": "98f6b37d8224c59bd761",
       "title": "Local LLM development is here?",
-      "summary": "420 comments on Hacker News.",
+      "summary": "421 comments on Hacker News.",
       "publishedAt": "2026-12-08T11:43:29Z",
       "category": "research",
       "source": {
@@ -308,8 +308,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50806994",
           "points": 504,
-          "comments": 420,
-          "observedAt": "2026-12-10T12:28:36Z"
+          "comments": 421,
+          "observedAt": "2026-12-10T14:46:37Z"
         }
       ],
       "featured": false
