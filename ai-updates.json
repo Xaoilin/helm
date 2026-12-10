@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:23:49Z",
+  "updatedAt": "2026-12-10T03:50:02Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "167 comments on Hacker News.",
+      "summary": "168 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 501,
-          "comments": 167,
-          "observedAt": "2026-12-10T03:23:49Z"
+          "points": 504,
+          "comments": 168,
+          "observedAt": "2026-12-10T03:50:02Z"
         }
       ],
       "featured": false
@@ -233,7 +233,7 @@
     {
       "id": "c065b1239f22ca6f3462",
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "200 comments on Hacker News.",
+      "summary": "203 comments on Hacker News.",
       "publishedAt": "2026-12-08T19:57:30Z",
       "category": "research",
       "source": {
@@ -245,8 +245,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
           "points": 496,
-          "comments": 200,
-          "observedAt": "2026-12-10T03:23:49Z"
+          "comments": 203,
+          "observedAt": "2026-12-10T03:50:02Z"
         }
       ],
       "featured": false
