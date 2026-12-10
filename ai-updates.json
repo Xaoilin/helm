@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:21:15Z",
+  "updatedAt": "2026-12-10T13:46:11Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "4b9f1658a18c9b77efce",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "145 comments on Hacker News.",
+      "summary": "146 comments on Hacker News.",
       "publishedAt": "2026-12-09T18:24:12Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 429,
-          "comments": 145,
-          "observedAt": "2026-12-10T13:21:15Z"
+          "points": 431,
+          "comments": 146,
+          "observedAt": "2026-12-10T13:46:11Z"
         }
       ],
       "featured": false
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 569,
+          "points": 570,
           "comments": 185,
-          "observedAt": "2026-12-10T13:21:15Z"
+          "observedAt": "2026-12-10T13:46:11Z"
         }
       ],
       "featured": false
@@ -286,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1095,
+          "points": 1096,
           "comments": 673,
-          "observedAt": "2026-12-10T12:28:36Z"
+          "observedAt": "2026-12-10T13:46:11Z"
         }
       ],
       "featured": false
@@ -403,7 +403,7 @@
     {
       "id": "cda010a8b1d6ea794a0f",
       "title": "Making open-source models reliable research assistants for mathematicians",
-      "summary": "349 comments on Hacker News.",
+      "summary": "348 comments on Hacker News.",
       "publishedAt": "2026-12-06T16:04:41Z",
       "category": "research",
       "source": {
@@ -415,8 +415,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50784883",
           "points": 979,
-          "comments": 349,
-          "observedAt": "2026-12-10T00:42:19Z"
+          "comments": 348,
+          "observedAt": "2026-12-10T13:46:11Z"
         }
       ],
       "featured": false
@@ -443,14 +443,14 @@
       "featured": false
     },
     {
-      "id": "28093f77227eb7cb7696",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "id": "361e2de483d07cc46886",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
       "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-09T19:14:53Z",
+      "publishedAt": "2026-12-10T00:00:00Z",
       "category": "research",
       "source": {
         "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+        "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
       },
       "discussions": [],
       "featured": false
