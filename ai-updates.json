@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:46:01Z",
+  "updatedAt": "2026-12-11T08:24:43Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -82,7 +82,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "263 comments on Hacker News.",
+      "summary": "264 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -93,9 +93,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 494,
-          "comments": 263,
-          "observedAt": "2026-12-11T07:46:01Z"
+          "points": 499,
+          "comments": 264,
+          "observedAt": "2026-12-11T08:24:43Z"
         }
       ],
       "featured": false
@@ -127,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 712,
+          "points": 714,
           "comments": 102,
-          "observedAt": "2026-12-11T07:46:01Z"
+          "observedAt": "2026-12-11T08:24:43Z"
         }
       ],
       "featured": false
@@ -187,9 +187,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 453,
+          "points": 454,
           "comments": 156,
-          "observedAt": "2026-12-11T07:46:01Z"
+          "observedAt": "2026-12-11T08:24:43Z"
         }
       ],
       "featured": false
@@ -221,9 +221,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 598,
+          "points": 599,
           "comments": 199,
-          "observedAt": "2026-12-11T06:56:28Z"
+          "observedAt": "2026-12-11T08:24:43Z"
         }
       ],
       "featured": false
@@ -398,9 +398,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 505,
+          "points": 506,
           "comments": 207,
-          "observedAt": "2026-12-10T23:45:59Z"
+          "observedAt": "2026-12-11T08:24:43Z"
         }
       ],
       "featured": false
