@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:19:37Z",
+  "updatedAt": "2026-12-11T20:45:50Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "231 comments on Hacker News.",
+      "summary": "285 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
-          "points": 483,
-          "comments": 231,
-          "observedAt": "2026-12-11T20:19:37Z"
+          "points": 567,
+          "comments": 285,
+          "observedAt": "2026-12-11T20:45:50Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "744 comments on Hacker News.",
+      "summary": "757 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -76,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1535,
-          "comments": 744,
-          "observedAt": "2026-12-11T20:19:37Z"
+          "points": 1565,
+          "comments": 757,
+          "observedAt": "2026-12-11T20:45:50Z"
         }
       ],
       "featured": false
@@ -206,7 +206,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "427 comments on Hacker News.",
+      "summary": "428 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -217,9 +217,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 409,
-          "comments": 427,
-          "observedAt": "2026-12-11T20:19:37Z"
+          "points": 413,
+          "comments": 428,
+          "observedAt": "2026-12-11T20:45:50Z"
         }
       ],
       "featured": false
@@ -290,9 +290,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 458,
+          "points": 459,
           "comments": 157,
-          "observedAt": "2026-12-11T19:17:55Z"
+          "observedAt": "2026-12-11T20:45:50Z"
         }
       ],
       "featured": false
