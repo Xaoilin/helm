@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:46:28Z",
+  "updatedAt": "2026-12-11T10:20:16Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -82,7 +82,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "274 comments on Hacker News.",
+      "summary": "275 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -93,9 +93,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 516,
-          "comments": 274,
-          "observedAt": "2026-12-11T09:46:28Z"
+          "points": 520,
+          "comments": 275,
+          "observedAt": "2026-12-11T10:20:16Z"
         }
       ],
       "featured": false
@@ -127,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 721,
+          "points": 723,
           "comments": 102,
-          "observedAt": "2026-12-11T09:46:28Z"
+          "observedAt": "2026-12-11T10:20:16Z"
         }
       ],
       "featured": false
@@ -156,6 +156,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "5af1a9031d3aa1cce63b",
+      "title": "Codex app",
+      "summary": "Choose **Collapse all projects** from the **Projects** menu in the sidebar to hide the chats under each project and keep the project…",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app"
       },
       "discussions": [],
       "featured": false
@@ -221,9 +234,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 599,
+          "points": 600,
           "comments": 199,
-          "observedAt": "2026-12-11T08:24:43Z"
+          "observedAt": "2026-12-11T10:20:16Z"
         }
       ],
       "featured": false
@@ -419,30 +432,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1107,
+          "points": 1108,
           "comments": 677,
-          "observedAt": "2026-12-11T07:46:01Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "98f6b37d8224c59bd761",
-      "title": "Local LLM development is here?",
-      "summary": "425 comments on Hacker News.",
-      "publishedAt": "2026-12-08T11:43:29Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50806994",
-          "points": 509,
-          "comments": 425,
-          "observedAt": "2026-12-10T22:45:35Z"
+          "observedAt": "2026-12-11T10:20:16Z"
         }
       ],
       "featured": false
