@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:18:43Z",
+  "updatedAt": "2026-12-11T17:45:54Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "615 comments on Hacker News.",
+      "summary": "643 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -41,11 +41,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
-          "points": 1359,
-          "comments": 615,
-          "observedAt": "2026-12-11T17:18:43Z"
+          "points": 1397,
+          "comments": 643,
+          "observedAt": "2026-12-11T17:45:54Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "e81222d1930030d56abf",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and…",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -114,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 566,
+          "points": 570,
           "comments": 290,
-          "observedAt": "2026-12-11T17:18:43Z"
+          "observedAt": "2026-12-11T17:45:54Z"
         }
       ],
       "featured": false
@@ -148,9 +161,30 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 742,
+          "points": 744,
           "comments": 106,
-          "observedAt": "2026-12-11T16:22:16Z"
+          "observedAt": "2026-12-11T17:45:54Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "e1f9a5d791bf50826128",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "summary": "405 comments on Hacker News.",
+      "publishedAt": "2026-12-10T11:40:19Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50836838",
+          "points": 361,
+          "comments": 405,
+          "observedAt": "2026-12-11T17:45:54Z"
         }
       ],
       "featured": false
@@ -255,9 +289,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 602,
+          "points": 603,
           "comments": 202,
-          "observedAt": "2026-12-11T17:18:43Z"
+          "observedAt": "2026-12-11T17:45:54Z"
         }
       ],
       "featured": false
@@ -403,40 +437,6 @@
         "url": "https://developers.openai.com/codex/changelog/#github-release-474571381"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "f1ebec7dc1c05ced54f7",
-      "title": "Claude Code v2.1.340",
-      "summary": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations…",
-      "publishedAt": "2026-12-08T22:05:51Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "c065b1239f22ca6f3462",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "207 comments on Hacker News.",
-      "publishedAt": "2026-12-08T19:57:30Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50813672",
-          "points": 507,
-          "comments": 207,
-          "observedAt": "2026-12-11T09:46:28Z"
-        }
-      ],
       "featured": false
     }
   ]
