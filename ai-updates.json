@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:47:41Z",
+  "updatedAt": "2026-12-11T05:21:50Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -23,6 +23,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "647b81430ccf48c82d8f",
+      "title": "Codex CLI Release: 0.176.1",
+      "summary": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-477686533"
       },
       "discussions": [],
       "featured": false
@@ -56,7 +69,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "254 comments on Hacker News.",
+      "summary": "255 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -67,9 +80,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 454,
-          "comments": 254,
-          "observedAt": "2026-12-11T04:47:41Z"
+          "points": 462,
+          "comments": 255,
+          "observedAt": "2026-12-11T05:21:50Z"
         }
       ],
       "featured": false
@@ -90,7 +103,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "96 comments on Hacker News.",
+      "summary": "98 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -101,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 686,
-          "comments": 96,
-          "observedAt": "2026-12-11T04:47:41Z"
+          "points": 692,
+          "comments": 98,
+          "observedAt": "2026-12-11T05:21:50Z"
         }
       ],
       "featured": false
@@ -430,19 +443,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-workload-authorization-grants"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "ebc6f12546ec11281a59",
-      "title": "Claude Platform: Compliance organization activity copies",
-      "summary": "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the…",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies"
       },
       "discussions": [],
       "featured": false
