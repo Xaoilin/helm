@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-11T02:26:39Z",
+  "updatedAt": "2026-12-11T02:49:15Z",
   "stories": [
-    {
-      "id": "07457e8f76c0ad4f23ad",
-      "title": "Codex CLI Release: 0.177.0",
-      "summary": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589) Switch between conversations, side chats, and…",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-477503919"
-      },
-      "discussions": [],
-      "featured": true
-    },
-    {
-      "id": "1749ffef3284df76e4f7",
-      "title": "Codex CLI Release: 0.175.0",
-      "summary": "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586) /diff now shows…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-474571381"
-      },
-      "discussions": [],
-      "featured": true
-    },
     {
       "id": "6d1c9701f922fad143d0",
       "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
@@ -54,6 +28,19 @@
       "featured": false
     },
     {
+      "id": "07457e8f76c0ad4f23ad",
+      "title": "Codex CLI Release: 0.177.0",
+      "summary": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589) Switch between conversations, side chats, and…",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-477503919"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "9383ff8e5d104f1ef5d3",
       "title": "Claude Code v2.1.345",
       "summary": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run…",
@@ -69,7 +56,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "242 comments on Hacker News.",
+      "summary": "244 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -80,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 422,
-          "comments": 242,
-          "observedAt": "2026-12-11T02:26:39Z"
+          "points": 426,
+          "comments": 244,
+          "observedAt": "2026-12-11T02:49:15Z"
         }
       ],
       "featured": false
@@ -114,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 661,
+          "points": 664,
           "comments": 91,
-          "observedAt": "2026-12-11T02:26:39Z"
+          "observedAt": "2026-12-11T02:49:15Z"
         }
       ],
       "featured": false
@@ -346,6 +333,19 @@
       "featured": false
     },
     {
+      "id": "1749ffef3284df76e4f7",
+      "title": "Codex CLI Release: 0.175.0",
+      "summary": "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586) /diff now shows…",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-474571381"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "f1ebec7dc1c05ced54f7",
       "title": "Claude Code v2.1.340",
       "summary": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations…",
@@ -393,9 +393,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1105,
+          "points": 1106,
           "comments": 677,
-          "observedAt": "2026-12-11T01:24:53Z"
+          "observedAt": "2026-12-11T02:49:15Z"
         }
       ],
       "featured": false
