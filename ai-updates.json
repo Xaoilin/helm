@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:18:05Z",
+  "updatedAt": "2026-12-11T21:45:11Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "357 comments on Hacker News.",
+      "summary": "403 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -54,9 +54,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
-          "points": 651,
-          "comments": 357,
-          "observedAt": "2026-12-11T21:18:05Z"
+          "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+          "points": 725,
+          "comments": 403,
+          "observedAt": "2026-12-11T21:45:11Z"
         }
       ],
       "featured": false
@@ -64,7 +65,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "779 comments on Hacker News.",
+      "summary": "804 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -76,9 +77,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1601,
-          "comments": 779,
-          "observedAt": "2026-12-11T21:18:05Z"
+          "points": 1639,
+          "comments": 804,
+          "observedAt": "2026-12-11T21:45:11Z"
         }
       ],
       "featured": false
@@ -185,7 +186,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "106 comments on Hacker News.",
+      "summary": "107 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -196,9 +197,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 748,
-          "comments": 106,
-          "observedAt": "2026-12-11T19:17:55Z"
+          "points": 749,
+          "comments": 107,
+          "observedAt": "2026-12-11T21:45:11Z"
         }
       ],
       "featured": false
@@ -217,9 +218,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 423,
+          "points": 431,
           "comments": 429,
-          "observedAt": "2026-12-11T21:18:05Z"
+          "observedAt": "2026-12-11T21:45:11Z"
         }
       ],
       "featured": false
@@ -290,9 +291,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 459,
+          "points": 460,
           "comments": 157,
-          "observedAt": "2026-12-11T20:45:50Z"
+          "observedAt": "2026-12-11T21:45:11Z"
         }
       ],
       "featured": false
