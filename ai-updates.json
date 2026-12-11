@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:17:55Z",
+  "updatedAt": "2026-12-11T19:45:40Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "698 comments on Hacker News.",
+      "summary": "726 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1463,
-          "comments": 698,
-          "observedAt": "2026-12-11T19:17:55Z"
+          "points": 1495,
+          "comments": 726,
+          "observedAt": "2026-12-11T19:45:40Z"
         }
       ],
       "featured": false
@@ -128,9 +128,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 576,
+          "points": 577,
           "comments": 291,
-          "observedAt": "2026-12-11T19:17:55Z"
+          "observedAt": "2026-12-11T19:45:40Z"
         }
       ],
       "featured": false
@@ -172,7 +172,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "424 comments on Hacker News.",
+      "summary": "426 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -183,9 +183,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 394,
-          "comments": 424,
-          "observedAt": "2026-12-11T19:17:55Z"
+          "points": 400,
+          "comments": 426,
+          "observedAt": "2026-12-11T19:45:40Z"
         }
       ],
       "featured": false
