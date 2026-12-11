@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:23:55Z",
+  "updatedAt": "2026-12-11T03:49:18Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "248 comments on Hacker News.",
+      "summary": "252 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 436,
-          "comments": 248,
-          "observedAt": "2026-12-11T03:23:55Z"
+          "points": 441,
+          "comments": 252,
+          "observedAt": "2026-12-11T03:49:18Z"
         }
       ],
       "featured": false
@@ -101,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 671,
+          "points": 674,
           "comments": 93,
-          "observedAt": "2026-12-11T03:23:55Z"
+          "observedAt": "2026-12-11T03:49:18Z"
         }
       ],
       "featured": false
@@ -184,7 +184,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "197 comments on Hacker News.",
+      "summary": "198 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -196,8 +196,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
           "points": 596,
-          "comments": 197,
-          "observedAt": "2026-12-11T00:41:38Z"
+          "comments": 198,
+          "observedAt": "2026-12-11T03:49:18Z"
         }
       ],
       "featured": false
