@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:20:11Z",
+  "updatedAt": "2026-12-11T15:45:54Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -29,8 +29,8 @@
     },
     {
       "id": "0e6525780b25591f40c5",
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "summary": "418 comments on Hacker News.",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "summary": "489 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
-          "points": 1015,
-          "comments": 418,
-          "observedAt": "2026-12-11T15:20:11Z"
+          "points": 1174,
+          "comments": 489,
+          "observedAt": "2026-12-11T15:45:54Z"
         }
       ],
       "featured": false
@@ -103,7 +103,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "286 comments on Hacker News.",
+      "summary": "287 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -114,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 557,
-          "comments": 286,
-          "observedAt": "2026-12-11T15:20:11Z"
+          "points": 560,
+          "comments": 287,
+          "observedAt": "2026-12-11T15:45:54Z"
         }
       ],
       "featured": false
@@ -148,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 739,
+          "points": 741,
           "comments": 106,
-          "observedAt": "2026-12-11T15:20:11Z"
+          "observedAt": "2026-12-11T15:45:54Z"
         }
       ],
       "featured": false
