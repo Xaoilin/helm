@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:45:40Z",
+  "updatedAt": "2026-12-11T20:19:37Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -28,9 +28,43 @@
       "featured": false
     },
     {
+      "id": "2e704767775667bc5bfc",
+      "title": "Claude Code v2.1.346",
+      "summary": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to…",
+      "publishedAt": "2026-12-11T19:54:56Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "c530ccf1893932c2fbed",
+      "title": "GPT-6.3 Astra",
+      "summary": "231 comments on Hacker News.",
+      "publishedAt": "2026-12-11T18:57:48Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50857431",
+          "points": 483,
+          "comments": 231,
+          "observedAt": "2026-12-11T20:19:37Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "726 comments on Hacker News.",
+      "summary": "744 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -42,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1495,
-          "comments": 726,
-          "observedAt": "2026-12-11T19:45:40Z"
+          "points": 1535,
+          "comments": 744,
+          "observedAt": "2026-12-11T20:19:37Z"
         }
       ],
       "featured": false
@@ -172,7 +206,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "426 comments on Hacker News.",
+      "summary": "427 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -183,9 +217,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 400,
-          "comments": 426,
-          "observedAt": "2026-12-11T19:45:40Z"
+          "points": 409,
+          "comments": 427,
+          "observedAt": "2026-12-11T20:19:37Z"
         }
       ],
       "featured": false
@@ -410,32 +444,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#async-tools"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "31972ba53e0dd791659c",
-      "title": "Claude Platform: Admin api ip allowlist",
-      "summary": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API.…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "1749ffef3284df76e4f7",
-      "title": "Codex CLI Release: 0.175.0",
-      "summary": "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586) /diff now shows…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-474571381"
       },
       "discussions": [],
       "featured": false
