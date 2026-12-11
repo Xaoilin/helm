@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:56:28Z",
+  "updatedAt": "2026-12-11T07:22:37Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -93,9 +93,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 487,
+          "points": 492,
           "comments": 262,
-          "observedAt": "2026-12-11T06:56:28Z"
+          "observedAt": "2026-12-11T07:22:37Z"
         }
       ],
       "featured": false
@@ -127,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 702,
+          "points": 706,
           "comments": 102,
-          "observedAt": "2026-12-11T06:56:28Z"
+          "observedAt": "2026-12-11T07:22:37Z"
         }
       ],
       "featured": false
@@ -176,7 +176,7 @@
     {
       "id": "4b9f1658a18c9b77efce",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "154 comments on Hacker News.",
+      "summary": "156 comments on Hacker News.",
       "publishedAt": "2026-12-09T18:24:12Z",
       "category": "models",
       "source": {
@@ -188,8 +188,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
           "points": 451,
-          "comments": 154,
-          "observedAt": "2026-12-11T00:41:38Z"
+          "comments": 156,
+          "observedAt": "2026-12-11T07:22:37Z"
         }
       ],
       "featured": false
