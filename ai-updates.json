@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:45:26Z",
+  "updatedAt": "2026-12-11T14:21:28Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -25,6 +25,27 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "0e6525780b25591f40c5",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "summary": "216 comments on Hacker News.",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50852005",
+          "points": 537,
+          "comments": 216,
+          "observedAt": "2026-12-11T14:21:28Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -82,7 +103,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "282 comments on Hacker News.",
+      "summary": "285 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -93,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 541,
-          "comments": 282,
-          "observedAt": "2026-12-11T13:45:26Z"
+          "points": 547,
+          "comments": 285,
+          "observedAt": "2026-12-11T14:21:28Z"
         }
       ],
       "featured": false
@@ -116,7 +137,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "105 comments on Hacker News.",
+      "summary": "106 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -127,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 735,
-          "comments": 105,
-          "observedAt": "2026-12-11T13:45:26Z"
+          "points": 738,
+          "comments": 106,
+          "observedAt": "2026-12-11T14:21:28Z"
         }
       ],
       "featured": false
@@ -223,7 +244,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "200 comments on Hacker News.",
+      "summary": "201 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -234,9 +255,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 601,
-          "comments": 200,
-          "observedAt": "2026-12-11T11:44:54Z"
+          "points": 602,
+          "comments": 201,
+          "observedAt": "2026-12-11T14:21:28Z"
         }
       ],
       "featured": false
@@ -414,27 +435,6 @@
           "points": 507,
           "comments": 207,
           "observedAt": "2026-12-11T09:46:28Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "d499cbfade67042be702",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary": "678 comments on Hacker News.",
-      "publishedAt": "2026-12-08T14:48:53Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1108,
-          "comments": 678,
-          "observedAt": "2026-12-11T12:50:40Z"
         }
       ],
       "featured": false
