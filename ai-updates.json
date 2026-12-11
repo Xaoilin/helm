@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:19:35Z",
+  "updatedAt": "2026-12-11T11:44:54Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -82,7 +82,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "277 comments on Hacker News.",
+      "summary": "278 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -93,9 +93,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 523,
-          "comments": 277,
-          "observedAt": "2026-12-11T11:19:35Z"
+          "points": 531,
+          "comments": 278,
+          "observedAt": "2026-12-11T11:44:54Z"
         }
       ],
       "featured": false
@@ -116,7 +116,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "103 comments on Hacker News.",
+      "summary": "104 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -127,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 726,
-          "comments": 103,
-          "observedAt": "2026-12-11T11:19:35Z"
+          "points": 727,
+          "comments": 104,
+          "observedAt": "2026-12-11T11:44:54Z"
         }
       ],
       "featured": false
@@ -200,9 +200,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 454,
+          "points": 455,
           "comments": 156,
-          "observedAt": "2026-12-11T08:24:43Z"
+          "observedAt": "2026-12-11T11:44:54Z"
         }
       ],
       "featured": false
@@ -223,7 +223,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "199 comments on Hacker News.",
+      "summary": "200 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -234,9 +234,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 600,
-          "comments": 199,
-          "observedAt": "2026-12-11T10:20:16Z"
+          "points": 601,
+          "comments": 200,
+          "observedAt": "2026-12-11T11:44:54Z"
         }
       ],
       "featured": false
