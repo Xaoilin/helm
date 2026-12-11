@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:45:11Z",
+  "updatedAt": "2026-12-11T22:19:15Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "403 comments on Hacker News.",
+      "summary": "457 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -55,9 +55,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 725,
-          "comments": 403,
-          "observedAt": "2026-12-11T21:45:11Z"
+          "points": 796,
+          "comments": 457,
+          "observedAt": "2026-12-11T22:19:15Z"
         }
       ],
       "featured": false
@@ -65,7 +65,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "804 comments on Hacker News.",
+      "summary": "834 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -77,9 +77,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1639,
-          "comments": 804,
-          "observedAt": "2026-12-11T21:45:11Z"
+          "points": 1677,
+          "comments": 834,
+          "observedAt": "2026-12-11T22:19:15Z"
         }
       ],
       "featured": false
@@ -152,7 +152,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "292 comments on Hacker News.",
+      "summary": "293 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -164,8 +164,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
           "points": 577,
-          "comments": 292,
-          "observedAt": "2026-12-11T21:18:05Z"
+          "comments": 293,
+          "observedAt": "2026-12-11T22:19:15Z"
         }
       ],
       "featured": false
@@ -207,7 +207,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "429 comments on Hacker News.",
+      "summary": "432 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -218,9 +218,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 431,
-          "comments": 429,
-          "observedAt": "2026-12-11T21:45:11Z"
+          "points": 436,
+          "comments": 432,
+          "observedAt": "2026-12-11T22:19:15Z"
         }
       ],
       "featured": false
@@ -314,7 +314,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "203 comments on Hacker News.",
+      "summary": "204 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -326,8 +326,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
           "points": 604,
-          "comments": 203,
-          "observedAt": "2026-12-11T21:18:05Z"
+          "comments": 204,
+          "observedAt": "2026-12-11T22:19:15Z"
         }
       ],
       "featured": false
