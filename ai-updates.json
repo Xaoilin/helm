@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:18:45Z",
+  "updatedAt": "2026-12-11T23:44:57Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "515 comments on Hacker News.",
+      "summary": "540 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -55,9 +55,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 903,
-          "comments": 515,
-          "observedAt": "2026-12-11T23:18:45Z"
+          "points": 945,
+          "comments": 540,
+          "observedAt": "2026-12-11T23:44:57Z"
         }
       ],
       "featured": false
@@ -65,7 +65,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "853 comments on Hacker News.",
+      "summary": "866 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -77,9 +77,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1736,
-          "comments": 853,
-          "observedAt": "2026-12-11T23:18:45Z"
+          "points": 1746,
+          "comments": 866,
+          "observedAt": "2026-12-11T23:44:57Z"
         }
       ],
       "featured": false
@@ -93,6 +93,19 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "8388d7d4a95dee004ea6",
+      "title": "Codex CLI Release: 0.177.3",
+      "summary": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)…",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-478976751"
       },
       "discussions": [],
       "featured": false
@@ -152,7 +165,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "293 comments on Hacker News.",
+      "summary": "294 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -164,8 +177,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
           "points": 578,
-          "comments": 293,
-          "observedAt": "2026-12-11T23:18:45Z"
+          "comments": 294,
+          "observedAt": "2026-12-11T23:44:57Z"
         }
       ],
       "featured": false
@@ -218,9 +231,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 450,
+          "points": 455,
           "comments": 435,
-          "observedAt": "2026-12-11T23:18:45Z"
+          "observedAt": "2026-12-11T23:44:57Z"
         }
       ],
       "featured": false
@@ -432,19 +445,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "4d96ce576dbf92980f18",
-      "title": "Claude Platform: Async tools",
-      "summary": "We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#async-tools"
       },
       "discussions": [],
       "featured": false
