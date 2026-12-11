@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:23:18Z",
+  "updatedAt": "2026-12-11T18:46:40Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "675 comments on Hacker News.",
+      "summary": "684 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
-          "points": 1434,
-          "comments": 675,
-          "observedAt": "2026-12-11T18:23:18Z"
+          "points": 1448,
+          "comments": 684,
+          "observedAt": "2026-12-11T18:46:40Z"
         }
       ],
       "featured": false
@@ -116,7 +116,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "290 comments on Hacker News.",
+      "summary": "291 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -127,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 571,
-          "comments": 290,
-          "observedAt": "2026-12-11T18:23:18Z"
+          "points": 573,
+          "comments": 291,
+          "observedAt": "2026-12-11T18:46:40Z"
         }
       ],
       "featured": false
@@ -171,7 +171,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "410 comments on Hacker News.",
+      "summary": "415 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -182,9 +182,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 376,
-          "comments": 410,
-          "observedAt": "2026-12-11T18:23:18Z"
+          "points": 383,
+          "comments": 415,
+          "observedAt": "2026-12-11T18:46:40Z"
         }
       ],
       "featured": false
