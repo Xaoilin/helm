@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:22:16Z",
+  "updatedAt": "2026-12-11T16:47:09Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "555 comments on Hacker News.",
+      "summary": "584 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
-          "points": 1255,
-          "comments": 555,
-          "observedAt": "2026-12-11T16:22:16Z"
+          "points": 1300,
+          "comments": 584,
+          "observedAt": "2026-12-11T16:47:09Z"
         }
       ],
       "featured": false
@@ -103,7 +103,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "288 comments on Hacker News.",
+      "summary": "289 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -114,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 563,
-          "comments": 288,
-          "observedAt": "2026-12-11T16:22:16Z"
+          "points": 566,
+          "comments": 289,
+          "observedAt": "2026-12-11T16:47:09Z"
         }
       ],
       "featured": false
@@ -210,7 +210,7 @@
     {
       "id": "4b9f1658a18c9b77efce",
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "156 comments on Hacker News.",
+      "summary": "157 comments on Hacker News.",
       "publishedAt": "2026-12-09T18:24:12Z",
       "category": "models",
       "source": {
@@ -222,8 +222,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50826435",
           "points": 457,
-          "comments": 156,
-          "observedAt": "2026-12-11T13:20:25Z"
+          "comments": 157,
+          "observedAt": "2026-12-11T16:47:09Z"
         }
       ],
       "featured": false
