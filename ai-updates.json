@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:24:43Z",
+  "updatedAt": "2026-12-11T08:47:39Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -82,7 +82,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "264 comments on Hacker News.",
+      "summary": "269 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -93,9 +93,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 499,
-          "comments": 264,
-          "observedAt": "2026-12-11T08:24:43Z"
+          "points": 506,
+          "comments": 269,
+          "observedAt": "2026-12-11T08:47:39Z"
         }
       ],
       "featured": false
@@ -127,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 714,
+          "points": 717,
           "comments": 102,
-          "observedAt": "2026-12-11T08:24:43Z"
+          "observedAt": "2026-12-11T08:47:39Z"
         }
       ],
       "featured": false
