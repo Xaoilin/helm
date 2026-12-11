@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:41:38Z",
+  "updatedAt": "2026-12-11T01:24:53Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "224 comments on Hacker News.",
+      "summary": "233 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 401,
-          "comments": 224,
-          "observedAt": "2026-12-11T00:41:38Z"
+          "points": 412,
+          "comments": 233,
+          "observedAt": "2026-12-11T01:24:53Z"
         }
       ],
       "featured": false
@@ -90,7 +90,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "88 comments on Hacker News.",
+      "summary": "91 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -101,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 630,
-          "comments": 88,
-          "observedAt": "2026-12-11T00:41:38Z"
+          "points": 645,
+          "comments": 91,
+          "observedAt": "2026-12-11T01:24:53Z"
         }
       ],
       "featured": false
@@ -393,9 +393,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50809071",
-          "points": 1103,
+          "points": 1105,
           "comments": 677,
-          "observedAt": "2026-12-10T23:19:15Z"
+          "observedAt": "2026-12-11T01:24:53Z"
         }
       ],
       "featured": false
