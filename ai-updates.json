@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:21:49Z",
+  "updatedAt": "2026-12-12T04:47:44Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "698 comments on Hacker News.",
+      "summary": "707 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -55,9 +55,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1232,
-          "comments": 698,
-          "observedAt": "2026-12-12T04:21:49Z"
+          "points": 1248,
+          "comments": 707,
+          "observedAt": "2026-12-12T04:47:44Z"
         }
       ],
       "featured": false
@@ -65,7 +65,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "909 comments on Hacker News.",
+      "summary": "912 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -77,9 +77,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1876,
-          "comments": 909,
-          "observedAt": "2026-12-12T04:21:49Z"
+          "points": 1887,
+          "comments": 912,
+          "observedAt": "2026-12-12T04:47:44Z"
         }
       ],
       "featured": false
@@ -340,7 +340,7 @@
     {
       "id": "b5c656f20056f3c178e8",
       "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "205 comments on Hacker News.",
+      "summary": "206 comments on Hacker News.",
       "publishedAt": "2026-12-09T14:59:58Z",
       "category": "models",
       "source": {
@@ -352,8 +352,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50823377",
           "points": 604,
-          "comments": 205,
-          "observedAt": "2026-12-12T00:42:07Z"
+          "comments": 206,
+          "observedAt": "2026-12-12T04:47:44Z"
         }
       ],
       "featured": false
