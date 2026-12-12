@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:18:08Z",
+  "updatedAt": "2026-12-12T22:45:42Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "195 comments on Hacker News.",
+      "summary": "196 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 671,
-          "comments": 195,
-          "observedAt": "2026-12-12T22:18:08Z"
+          "points": 683,
+          "comments": 196,
+          "observedAt": "2026-12-12T22:45:42Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 494,
+          "points": 495,
           "comments": 225,
-          "observedAt": "2026-12-12T22:18:08Z"
+          "observedAt": "2026-12-12T22:45:42Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "960 comments on Hacker News.",
+      "summary": "962 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -111,8 +111,8 @@
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
           "points": 1711,
-          "comments": 960,
-          "observedAt": "2026-12-12T22:18:08Z"
+          "comments": 962,
+          "observedAt": "2026-12-12T22:45:42Z"
         }
       ],
       "featured": false
@@ -120,7 +120,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,001 comments on Hacker News.",
+      "summary": "1,004 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -133,8 +133,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2071,
-          "comments": 1001,
-          "observedAt": "2026-12-12T22:18:08Z"
+          "comments": 1004,
+          "observedAt": "2026-12-12T22:45:42Z"
         }
       ],
       "featured": false
