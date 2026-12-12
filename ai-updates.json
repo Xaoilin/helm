@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:45:51Z",
+  "updatedAt": "2026-12-12T17:16:36Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "138 comments on Hacker News.",
+      "summary": "144 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 481,
-          "comments": 138,
-          "observedAt": "2026-12-12T16:45:51Z"
+          "points": 506,
+          "comments": 144,
+          "observedAt": "2026-12-12T17:16:36Z"
         }
       ],
       "featured": false
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 468,
+          "points": 473,
           "comments": 215,
-          "observedAt": "2026-12-12T16:45:51Z"
+          "observedAt": "2026-12-12T17:16:36Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "905 comments on Hacker News.",
+      "summary": "919 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1629,
-          "comments": 905,
-          "observedAt": "2026-12-12T16:45:51Z"
+          "points": 1643,
+          "comments": 919,
+          "observedAt": "2026-12-12T17:16:36Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "983 comments on Hacker News.",
+      "summary": "985 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -119,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2039,
-          "comments": 983,
-          "observedAt": "2026-12-12T16:45:51Z"
+          "points": 2044,
+          "comments": 985,
+          "observedAt": "2026-12-12T17:16:36Z"
         }
       ],
       "featured": false
@@ -231,9 +231,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 584,
+          "points": 585,
           "comments": 295,
-          "observedAt": "2026-12-12T15:45:21Z"
+          "observedAt": "2026-12-12T17:16:36Z"
         }
       ],
       "featured": false
@@ -265,9 +265,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 753,
+          "points": 754,
           "comments": 108,
-          "observedAt": "2026-12-12T12:24:15Z"
+          "observedAt": "2026-12-12T17:16:36Z"
         }
       ],
       "featured": false
@@ -275,7 +275,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "442 comments on Hacker News.",
+      "summary": "443 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -287,8 +287,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
           "points": 473,
-          "comments": 442,
-          "observedAt": "2026-12-12T16:45:51Z"
+          "comments": 443,
+          "observedAt": "2026-12-12T17:16:36Z"
         }
       ],
       "featured": false
