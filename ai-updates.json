@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:17:03Z",
+  "updatedAt": "2026-12-12T23:45:01Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 690,
+          "points": 695,
           "comments": 198,
-          "observedAt": "2026-12-12T23:17:03Z"
+          "observedAt": "2026-12-12T23:45:01Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 495,
+          "points": 497,
           "comments": 225,
-          "observedAt": "2026-12-12T22:45:42Z"
+          "observedAt": "2026-12-12T23:45:01Z"
         }
       ],
       "featured": false
@@ -120,7 +120,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,004 comments on Hacker News.",
+      "summary": "1,005 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -132,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2072,
-          "comments": 1004,
-          "observedAt": "2026-12-12T23:17:03Z"
+          "points": 2073,
+          "comments": 1005,
+          "observedAt": "2026-12-12T23:45:01Z"
         }
       ],
       "featured": false
