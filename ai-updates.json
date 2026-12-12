@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:45:26Z",
+  "updatedAt": "2026-12-12T10:18:05Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "a784a5303c5054c8a91f",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "183 comments on Hacker News.",
+      "summary": "184 comments on Hacker News.",
       "publishedAt": "2026-12-11T21:12:51Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 410,
-          "comments": 183,
-          "observedAt": "2026-12-12T09:45:26Z"
+          "points": 415,
+          "comments": 184,
+          "observedAt": "2026-12-12T10:18:05Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "786 comments on Hacker News.",
+      "summary": "793 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -76,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1427,
-          "comments": 786,
-          "observedAt": "2026-12-12T09:45:26Z"
+          "points": 1447,
+          "comments": 793,
+          "observedAt": "2026-12-12T10:18:05Z"
         }
       ],
       "featured": false
@@ -98,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1983,
+          "points": 1987,
           "comments": 959,
-          "observedAt": "2026-12-12T09:45:26Z"
+          "observedAt": "2026-12-12T10:18:05Z"
         }
       ],
       "featured": false
@@ -265,9 +265,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 466,
+          "points": 467,
           "comments": 441,
-          "observedAt": "2026-12-12T08:46:55Z"
+          "observedAt": "2026-12-12T10:18:05Z"
         }
       ],
       "featured": false
