@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:48:14Z",
+  "updatedAt": "2026-12-12T04:21:49Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "686 comments on Hacker News.",
+      "summary": "698 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -55,9 +55,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1204,
-          "comments": 686,
-          "observedAt": "2026-12-12T03:48:14Z"
+          "points": 1232,
+          "comments": 698,
+          "observedAt": "2026-12-12T04:21:49Z"
         }
       ],
       "featured": false
@@ -65,7 +65,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "907 comments on Hacker News.",
+      "summary": "909 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -77,9 +77,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1862,
-          "comments": 907,
-          "observedAt": "2026-12-12T03:48:14Z"
+          "points": 1876,
+          "comments": 909,
+          "observedAt": "2026-12-12T04:21:49Z"
         }
       ],
       "featured": false
@@ -244,9 +244,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 462,
+          "points": 463,
           "comments": 441,
-          "observedAt": "2026-12-12T03:22:42Z"
+          "observedAt": "2026-12-12T04:21:49Z"
         }
       ],
       "featured": false
