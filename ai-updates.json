@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:19:43Z",
+  "updatedAt": "2026-12-12T07:45:49Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "a784a5303c5054c8a91f",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "166 comments on Hacker News.",
+      "summary": "168 comments on Hacker News.",
       "publishedAt": "2026-12-11T21:12:51Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 376,
-          "comments": 166,
-          "observedAt": "2026-12-12T07:19:43Z"
+          "points": 383,
+          "comments": 168,
+          "observedAt": "2026-12-12T07:45:49Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "745 comments on Hacker News.",
+      "summary": "756 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -76,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1344,
-          "comments": 745,
-          "observedAt": "2026-12-12T07:19:43Z"
+          "points": 1363,
+          "comments": 756,
+          "observedAt": "2026-12-12T07:45:49Z"
         }
       ],
       "featured": false
@@ -86,7 +86,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "936 comments on Hacker News.",
+      "summary": "943 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -98,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1945,
-          "comments": 936,
-          "observedAt": "2026-12-12T07:19:43Z"
+          "points": 1951,
+          "comments": 943,
+          "observedAt": "2026-12-12T07:45:49Z"
         }
       ],
       "featured": false
