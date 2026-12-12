@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:45:07Z",
+  "updatedAt": "2026-12-12T20:18:43Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "168 comments on Hacker News.",
+      "summary": "175 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 593,
-          "comments": 168,
-          "observedAt": "2026-12-12T19:45:07Z"
+          "points": 610,
+          "comments": 175,
+          "observedAt": "2026-12-12T20:18:43Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "a784a5303c5054c8a91f",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "219 comments on Hacker News.",
+      "summary": "220 comments on Hacker News.",
       "publishedAt": "2026-12-11T21:12:51Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 484,
-          "comments": 219,
-          "observedAt": "2026-12-12T19:45:07Z"
+          "points": 486,
+          "comments": 220,
+          "observedAt": "2026-12-12T20:18:43Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "949 comments on Hacker News.",
+      "summary": "951 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1699,
-          "comments": 949,
-          "observedAt": "2026-12-12T19:45:07Z"
+          "points": 1704,
+          "comments": 951,
+          "observedAt": "2026-12-12T20:18:43Z"
         }
       ],
       "featured": false
@@ -119,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2061,
+          "points": 2065,
           "comments": 998,
-          "observedAt": "2026-12-12T19:45:07Z"
+          "observedAt": "2026-12-12T20:18:43Z"
         }
       ],
       "featured": false
