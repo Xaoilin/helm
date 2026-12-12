@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:18:30Z",
+  "updatedAt": "2026-12-12T14:45:22Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -28,9 +28,30 @@
       "featured": false
     },
     {
+      "id": "68ba022bdf557af4908d",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": "112 comments on Hacker News.",
+      "publishedAt": "2026-12-12T06:09:21Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "points": 366,
+          "comments": 112,
+          "observedAt": "2026-12-12T14:45:22Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "a784a5303c5054c8a91f",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "209 comments on Hacker News.",
+      "summary": "211 comments on Hacker News.",
       "publishedAt": "2026-12-11T21:12:51Z",
       "category": "models",
       "source": {
@@ -41,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 455,
-          "comments": 209,
-          "observedAt": "2026-12-12T14:18:30Z"
+          "points": 458,
+          "comments": 211,
+          "observedAt": "2026-12-12T14:45:22Z"
         }
       ],
       "featured": false
@@ -64,7 +85,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "859 comments on Hacker News.",
+      "summary": "865 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -76,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1559,
-          "comments": 859,
-          "observedAt": "2026-12-12T14:18:30Z"
+          "points": 1572,
+          "comments": 865,
+          "observedAt": "2026-12-12T14:45:22Z"
         }
       ],
       "featured": false
@@ -86,7 +107,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "973 comments on Hacker News.",
+      "summary": "975 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -98,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2022,
-          "comments": 973,
-          "observedAt": "2026-12-12T14:18:30Z"
+          "points": 2025,
+          "comments": 975,
+          "observedAt": "2026-12-12T14:45:22Z"
         }
       ],
       "featured": false
@@ -440,19 +461,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-async-tools"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "cae74c8e218cecf420de",
-      "title": "Claude Platform: Custom tool permission policies",
-      "summary": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies"
       },
       "discussions": [],
       "featured": false
