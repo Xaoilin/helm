@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:18:43Z",
+  "updatedAt": "2026-12-12T20:45:20Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "175 comments on Hacker News.",
+      "summary": "181 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 610,
-          "comments": 175,
-          "observedAt": "2026-12-12T20:18:43Z"
+          "points": 620,
+          "comments": 181,
+          "observedAt": "2026-12-12T20:45:20Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "951 comments on Hacker News.",
+      "summary": "954 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1704,
-          "comments": 951,
-          "observedAt": "2026-12-12T20:18:43Z"
+          "points": 1706,
+          "comments": 954,
+          "observedAt": "2026-12-12T20:45:20Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "998 comments on Hacker News.",
+      "summary": "999 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -119,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2065,
-          "comments": 998,
-          "observedAt": "2026-12-12T20:18:43Z"
+          "points": 2068,
+          "comments": 999,
+          "observedAt": "2026-12-12T20:45:20Z"
         }
       ],
       "featured": false
@@ -231,9 +231,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 586,
+          "points": 587,
           "comments": 295,
-          "observedAt": "2026-12-12T19:16:40Z"
+          "observedAt": "2026-12-12T20:45:20Z"
         }
       ],
       "featured": false
@@ -286,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 475,
+          "points": 476,
           "comments": 444,
-          "observedAt": "2026-12-12T19:45:07Z"
+          "observedAt": "2026-12-12T20:45:20Z"
         }
       ],
       "featured": false
