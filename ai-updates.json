@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:45:46Z",
+  "updatedAt": "2026-12-12T22:18:08Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "189 comments on Hacker News.",
+      "summary": "195 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,11 +41,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 654,
-          "comments": 189,
-          "observedAt": "2026-12-12T21:45:46Z"
+          "points": 671,
+          "comments": 195,
+          "observedAt": "2026-12-12T22:18:08Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "f61fdaa32f6c0add8147",
+      "title": "Codex CLI Release: 0.177.4",
+      "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-479869332"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -62,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 492,
+          "points": 494,
           "comments": 225,
-          "observedAt": "2026-12-12T21:45:46Z"
+          "observedAt": "2026-12-12T22:18:08Z"
         }
       ],
       "featured": false
@@ -85,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "957 comments on Hacker News.",
+      "summary": "960 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -97,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1709,
-          "comments": 957,
-          "observedAt": "2026-12-12T21:45:46Z"
+          "points": 1711,
+          "comments": 960,
+          "observedAt": "2026-12-12T22:18:08Z"
         }
       ],
       "featured": false
@@ -119,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2070,
+          "points": 2071,
           "comments": 1001,
-          "observedAt": "2026-12-12T21:45:46Z"
+          "observedAt": "2026-12-12T22:18:08Z"
         }
       ],
       "featured": false
@@ -286,9 +299,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 476,
+          "points": 477,
           "comments": 444,
-          "observedAt": "2026-12-12T20:45:20Z"
+          "observedAt": "2026-12-12T22:18:08Z"
         }
       ],
       "featured": false
@@ -448,19 +461,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-destination-api-key-limits"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "a9e5e4c68a8ffb3f663c",
-      "title": "Claude Platform: Managed agents async tools",
-      "summary": "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-async-tools"
       },
       "discussions": [],
       "featured": false
