@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:17:39Z",
+  "updatedAt": "2026-12-12T15:45:21Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "117 comments on Hacker News.",
+      "summary": "126 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 401,
-          "comments": 117,
-          "observedAt": "2026-12-12T15:17:39Z"
+          "points": 420,
+          "comments": 126,
+          "observedAt": "2026-12-12T15:45:21Z"
         }
       ],
       "featured": false
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 463,
+          "points": 466,
           "comments": 212,
-          "observedAt": "2026-12-12T15:17:39Z"
+          "observedAt": "2026-12-12T15:45:21Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "876 comments on Hacker News.",
+      "summary": "884 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1589,
-          "comments": 876,
-          "observedAt": "2026-12-12T15:17:39Z"
+          "points": 1598,
+          "comments": 884,
+          "observedAt": "2026-12-12T15:45:21Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "979 comments on Hacker News.",
+      "summary": "981 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -119,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2028,
-          "comments": 979,
-          "observedAt": "2026-12-12T15:17:39Z"
+          "points": 2031,
+          "comments": 981,
+          "observedAt": "2026-12-12T15:45:21Z"
         }
       ],
       "featured": false
@@ -220,7 +220,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "294 comments on Hacker News.",
+      "summary": "295 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -232,8 +232,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
           "points": 584,
-          "comments": 294,
-          "observedAt": "2026-12-12T15:17:39Z"
+          "comments": 295,
+          "observedAt": "2026-12-12T15:45:21Z"
         }
       ],
       "featured": false
@@ -275,7 +275,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "441 comments on Hacker News.",
+      "summary": "442 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -287,8 +287,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
           "points": 471,
-          "comments": 441,
-          "observedAt": "2026-12-12T14:18:30Z"
+          "comments": 442,
+          "observedAt": "2026-12-12T15:45:21Z"
         }
       ],
       "featured": false
