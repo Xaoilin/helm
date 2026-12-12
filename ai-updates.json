@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:28:31Z",
+  "updatedAt": "2026-12-12T06:53:07Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -28,6 +28,27 @@
       "featured": false
     },
     {
+      "id": "a784a5303c5054c8a91f",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "160 comments on Hacker News.",
+      "publishedAt": "2026-12-11T21:12:51Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "points": 369,
+          "comments": 160,
+          "observedAt": "2026-12-12T06:53:07Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "2e704767775667bc5bfc",
       "title": "Claude Code v2.1.346",
       "summary": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to…",
@@ -43,7 +64,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "731 comments on Hacker News.",
+      "summary": "737 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -55,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1317,
-          "comments": 731,
-          "observedAt": "2026-12-12T06:28:31Z"
+          "points": 1327,
+          "comments": 737,
+          "observedAt": "2026-12-12T06:53:07Z"
         }
       ],
       "featured": false
@@ -65,7 +86,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "929 comments on Hacker News.",
+      "summary": "932 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -77,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 1927,
-          "comments": 929,
-          "observedAt": "2026-12-12T06:28:31Z"
+          "points": 1937,
+          "comments": 932,
+          "observedAt": "2026-12-12T06:53:07Z"
         }
       ],
       "featured": false
@@ -212,7 +233,7 @@
     {
       "id": "5085980f99ddc5d7ba29",
       "title": "Qwen-SVG",
-      "summary": "107 comments on Hacker News.",
+      "summary": "108 comments on Hacker News.",
       "publishedAt": "2026-12-10T12:50:21Z",
       "category": "models",
       "source": {
@@ -224,8 +245,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
           "points": 750,
-          "comments": 107,
-          "observedAt": "2026-12-12T03:22:42Z"
+          "comments": 108,
+          "observedAt": "2026-12-12T06:53:07Z"
         }
       ],
       "featured": false
@@ -244,9 +265,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 464,
+          "points": 465,
           "comments": 441,
-          "observedAt": "2026-12-12T05:19:57Z"
+          "observedAt": "2026-12-12T06:53:07Z"
         }
       ],
       "featured": false
@@ -432,19 +453,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "6841a3ee802dd63a006e",
-      "title": "Claude Platform: Compliance api sensitivity labels",
-      "summary": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels"
       },
       "discussions": [],
       "featured": false
