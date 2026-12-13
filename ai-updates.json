@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T01:49:42Z",
+  "updatedAt": "2026-12-13T02:26:04Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "198 comments on Hacker News.",
+      "summary": "200 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 702,
-          "comments": 198,
-          "observedAt": "2026-12-13T01:49:42Z"
+          "points": 706,
+          "comments": 200,
+          "observedAt": "2026-12-13T02:26:04Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "a784a5303c5054c8a91f",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "231 comments on Hacker News.",
+      "summary": "232 comments on Hacker News.",
       "publishedAt": "2026-12-11T21:12:51Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 501,
-          "comments": 231,
-          "observedAt": "2026-12-13T01:49:42Z"
+          "points": 502,
+          "comments": 232,
+          "observedAt": "2026-12-13T02:26:04Z"
         }
       ],
       "featured": false
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1716,
+          "points": 1717,
           "comments": 968,
-          "observedAt": "2026-12-13T01:49:42Z"
+          "observedAt": "2026-12-13T02:26:04Z"
         }
       ],
       "featured": false
@@ -132,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2077,
+          "points": 2078,
           "comments": 1005,
-          "observedAt": "2026-12-13T01:24:30Z"
+          "observedAt": "2026-12-13T02:26:04Z"
         }
       ],
       "featured": false
@@ -233,7 +233,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "295 comments on Hacker News.",
+      "summary": "296 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -245,8 +245,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
           "points": 587,
-          "comments": 295,
-          "observedAt": "2026-12-12T20:45:20Z"
+          "comments": 296,
+          "observedAt": "2026-12-13T02:26:04Z"
         }
       ],
       "featured": false
@@ -288,7 +288,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "444 comments on Hacker News.",
+      "summary": "445 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -300,8 +300,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
           "points": 477,
-          "comments": 444,
-          "observedAt": "2026-12-12T22:18:08Z"
+          "comments": 445,
+          "observedAt": "2026-12-13T02:26:04Z"
         }
       ],
       "featured": false
