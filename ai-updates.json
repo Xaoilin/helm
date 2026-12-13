@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:53:18Z",
+  "updatedAt": "2026-12-13T07:19:52Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 719,
+          "points": 720,
           "comments": 202,
-          "observedAt": "2026-12-13T06:53:18Z"
+          "observedAt": "2026-12-13T07:19:52Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 507,
+          "points": 508,
           "comments": 233,
-          "observedAt": "2026-12-13T06:28:25Z"
+          "observedAt": "2026-12-13T07:19:52Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "973 comments on Hacker News.",
+      "summary": "971 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1723,
-          "comments": 973,
-          "observedAt": "2026-12-13T06:53:18Z"
+          "points": 1724,
+          "comments": 971,
+          "observedAt": "2026-12-13T07:19:52Z"
         }
       ],
       "featured": false
