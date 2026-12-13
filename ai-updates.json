@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T03:23:23Z",
+  "updatedAt": "2026-12-13T03:49:24Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 709,
+          "points": 710,
           "comments": 200,
-          "observedAt": "2026-12-13T03:23:23Z"
+          "observedAt": "2026-12-13T03:49:24Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 503,
+          "points": 504,
           "comments": 233,
-          "observedAt": "2026-12-13T03:23:23Z"
+          "observedAt": "2026-12-13T03:49:24Z"
         }
       ],
       "featured": false
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1718,
+          "points": 1719,
           "comments": 969,
-          "observedAt": "2026-12-13T03:23:23Z"
+          "observedAt": "2026-12-13T03:49:24Z"
         }
       ],
       "featured": false
@@ -132,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2078,
+          "points": 2080,
           "comments": 1005,
-          "observedAt": "2026-12-13T02:26:04Z"
+          "observedAt": "2026-12-13T03:49:24Z"
         }
       ],
       "featured": false
