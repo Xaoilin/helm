@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:45:52Z",
+  "updatedAt": "2026-12-13T11:17:20Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "204 comments on Hacker News.",
+      "summary": "205 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 731,
-          "comments": 204,
-          "observedAt": "2026-12-13T10:18:28Z"
+          "points": 732,
+          "comments": 205,
+          "observedAt": "2026-12-13T11:17:20Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "977 comments on Hacker News.",
+      "summary": "980 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1727,
-          "comments": 977,
-          "observedAt": "2026-12-13T10:45:52Z"
+          "points": 1729,
+          "comments": 980,
+          "observedAt": "2026-12-13T11:17:20Z"
         }
       ],
       "featured": false
