@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:17:58Z",
+  "updatedAt": "2026-12-13T15:45:46Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 743,
+          "points": 745,
           "comments": 206,
-          "observedAt": "2026-12-13T15:17:58Z"
+          "observedAt": "2026-12-13T15:45:46Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "a784a5303c5054c8a91f",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "236 comments on Hacker News.",
+      "summary": "239 comments on Hacker News.",
       "publishedAt": "2026-12-11T21:12:51Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 513,
-          "comments": 236,
-          "observedAt": "2026-12-13T12:48:19Z"
+          "points": 514,
+          "comments": 239,
+          "observedAt": "2026-12-13T15:45:46Z"
         }
       ],
       "featured": false
@@ -299,9 +299,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 480,
+          "points": 481,
           "comments": 448,
-          "observedAt": "2026-12-13T14:45:41Z"
+          "observedAt": "2026-12-13T15:45:46Z"
         }
       ],
       "featured": false
