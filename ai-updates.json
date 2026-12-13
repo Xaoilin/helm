@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:45:01Z",
+  "updatedAt": "2026-12-13T00:46:00Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 695,
+          "points": 699,
           "comments": 198,
-          "observedAt": "2026-12-12T23:45:01Z"
+          "observedAt": "2026-12-13T00:46:00Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "a784a5303c5054c8a91f",
       "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "225 comments on Hacker News.",
+      "summary": "228 comments on Hacker News.",
       "publishedAt": "2026-12-11T21:12:51Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 497,
-          "comments": 225,
-          "observedAt": "2026-12-12T23:45:01Z"
+          "points": 499,
+          "comments": 228,
+          "observedAt": "2026-12-13T00:46:00Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "965 comments on Hacker News.",
+      "summary": "967 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1712,
-          "comments": 965,
-          "observedAt": "2026-12-12T23:17:03Z"
+          "points": 1714,
+          "comments": 967,
+          "observedAt": "2026-12-13T00:46:00Z"
         }
       ],
       "featured": false
@@ -132,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2073,
+          "points": 2075,
           "comments": 1005,
-          "observedAt": "2026-12-12T23:45:01Z"
+          "observedAt": "2026-12-13T00:46:00Z"
         }
       ],
       "featured": false
