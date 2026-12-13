@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:19:13Z",
+  "updatedAt": "2026-12-13T21:17:43Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "211 comments on Hacker News.",
+      "summary": "212 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 756,
-          "comments": 211,
-          "observedAt": "2026-12-13T19:45:24Z"
+          "points": 757,
+          "comments": 212,
+          "observedAt": "2026-12-13T21:17:43Z"
         }
       ],
       "featured": false
@@ -278,9 +278,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 760,
+          "points": 761,
           "comments": 109,
-          "observedAt": "2026-12-13T18:46:31Z"
+          "observedAt": "2026-12-13T21:17:43Z"
         }
       ],
       "featured": false
