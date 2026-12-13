@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T14:18:27Z",
+  "updatedAt": "2026-12-13T14:45:41Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,19 +10,6 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "8914fd3ef0b5b92c8744",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
-      "publishedAt": "2026-12-02T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
       },
       "discussions": [],
       "featured": false
@@ -41,11 +28,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 739,
+          "points": 742,
           "comments": 205,
-          "observedAt": "2026-12-13T14:18:27Z"
+          "observedAt": "2026-12-13T14:45:41Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "8914fd3ef0b5b92c8744",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "985 comments on Hacker News.",
+      "summary": "986 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1734,
-          "comments": 985,
-          "observedAt": "2026-12-13T14:18:27Z"
+          "points": 1735,
+          "comments": 986,
+          "observedAt": "2026-12-13T14:45:41Z"
         }
       ],
       "featured": false
@@ -120,7 +120,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,008 comments on Hacker News.",
+      "summary": "1,009 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -133,8 +133,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2087,
-          "comments": 1008,
-          "observedAt": "2026-12-13T13:45:09Z"
+          "comments": 1009,
+          "observedAt": "2026-12-13T14:45:41Z"
         }
       ],
       "featured": false
@@ -299,9 +299,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 479,
+          "points": 480,
           "comments": 448,
-          "observedAt": "2026-12-13T09:19:47Z"
+          "observedAt": "2026-12-13T14:45:41Z"
         }
       ],
       "featured": false
