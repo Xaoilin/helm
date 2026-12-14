@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:21:15Z",
+  "updatedAt": "2026-12-14T15:46:00Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "358 comments on Hacker News.",
+      "summary": "418 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 730,
-          "comments": 358,
-          "observedAt": "2026-12-14T15:21:15Z"
+          "points": 830,
+          "comments": 418,
+          "observedAt": "2026-12-14T15:46:00Z"
         }
       ],
       "featured": false
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 778,
+          "points": 779,
           "comments": 217,
-          "observedAt": "2026-12-14T15:21:15Z"
+          "observedAt": "2026-12-14T15:46:00Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1766,
+          "points": 1767,
           "comments": 1001,
-          "observedAt": "2026-12-14T15:21:15Z"
+          "observedAt": "2026-12-14T15:46:00Z"
         }
       ],
       "featured": false
@@ -141,7 +141,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,015 comments on Hacker News.",
+      "summary": "1,017 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -154,8 +154,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2097,
-          "comments": 1015,
-          "observedAt": "2026-12-14T15:21:15Z"
+          "comments": 1017,
+          "observedAt": "2026-12-14T15:46:00Z"
         }
       ],
       "featured": false
