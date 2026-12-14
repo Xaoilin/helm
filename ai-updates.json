@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:40:40Z",
+  "updatedAt": "2026-12-14T07:09:57Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "216 comments on Hacker News.",
+      "summary": "217 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 771,
-          "comments": 216,
-          "observedAt": "2026-12-14T06:40:40Z"
+          "points": 772,
+          "comments": 217,
+          "observedAt": "2026-12-14T07:09:57Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "998 comments on Hacker News.",
+      "summary": "1,000 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1749,
-          "comments": 998,
-          "observedAt": "2026-12-14T06:40:40Z"
+          "points": 1750,
+          "comments": 1000,
+          "observedAt": "2026-12-14T07:09:57Z"
         }
       ],
       "featured": false
@@ -132,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2093,
+          "points": 2094,
           "comments": 1012,
-          "observedAt": "2026-12-14T00:46:10Z"
+          "observedAt": "2026-12-14T07:09:57Z"
         }
       ],
       "featured": false
@@ -244,9 +244,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
-          "points": 587,
+          "points": 588,
           "comments": 298,
-          "observedAt": "2026-12-14T01:27:02Z"
+          "observedAt": "2026-12-14T07:09:57Z"
         }
       ],
       "featured": false
@@ -278,9 +278,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 764,
+          "points": 765,
           "comments": 109,
-          "observedAt": "2026-12-14T06:40:40Z"
+          "observedAt": "2026-12-14T07:09:57Z"
         }
       ],
       "featured": false
