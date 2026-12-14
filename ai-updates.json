@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:46:10Z",
+  "updatedAt": "2026-12-14T01:27:02Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "212 comments on Hacker News.",
+      "summary": "213 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -29,8 +29,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
           "points": 766,
-          "comments": 212,
-          "observedAt": "2026-12-14T00:46:10Z"
+          "comments": 213,
+          "observedAt": "2026-12-14T01:27:02Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "994 comments on Hacker News.",
+      "summary": "995 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1743,
-          "comments": 994,
-          "observedAt": "2026-12-14T00:46:10Z"
+          "points": 1744,
+          "comments": 995,
+          "observedAt": "2026-12-14T01:27:02Z"
         }
       ],
       "featured": false
@@ -233,7 +233,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "297 comments on Hacker News.",
+      "summary": "298 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -245,8 +245,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
           "points": 587,
-          "comments": 297,
-          "observedAt": "2026-12-13T08:23:30Z"
+          "comments": 298,
+          "observedAt": "2026-12-14T01:27:02Z"
         }
       ],
       "featured": false
