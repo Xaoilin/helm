@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:47:39Z",
+  "updatedAt": "2026-12-14T15:21:15Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "297 comments on Hacker News.",
+      "summary": "358 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 610,
-          "comments": 297,
-          "observedAt": "2026-12-14T14:47:39Z"
+          "points": 730,
+          "comments": 358,
+          "observedAt": "2026-12-14T15:21:15Z"
         }
       ],
       "featured": false
@@ -49,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 777,
+          "points": 778,
           "comments": 217,
-          "observedAt": "2026-12-14T12:28:07Z"
+          "observedAt": "2026-12-14T15:21:15Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "1,000 comments on Hacker News.",
+      "summary": "1,001 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1765,
-          "comments": 1000,
-          "observedAt": "2026-12-14T14:47:39Z"
+          "points": 1766,
+          "comments": 1001,
+          "observedAt": "2026-12-14T15:21:15Z"
         }
       ],
       "featured": false
@@ -141,7 +141,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,014 comments on Hacker News.",
+      "summary": "1,015 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -154,8 +154,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2097,
-          "comments": 1014,
-          "observedAt": "2026-12-14T14:22:52Z"
+          "comments": 1015,
+          "observedAt": "2026-12-14T15:21:15Z"
         }
       ],
       "featured": false
