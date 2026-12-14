@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:18:23Z",
+  "updatedAt": "2026-12-14T21:45:36Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "709 comments on Hacker News.",
+      "summary": "721 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1621,
-          "comments": 709,
-          "observedAt": "2026-12-14T21:18:23Z"
+          "points": 1662,
+          "comments": 721,
+          "observedAt": "2026-12-14T21:45:36Z"
         }
       ],
       "featured": false
