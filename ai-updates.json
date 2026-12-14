@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:46:00Z",
+  "updatedAt": "2026-12-14T16:21:16Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "418 comments on Hacker News.",
+      "summary": "476 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 830,
-          "comments": 418,
-          "observedAt": "2026-12-14T15:46:00Z"
+          "points": 941,
+          "comments": 476,
+          "observedAt": "2026-12-14T16:21:16Z"
         }
       ],
       "featured": false
@@ -309,7 +309,7 @@
     {
       "id": "e1f9a5d791bf50826128",
       "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "453 comments on Hacker News.",
+      "summary": "454 comments on Hacker News.",
       "publishedAt": "2026-12-10T11:40:19Z",
       "category": "models",
       "source": {
@@ -321,8 +321,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50836838",
           "points": 482,
-          "comments": 453,
-          "observedAt": "2026-12-14T12:28:07Z"
+          "comments": 454,
+          "observedAt": "2026-12-14T16:21:16Z"
         }
       ],
       "featured": false
