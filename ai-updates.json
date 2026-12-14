@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:45:36Z",
+  "updatedAt": "2026-12-14T22:18:40Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "721 comments on Hacker News.",
+      "summary": "745 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1662,
-          "comments": 721,
-          "observedAt": "2026-12-14T21:45:36Z"
+          "points": 1696,
+          "comments": 745,
+          "observedAt": "2026-12-14T22:18:40Z"
         }
       ],
       "featured": false
@@ -114,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 780,
+          "points": 781,
           "comments": 218,
-          "observedAt": "2026-12-14T20:19:11Z"
+          "observedAt": "2026-12-14T22:18:40Z"
         }
       ],
       "featured": false
@@ -171,7 +171,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "1,006 comments on Hacker News.",
+      "summary": "1,007 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -184,8 +184,8 @@
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
           "points": 1769,
-          "comments": 1006,
-          "observedAt": "2026-12-14T21:18:23Z"
+          "comments": 1007,
+          "observedAt": "2026-12-14T22:18:40Z"
         }
       ],
       "featured": false
@@ -317,6 +317,19 @@
       "featured": false
     },
     {
+      "id": "227cc7531f91ba329ec0",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-14T21:49:44Z",
+      "category": "research",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
       "summary": "299 comments on Hacker News.",
@@ -442,27 +455,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "4b9f1658a18c9b77efce",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "summary": "159 comments on Hacker News.",
-      "publishedAt": "2026-12-09T18:24:12Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50826435",
-          "points": 463,
-          "comments": 159,
-          "observedAt": "2026-12-13T13:17:51Z"
-        }
-      ],
       "featured": false
     }
   ]
