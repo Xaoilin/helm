@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:28:07Z",
+  "updatedAt": "2026-12-14T12:52:02Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "998 comments on Hacker News.",
+      "summary": "999 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -111,8 +111,8 @@
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
           "points": 1760,
-          "comments": 998,
-          "observedAt": "2026-12-14T11:45:22Z"
+          "comments": 999,
+          "observedAt": "2026-12-14T12:52:02Z"
         }
       ],
       "featured": false
@@ -132,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2096,
+          "points": 2097,
           "comments": 1013,
-          "observedAt": "2026-12-14T11:20:44Z"
+          "observedAt": "2026-12-14T12:52:02Z"
         }
       ],
       "featured": false
