@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T03:25:39Z",
+  "updatedAt": "2026-12-14T03:51:14Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -98,7 +98,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "995 comments on Hacker News.",
+      "summary": "997 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -111,8 +111,8 @@
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
           "points": 1745,
-          "comments": 995,
-          "observedAt": "2026-12-14T01:52:01Z"
+          "comments": 997,
+          "observedAt": "2026-12-14T03:51:14Z"
         }
       ],
       "featured": false
