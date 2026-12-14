@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:45:16Z",
+  "updatedAt": "2026-12-14T00:46:10Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 765,
+          "points": 766,
           "comments": 212,
-          "observedAt": "2026-12-13T23:45:16Z"
+          "observedAt": "2026-12-14T00:46:10Z"
         }
       ],
       "featured": false
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 520,
+          "points": 521,
           "comments": 242,
-          "observedAt": "2026-12-13T19:45:24Z"
+          "observedAt": "2026-12-14T00:46:10Z"
         }
       ],
       "featured": false
@@ -110,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1742,
+          "points": 1743,
           "comments": 994,
-          "observedAt": "2026-12-13T23:45:16Z"
+          "observedAt": "2026-12-14T00:46:10Z"
         }
       ],
       "featured": false
@@ -120,7 +120,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,010 comments on Hacker News.",
+      "summary": "1,012 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -133,8 +133,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2093,
-          "comments": 1010,
-          "observedAt": "2026-12-13T22:45:41Z"
+          "comments": 1012,
+          "observedAt": "2026-12-14T00:46:10Z"
         }
       ],
       "featured": false
