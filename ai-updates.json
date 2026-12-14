@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:45:09Z",
+  "updatedAt": "2026-12-14T21:18:23Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "693 comments on Hacker News.",
+      "summary": "709 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1568,
-          "comments": 693,
-          "observedAt": "2026-12-14T20:45:09Z"
+          "points": 1621,
+          "comments": 709,
+          "observedAt": "2026-12-14T21:18:23Z"
         }
       ],
       "featured": false
@@ -171,7 +171,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "1,005 comments on Hacker News.",
+      "summary": "1,006 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -184,8 +184,8 @@
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
           "points": 1769,
-          "comments": 1005,
-          "observedAt": "2026-12-14T19:45:30Z"
+          "comments": 1006,
+          "observedAt": "2026-12-14T21:18:23Z"
         }
       ],
       "featured": false
