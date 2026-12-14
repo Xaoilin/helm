@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T16:45:22Z",
+  "updatedAt": "2026-12-14T17:18:37Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -15,9 +15,35 @@
       "featured": false
     },
     {
+      "id": "85466cb5fb9f1a028b48",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "summary": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+      "publishedAt": "2026-12-14T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "016b890a6914cff8a663",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "summary": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "publishedAt": "2026-12-14T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "499 comments on Hacker News.",
+      "summary": "543 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -28,11 +54,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1041,
-          "comments": 499,
-          "observedAt": "2026-12-14T16:45:22Z"
+          "points": 1166,
+          "comments": 543,
+          "observedAt": "2026-12-14T17:18:37Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "f6243db8f5221e9ff7d0",
+      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "summary": "🚀 DeepSeek-V4.1-Flash-1214 is here!",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "DeepSeek",
+        "url": "https://api-docs.deepseek.com/news/news261214/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -106,7 +145,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "1,001 comments on Hacker News.",
+      "summary": "1,002 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -118,9 +157,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1767,
-          "comments": 1001,
-          "observedAt": "2026-12-14T15:46:00Z"
+          "points": 1769,
+          "comments": 1002,
+          "observedAt": "2026-12-14T17:18:37Z"
         }
       ],
       "featured": false
@@ -153,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2097,
+          "points": 2098,
           "comments": 1017,
-          "observedAt": "2026-12-14T15:46:00Z"
+          "observedAt": "2026-12-14T17:18:37Z"
         }
       ],
       "featured": false
@@ -299,9 +338,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 765,
+          "points": 766,
           "comments": 109,
-          "observedAt": "2026-12-14T07:09:57Z"
+          "observedAt": "2026-12-14T17:18:37Z"
         }
       ],
       "featured": false
@@ -432,45 +471,6 @@
           "observedAt": "2026-12-13T11:45:43Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "bdbfa7e50b7412cf32b6",
-      "title": "Claude Platform: Self hosted workload authorization grants",
-      "summary": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-workload-authorization-grants"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "43a42dc5a242a8bd3539",
-      "title": "Claude Platform: Self hosted pause an agent",
-      "summary": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "bf8106ae5dfec154c238",
-      "title": "Claude Platform: Security posture out of beta",
-      "summary": "Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#security-posture-out-of-beta"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
