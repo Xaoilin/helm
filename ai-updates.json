@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:45:18Z",
+  "updatedAt": "2026-12-14T18:21:22Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "574 comments on Hacker News.",
+      "summary": "606 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1245,
-          "comments": 574,
-          "observedAt": "2026-12-14T17:45:18Z"
+          "points": 1332,
+          "comments": 606,
+          "observedAt": "2026-12-14T18:21:22Z"
         }
       ],
       "featured": false
@@ -77,7 +77,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "217 comments on Hacker News.",
+      "summary": "218 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -89,8 +89,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
           "points": 779,
-          "comments": 217,
-          "observedAt": "2026-12-14T15:46:00Z"
+          "comments": 218,
+          "observedAt": "2026-12-14T18:21:22Z"
         }
       ],
       "featured": false
@@ -145,7 +145,7 @@
     {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
-      "summary": "1,002 comments on Hacker News.",
+      "summary": "1,003 comments on Hacker News.",
       "publishedAt": "2026-12-11T18:57:48Z",
       "category": "models",
       "source": {
@@ -158,8 +158,8 @@
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
           "points": 1769,
-          "comments": 1002,
-          "observedAt": "2026-12-14T17:18:37Z"
+          "comments": 1003,
+          "observedAt": "2026-12-14T18:21:22Z"
         }
       ],
       "featured": false
@@ -180,7 +180,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,017 comments on Hacker News.",
+      "summary": "1,018 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -193,8 +193,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2098,
-          "comments": 1017,
-          "observedAt": "2026-12-14T17:18:37Z"
+          "comments": 1018,
+          "observedAt": "2026-12-14T18:21:22Z"
         }
       ],
       "featured": false
