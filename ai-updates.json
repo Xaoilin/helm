@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:22:14Z",
+  "updatedAt": "2026-12-14T14:22:52Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -12,6 +12,27 @@
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "f7e4c71be154cc589de0",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "238 comments on Hacker News.",
+      "publishedAt": "2026-12-14T12:40:17Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50889013",
+          "points": 504,
+          "comments": 238,
+          "observedAt": "2026-12-14T14:22:52Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -97,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1760,
+          "points": 1764,
           "comments": 999,
-          "observedAt": "2026-12-14T12:52:02Z"
+          "observedAt": "2026-12-14T14:22:52Z"
         }
       ],
       "featured": false
@@ -120,7 +141,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,013 comments on Hacker News.",
+      "summary": "1,014 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -133,8 +154,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2097,
-          "comments": 1013,
-          "observedAt": "2026-12-14T12:52:02Z"
+          "comments": 1014,
+          "observedAt": "2026-12-14T14:22:52Z"
         }
       ],
       "featured": false
@@ -448,19 +469,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#security-posture-out-of-beta"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "e8f24eb6ff04200637ef",
-      "title": "Claude Platform: Opentelemetry destination api key limits",
-      "summary": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable…",
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-destination-api-key-limits"
       },
       "discussions": [],
       "featured": false
