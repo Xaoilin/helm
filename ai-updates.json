@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:45:30Z",
+  "updatedAt": "2026-12-14T20:19:11Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,6 +10,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "8d0fc907d526eb35d71b",
+      "title": "Claude Code v2.1.347",
+      "summary": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps…",
+      "publishedAt": "2026-12-14T19:55:28Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
       },
       "discussions": [],
       "featured": false
@@ -43,7 +56,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "662 comments on Hacker News.",
+      "summary": "681 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -54,11 +67,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1480,
-          "comments": 662,
-          "observedAt": "2026-12-14T19:45:30Z"
+          "points": 1530,
+          "comments": 681,
+          "observedAt": "2026-12-14T20:19:11Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "f4c1801c41f8d16625bf",
+      "title": "Claude Platform: Plugins api out of beta",
+      "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include…",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -88,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 779,
+          "points": 780,
           "comments": 218,
-          "observedAt": "2026-12-14T18:21:22Z"
+          "observedAt": "2026-12-14T20:19:11Z"
         }
       ],
       "featured": false
@@ -192,9 +218,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2098,
+          "points": 2099,
           "comments": 1019,
-          "observedAt": "2026-12-14T18:48:38Z"
+          "observedAt": "2026-12-14T20:19:11Z"
         }
       ],
       "featured": false
@@ -435,40 +461,6 @@
           "points": 463,
           "comments": 159,
           "observedAt": "2026-12-13T13:17:51Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "e0742ed766802478c950",
-      "title": "7 ways to take the stress out of wedding planning with Gemini",
-      "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating…",
-      "publishedAt": "2026-12-09T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "b5c656f20056f3c178e8",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "212 comments on Hacker News.",
-      "publishedAt": "2026-12-09T14:59:58Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://weightspacelabs.ai/theta/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50823377",
-          "points": 605,
-          "comments": 212,
-          "observedAt": "2026-12-14T17:45:18Z"
         }
       ],
       "featured": false
