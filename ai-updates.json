@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-14T23:18:36Z",
+  "updatedAt": "2026-12-14T23:45:32Z",
   "stories": [
+    {
+      "id": "f61fdaa32f6c0add8147",
+      "title": "Codex CLI Release: 0.177.4",
+      "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-479869332"
+      },
+      "discussions": [],
+      "featured": true
+    },
+    {
+      "id": "8388d7d4a95dee004ea6",
+      "title": "Codex CLI Release: 0.177.3",
+      "summary": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)…",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-478976751"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "0b5607abe24c58801ac7",
+      "title": "Codex CLI Release: 0.177.1",
+      "summary": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-477730322"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "647b81430ccf48c82d8f",
+      "title": "Codex CLI Release: 0.176.1",
+      "summary": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-477686533"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "07457e8f76c0ad4f23ad",
+      "title": "Codex CLI Release: 0.177.0",
+      "summary": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589) Switch between conversations, side chats, and…",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-477503919"
+      },
+      "discussions": [],
+      "featured": false
+    },
     {
       "id": "6d1c9701f922fad143d0",
       "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
@@ -25,6 +90,27 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "300e45c3aa4c8ab1fa28",
+      "title": "Gemini Agent",
+      "summary": "192 comments on Hacker News.",
+      "publishedAt": "2026-12-14T17:12:31Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://gemini.google/overview/agent/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50893169",
+          "points": 362,
+          "comments": 192,
+          "observedAt": "2026-12-14T23:45:32Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -56,7 +142,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "765 comments on Hacker News.",
+      "summary": "772 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -67,9 +153,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1766,
-          "comments": 765,
-          "observedAt": "2026-12-14T23:18:36Z"
+          "points": 1788,
+          "comments": 772,
+          "observedAt": "2026-12-14T23:45:32Z"
         }
       ],
       "featured": false
@@ -119,19 +205,6 @@
           "observedAt": "2026-12-14T22:18:40Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "f61fdaa32f6c0add8147",
-      "title": "Codex CLI Release: 0.177.4",
-      "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-479869332"
-      },
-      "discussions": [],
       "featured": false
     },
     {
@@ -247,58 +320,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "8388d7d4a95dee004ea6",
-      "title": "Codex CLI Release: 0.177.3",
-      "summary": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)…",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-478976751"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "0b5607abe24c58801ac7",
-      "title": "Codex CLI Release: 0.177.1",
-      "summary": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-477730322"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "647b81430ccf48c82d8f",
-      "title": "Codex CLI Release: 0.176.1",
-      "summary": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-477686533"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "07457e8f76c0ad4f23ad",
-      "title": "Codex CLI Release: 0.177.0",
-      "summary": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589) Switch between conversations, side chats, and…",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-477503919"
       },
       "discussions": [],
       "featured": false
@@ -440,19 +461,6 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "4c4af2f7b88d62ce61c9",
-      "title": "Claude Code v2.1.341",
-      "summary": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed…",
-      "publishedAt": "2026-12-09T20:25:55Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
       },
       "discussions": [],
       "featured": false
