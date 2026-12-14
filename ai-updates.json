@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:52:39Z",
+  "updatedAt": "2026-12-14T08:27:29Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -132,9 +132,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2094,
+          "points": 2095,
           "comments": 1012,
-          "observedAt": "2026-12-14T07:09:57Z"
+          "observedAt": "2026-12-14T08:27:29Z"
         }
       ],
       "featured": false
@@ -233,7 +233,7 @@
     {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
-      "summary": "298 comments on Hacker News.",
+      "summary": "299 comments on Hacker News.",
       "publishedAt": "2026-12-10T17:17:34Z",
       "category": "models",
       "source": {
@@ -245,8 +245,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50841026",
           "points": 588,
-          "comments": 298,
-          "observedAt": "2026-12-14T07:09:57Z"
+          "comments": 299,
+          "observedAt": "2026-12-14T08:27:29Z"
         }
       ],
       "featured": false
