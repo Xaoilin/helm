@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:52:02Z",
+  "updatedAt": "2026-12-14T13:22:14Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -83,19 +83,6 @@
       "featured": false
     },
     {
-      "id": "8914fd3ef0b5b92c8744",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
-      "publishedAt": "2026-12-02T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "c530ccf1893932c2fbed",
       "title": "GPT-6.3 Astra",
       "summary": "999 comments on Hacker News.",
@@ -115,6 +102,19 @@
           "observedAt": "2026-12-14T12:52:02Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "8914fd3ef0b5b92c8744",
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
