@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:45:43Z",
+  "updatedAt": "2026-12-15T20:19:46Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,6 +10,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "41881323f9c1307816ee",
+      "title": "Claude Code v2.1.348",
+      "summary": "Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each…",
+      "publishedAt": "2026-12-15T20:07:02Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
       },
       "discussions": [],
       "featured": false
@@ -30,7 +43,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "409 comments on Hacker News.",
+      "summary": "412 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -41,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 879,
-          "comments": 409,
-          "observedAt": "2026-12-15T19:45:43Z"
+          "points": 882,
+          "comments": 412,
+          "observedAt": "2026-12-15T20:19:46Z"
         }
       ],
       "featured": false
@@ -101,9 +114,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 613,
+          "points": 614,
           "comments": 303,
-          "observedAt": "2026-12-15T19:16:44Z"
+          "observedAt": "2026-12-15T20:19:46Z"
         }
       ],
       "featured": false
@@ -148,9 +161,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2307,
+          "points": 2309,
           "comments": 984,
-          "observedAt": "2026-12-15T19:45:43Z"
+          "observedAt": "2026-12-15T20:19:46Z"
         }
       ],
       "featured": false
@@ -440,34 +453,6 @@
           "points": 354,
           "comments": 28,
           "observedAt": "2026-12-15T17:17:55Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "e1f9a5d791bf50826128",
-      "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-      "summary": "10 comments on Hacker News.",
-      "publishedAt": "2026-12-10T19:11:45Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50842707",
-          "points": 350,
-          "comments": 10,
-          "observedAt": "2026-12-15T19:45:43Z"
-        },
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 483,
-          "comments": 455,
-          "observedAt": "2026-12-15T19:45:43Z"
         }
       ],
       "featured": false
