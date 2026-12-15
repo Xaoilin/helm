@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T22:19:07Z",
+  "updatedAt": "2026-12-15T22:45:13Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -56,7 +56,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "418 comments on Hacker News.",
+      "summary": "419 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -67,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 892,
-          "comments": 418,
-          "observedAt": "2026-12-15T22:19:07Z"
+          "points": 894,
+          "comments": 419,
+          "observedAt": "2026-12-15T22:45:13Z"
         }
       ],
       "featured": false
@@ -140,6 +140,19 @@
       "featured": false
     },
     {
+      "id": "a0f5a64928d23050bb0f",
+      "title": "Codex CLI Release: 0.178.0",
+      "summary": "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to…",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-483942721"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "8d0fc907d526eb35d71b",
       "title": "Claude Code v2.1.347",
       "summary": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps…",
@@ -155,7 +168,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "307 comments on Hacker News.",
+      "summary": "308 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -166,9 +179,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 617,
-          "comments": 307,
-          "observedAt": "2026-12-15T21:45:47Z"
+          "points": 619,
+          "comments": 308,
+          "observedAt": "2026-12-15T22:45:13Z"
         }
       ],
       "featured": false
@@ -213,9 +226,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2316,
+          "points": 2320,
           "comments": 991,
-          "observedAt": "2026-12-15T22:19:07Z"
+          "observedAt": "2026-12-15T22:45:13Z"
         }
       ],
       "featured": false
@@ -432,19 +445,6 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#github-release-477730322"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "647b81430ccf48c82d8f",
-      "title": "Codex CLI Release: 0.176.1",
-      "summary": "Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-477686533"
       },
       "discussions": [],
       "featured": false
