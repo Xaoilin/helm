@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T03:23:33Z",
+  "updatedAt": "2026-12-15T03:49:31Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "217 comments on Hacker News.",
+      "summary": "225 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 445,
-          "comments": 217,
-          "observedAt": "2026-12-15T03:23:33Z"
+          "points": 452,
+          "comments": 225,
+          "observedAt": "2026-12-15T03:49:31Z"
         }
       ],
       "featured": false
@@ -77,7 +77,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "832 comments on Hacker News.",
+      "summary": "838 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1939,
-          "comments": 832,
-          "observedAt": "2026-12-15T03:23:33Z"
+          "points": 1955,
+          "comments": 838,
+          "observedAt": "2026-12-15T03:49:31Z"
         }
       ],
       "featured": false
@@ -214,7 +214,7 @@
     {
       "id": "0e6525780b25591f40c5",
       "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,021 comments on Hacker News.",
+      "summary": "1,023 comments on Hacker News.",
       "publishedAt": "2026-12-11T12:28:05Z",
       "category": "research",
       "source": {
@@ -227,8 +227,8 @@
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
           "points": 2099,
-          "comments": 1021,
-          "observedAt": "2026-12-15T02:49:29Z"
+          "comments": 1023,
+          "observedAt": "2026-12-15T03:49:31Z"
         }
       ],
       "featured": false
