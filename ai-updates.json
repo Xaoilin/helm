@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:25:46Z",
+  "updatedAt": "2026-12-15T08:49:31Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "231 comments on Hacker News.",
+      "summary": "246 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 543,
-          "comments": 231,
-          "observedAt": "2026-12-15T08:25:46Z"
+          "points": 564,
+          "comments": 246,
+          "observedAt": "2026-12-15T08:49:31Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "254 comments on Hacker News.",
+      "summary": "258 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 515,
-          "comments": 254,
-          "observedAt": "2026-12-15T08:25:46Z"
+          "points": 520,
+          "comments": 258,
+          "observedAt": "2026-12-15T08:49:31Z"
         }
       ],
       "featured": false
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2109,
+          "points": 2126,
           "comments": 892,
-          "observedAt": "2026-12-15T08:25:46Z"
+          "observedAt": "2026-12-15T08:49:31Z"
         }
       ],
       "featured": false
