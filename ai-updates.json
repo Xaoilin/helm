@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:45:47Z",
+  "updatedAt": "2026-12-15T22:19:07Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,6 +10,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "c876e3b0ceac1fe4b518",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "publishedAt": "2026-12-15T21:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
       },
       "discussions": [],
       "featured": false
@@ -43,7 +56,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "416 comments on Hacker News.",
+      "summary": "418 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -54,9 +67,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 889,
-          "comments": 416,
-          "observedAt": "2026-12-15T21:45:47Z"
+          "points": 892,
+          "comments": 418,
+          "observedAt": "2026-12-15T22:19:07Z"
         }
       ],
       "featured": false
@@ -189,7 +202,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "987 comments on Hacker News.",
+      "summary": "991 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -200,9 +213,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2313,
-          "comments": 987,
-          "observedAt": "2026-12-15T21:45:47Z"
+          "points": 2316,
+          "comments": 991,
+          "observedAt": "2026-12-15T22:19:07Z"
         }
       ],
       "featured": false
@@ -432,19 +445,6 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#github-release-477686533"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "07457e8f76c0ad4f23ad",
-      "title": "Codex CLI Release: 0.177.0",
-      "summary": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589) Switch between conversations, side chats, and…",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-477503919"
       },
       "discussions": [],
       "featured": false
