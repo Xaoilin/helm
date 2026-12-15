@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:49:46Z",
+  "updatedAt": "2026-12-15T19:16:44Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "405 comments on Hacker News.",
+      "summary": "408 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -41,11 +41,37 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 868,
-          "comments": 405,
-          "observedAt": "2026-12-15T18:49:46Z"
+          "points": 875,
+          "comments": 408,
+          "observedAt": "2026-12-15T19:16:44Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "17c9de3c756071941451",
+      "title": "Claude Platform: Terraform provider object arguments",
+      "summary": "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform…",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider-object-arguments"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "562a91b365408d1d46e2",
+      "title": "Claude Platform: Managed agents limited sandbox api calls",
+      "summary": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls…",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -75,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 612,
+          "points": 613,
           "comments": 303,
-          "observedAt": "2026-12-15T18:49:46Z"
+          "observedAt": "2026-12-15T19:16:44Z"
         }
       ],
       "featured": false
@@ -111,7 +137,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "980 comments on Hacker News.",
+      "summary": "981 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -122,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2305,
-          "comments": 980,
-          "observedAt": "2026-12-15T18:49:46Z"
+          "points": 2306,
+          "comments": 981,
+          "observedAt": "2026-12-15T19:16:44Z"
         }
       ],
       "featured": false
@@ -273,9 +299,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2102,
+          "points": 2103,
           "comments": 1023,
-          "observedAt": "2026-12-15T17:45:19Z"
+          "observedAt": "2026-12-15T19:16:44Z"
         }
       ],
       "featured": false
@@ -435,40 +461,6 @@
           "points": 589,
           "comments": 300,
           "observedAt": "2026-12-15T02:25:49Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "c003f20a5c0256ef1f9d",
-      "title": "Hand off more to-dos with new connected apps in Gemini.",
-      "summary": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done.…",
-      "publishedAt": "2026-12-10T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "5085980f99ddc5d7ba29",
-      "title": "Qwen-SVG",
-      "summary": "109 comments on Hacker News.",
-      "publishedAt": "2026-12-10T12:50:21Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://github.com/QwenLM/Qwen-SVG"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50837516",
-          "points": 767,
-          "comments": 109,
-          "observedAt": "2026-12-15T16:47:24Z"
         }
       ],
       "featured": false
