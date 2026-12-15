@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:42:48Z",
+  "updatedAt": "2026-12-15T01:23:48Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "204 comments on Hacker News.",
+      "summary": "206 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 384,
-          "comments": 204,
-          "observedAt": "2026-12-15T00:42:48Z"
+          "points": 403,
+          "comments": 206,
+          "observedAt": "2026-12-15T01:23:48Z"
         }
       ],
       "featured": false
@@ -77,7 +77,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "795 comments on Hacker News.",
+      "summary": "807 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -88,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1838,
-          "comments": 795,
-          "observedAt": "2026-12-15T00:42:48Z"
+          "points": 1873,
+          "comments": 807,
+          "observedAt": "2026-12-15T01:23:48Z"
         }
       ],
       "featured": false
