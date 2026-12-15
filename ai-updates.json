@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:47:24Z",
+  "updatedAt": "2026-12-15T17:17:55Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "382 comments on Hacker News.",
+      "summary": "394 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 817,
-          "comments": 382,
-          "observedAt": "2026-12-15T16:47:24Z"
+          "points": 831,
+          "comments": 394,
+          "observedAt": "2026-12-15T17:17:55Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "299 comments on Hacker News.",
+      "summary": "301 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 602,
-          "comments": 299,
-          "observedAt": "2026-12-15T16:47:24Z"
+          "points": 606,
+          "comments": 301,
+          "observedAt": "2026-12-15T17:17:55Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "971 comments on Hacker News.",
+      "summary": "972 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2292,
-          "comments": 971,
-          "observedAt": "2026-12-15T16:47:24Z"
+          "points": 2296,
+          "comments": 972,
+          "observedAt": "2026-12-15T17:17:55Z"
         }
       ],
       "featured": false
@@ -372,6 +372,27 @@
       "featured": false
     },
     {
+      "id": "8ebb679cf8c9a0df852a",
+      "title": "Grafana introduces open-weight models for Observability",
+      "summary": "28 comments on Hacker News.",
+      "publishedAt": "2026-12-10T19:37:37Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50843120",
+          "points": 354,
+          "comments": 28,
+          "observedAt": "2026-12-15T17:17:55Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "3ac70b86c0c6f1084b9f",
       "title": "Gemini Transcribe 1",
       "summary": "300 comments on Hacker News.",
@@ -456,19 +477,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-project"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "ccf4fccbb8adff2dba11",
-      "title": "Claude Platform: Opentelemetry message batch spans",
-      "summary": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many…",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans"
       },
       "discussions": [],
       "featured": false
