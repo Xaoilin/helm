@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:20:40Z",
+  "updatedAt": "2026-12-15T10:46:00Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "281 comments on Hacker News.",
+      "summary": "288 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 620,
-          "comments": 281,
-          "observedAt": "2026-12-15T10:20:40Z"
+          "points": 638,
+          "comments": 288,
+          "observedAt": "2026-12-15T10:46:00Z"
         }
       ],
       "featured": false
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 538,
+          "points": 543,
           "comments": 261,
-          "observedAt": "2026-12-15T10:20:40Z"
+          "observedAt": "2026-12-15T10:46:00Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "907 comments on Hacker News.",
+      "summary": "913 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2166,
-          "comments": 907,
-          "observedAt": "2026-12-15T10:20:40Z"
+          "points": 2183,
+          "comments": 913,
+          "observedAt": "2026-12-15T10:46:00Z"
         }
       ],
       "featured": false
