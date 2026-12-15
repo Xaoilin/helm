@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:45:19Z",
+  "updatedAt": "2026-12-15T18:23:48Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -15,14 +15,14 @@
       "featured": false
     },
     {
-      "id": "a97f5886210b87424268",
+      "id": "c6f69cb6981c8bfd8f35",
       "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "publishedAt": "2026-12-15T17:30:00Z",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-15T17:53:30Z",
       "category": "models",
       "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
       },
       "discussions": [],
       "featured": false
@@ -30,7 +30,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "399 comments on Hacker News.",
+      "summary": "402 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 844,
-          "comments": 399,
-          "observedAt": "2026-12-15T17:45:19Z"
+          "points": 858,
+          "comments": 402,
+          "observedAt": "2026-12-15T18:23:48Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "302 comments on Hacker News.",
+      "summary": "304 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 608,
-          "comments": 302,
-          "observedAt": "2026-12-15T17:45:19Z"
+          "points": 610,
+          "comments": 304,
+          "observedAt": "2026-12-15T18:23:48Z"
         }
       ],
       "featured": false
@@ -111,7 +111,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "973 comments on Hacker News.",
+      "summary": "977 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -122,9 +122,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2301,
-          "comments": 973,
-          "observedAt": "2026-12-15T17:45:19Z"
+          "points": 2302,
+          "comments": 977,
+          "observedAt": "2026-12-15T18:23:48Z"
         }
       ],
       "featured": false
@@ -243,6 +243,19 @@
           "observedAt": "2026-12-15T16:22:15Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "470c3da240f30e89a189",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "Details in the Hugging Face release notes.",
+      "publishedAt": "2026-12-15T18:00:53Z",
+      "category": "research",
+      "source": {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -456,27 +469,6 @@
           "points": 767,
           "comments": 109,
           "observedAt": "2026-12-15T16:47:24Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "e1f9a5d791bf50826128",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "summary": "455 comments on Hacker News.",
-      "publishedAt": "2026-12-10T11:40:19Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50836838",
-          "points": 483,
-          "comments": 455,
-          "observedAt": "2026-12-15T14:46:43Z"
         }
       ],
       "featured": false
