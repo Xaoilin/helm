@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:23:48Z",
+  "updatedAt": "2026-12-15T18:49:46Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "402 comments on Hacker News.",
+      "summary": "405 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 858,
-          "comments": 402,
-          "observedAt": "2026-12-15T18:23:48Z"
+          "points": 868,
+          "comments": 405,
+          "observedAt": "2026-12-15T18:49:46Z"
         }
       ],
       "featured": false
@@ -64,7 +64,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "304 comments on Hacker News.",
+      "summary": "303 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 610,
-          "comments": 304,
-          "observedAt": "2026-12-15T18:23:48Z"
+          "points": 612,
+          "comments": 303,
+          "observedAt": "2026-12-15T18:49:46Z"
         }
       ],
       "featured": false
@@ -111,7 +111,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "977 comments on Hacker News.",
+      "summary": "980 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -122,9 +122,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2302,
-          "comments": 977,
-          "observedAt": "2026-12-15T18:23:48Z"
+          "points": 2305,
+          "comments": 980,
+          "observedAt": "2026-12-15T18:49:46Z"
         }
       ],
       "featured": false
