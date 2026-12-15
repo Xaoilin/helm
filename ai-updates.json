@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:46:43Z",
+  "updatedAt": "2026-12-15T15:21:06Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "352 comments on Hacker News.",
+      "summary": "362 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 761,
-          "comments": 352,
-          "observedAt": "2026-12-15T14:46:43Z"
+          "points": 779,
+          "comments": 362,
+          "observedAt": "2026-12-15T15:21:06Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "288 comments on Hacker News.",
+      "summary": "293 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 585,
-          "comments": 288,
-          "observedAt": "2026-12-15T14:46:43Z"
+          "points": 593,
+          "comments": 293,
+          "observedAt": "2026-12-15T15:21:06Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "962 comments on Hacker News.",
+      "summary": "965 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2265,
-          "comments": 962,
-          "observedAt": "2026-12-15T14:46:43Z"
+          "points": 2271,
+          "comments": 965,
+          "observedAt": "2026-12-15T15:21:06Z"
         }
       ],
       "featured": false
@@ -156,9 +156,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 785,
+          "points": 786,
           "comments": 219,
-          "observedAt": "2026-12-15T11:45:57Z"
+          "observedAt": "2026-12-15T15:21:06Z"
         }
       ],
       "featured": false
@@ -247,9 +247,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50852005",
           "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2099,
+          "points": 2100,
           "comments": 1023,
-          "observedAt": "2026-12-15T03:49:31Z"
+          "observedAt": "2026-12-15T15:21:06Z"
         }
       ],
       "featured": false
