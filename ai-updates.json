@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:21:51Z",
+  "updatedAt": "2026-12-15T05:47:59Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -12,6 +12,27 @@
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "36f69b9bba569b8009a0",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summary": "156 comments on Hacker News.",
+      "publishedAt": "2026-12-15T00:41:50Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50899404",
+          "points": 376,
+          "comments": 156,
+          "observedAt": "2026-12-15T05:47:59Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -30,7 +51,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "234 comments on Hacker News.",
+      "summary": "237 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -41,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 479,
-          "comments": 234,
-          "observedAt": "2026-12-15T05:21:51Z"
+          "points": 484,
+          "comments": 237,
+          "observedAt": "2026-12-15T05:47:59Z"
         }
       ],
       "featured": false
@@ -77,7 +98,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "860 comments on Hacker News.",
+      "summary": "870 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -88,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 1997,
-          "comments": 860,
-          "observedAt": "2026-12-15T05:21:51Z"
+          "points": 2011,
+          "comments": 870,
+          "observedAt": "2026-12-15T05:47:59Z"
         }
       ],
       "featured": false
@@ -448,19 +469,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "d1ff275a78e746f15a14",
-      "title": "Claude Platform: Admin api project tags",
-      "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List…",
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags"
       },
       "discussions": [],
       "featured": false
