@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:45:18Z",
+  "updatedAt": "2026-12-15T21:18:48Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 883,
+          "points": 885,
           "comments": 414,
-          "observedAt": "2026-12-15T20:45:18Z"
+          "observedAt": "2026-12-15T21:18:48Z"
         }
       ],
       "featured": false
@@ -70,6 +70,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider-object-arguments"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "fccce4144993b20606b6",
+      "title": "Claude Platform: Opentelemetry mcp client spans",
+      "summary": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call.…",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-mcp-client-spans"
       },
       "discussions": [],
       "featured": false
@@ -116,7 +129,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "304 comments on Hacker News.",
+      "summary": "307 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -128,8 +141,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
           "points": 615,
-          "comments": 304,
-          "observedAt": "2026-12-15T20:45:18Z"
+          "comments": 307,
+          "observedAt": "2026-12-15T21:18:48Z"
         }
       ],
       "featured": false
@@ -174,9 +187,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2309,
+          "points": 2312,
           "comments": 984,
-          "observedAt": "2026-12-15T20:19:46Z"
+          "observedAt": "2026-12-15T21:18:48Z"
         }
       ],
       "featured": false
@@ -221,9 +234,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 786,
+          "points": 787,
           "comments": 219,
-          "observedAt": "2026-12-15T15:21:06Z"
+          "observedAt": "2026-12-15T21:18:48Z"
         }
       ],
       "featured": false
@@ -432,19 +445,6 @@
       "source": {
         "label": "Claude Code",
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "227cc7531f91ba329ec0",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-14T21:49:44Z",
-      "category": "research",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
       },
       "discussions": [],
       "featured": false
