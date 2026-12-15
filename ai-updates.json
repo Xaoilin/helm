@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:19:26Z",
+  "updatedAt": "2026-12-15T11:45:57Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "294 comments on Hacker News.",
+      "summary": "299 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 656,
-          "comments": 294,
-          "observedAt": "2026-12-15T11:19:26Z"
+          "points": 677,
+          "comments": 299,
+          "observedAt": "2026-12-15T11:45:57Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "266 comments on Hacker News.",
+      "summary": "267 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 548,
-          "comments": 266,
-          "observedAt": "2026-12-15T11:19:26Z"
+          "points": 553,
+          "comments": 267,
+          "observedAt": "2026-12-15T11:45:57Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "921 comments on Hacker News.",
+      "summary": "930 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2189,
-          "comments": 921,
-          "observedAt": "2026-12-15T11:19:26Z"
+          "points": 2202,
+          "comments": 930,
+          "observedAt": "2026-12-15T11:45:57Z"
         }
       ],
       "featured": false
@@ -156,9 +156,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
-          "points": 784,
+          "points": 785,
           "comments": 219,
-          "observedAt": "2026-12-15T09:47:25Z"
+          "observedAt": "2026-12-15T11:45:57Z"
         }
       ],
       "featured": false
