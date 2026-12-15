@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:22:55Z",
+  "updatedAt": "2026-12-15T09:47:25Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "261 comments on Hacker News.",
+      "summary": "269 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 587,
-          "comments": 261,
-          "observedAt": "2026-12-15T09:22:55Z"
+          "points": 600,
+          "comments": 269,
+          "observedAt": "2026-12-15T09:47:25Z"
         }
       ],
       "featured": false
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 527,
+          "points": 531,
           "comments": 261,
-          "observedAt": "2026-12-15T09:22:55Z"
+          "observedAt": "2026-12-15T09:47:25Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "903 comments on Hacker News.",
+      "summary": "906 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2141,
-          "comments": 903,
-          "observedAt": "2026-12-15T09:22:55Z"
+          "points": 2151,
+          "comments": 906,
+          "observedAt": "2026-12-15T09:47:25Z"
         }
       ],
       "featured": false
@@ -145,7 +145,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "218 comments on Hacker News.",
+      "summary": "219 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -157,8 +157,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
           "points": 784,
-          "comments": 218,
-          "observedAt": "2026-12-15T09:22:55Z"
+          "comments": 219,
+          "observedAt": "2026-12-15T09:47:25Z"
         }
       ],
       "featured": false
