@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:19:46Z",
+  "updatedAt": "2026-12-15T20:45:18Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "412 comments on Hacker News.",
+      "summary": "414 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 882,
-          "comments": 412,
-          "observedAt": "2026-12-15T20:19:46Z"
+          "points": 883,
+          "comments": 414,
+          "observedAt": "2026-12-15T20:45:18Z"
         }
       ],
       "featured": false
@@ -70,6 +70,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider-object-arguments"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "14fd377711bc2a0beced",
+      "title": "Claude Platform: Opentelemetry api tracing google cloud",
+      "summary": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed). With the roles/claude.admin role, add an OpenTelemetry destination in…",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-api-tracing-google-cloud"
       },
       "discussions": [],
       "featured": false
@@ -103,7 +116,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "303 comments on Hacker News.",
+      "summary": "304 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -114,9 +127,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 614,
-          "comments": 303,
-          "observedAt": "2026-12-15T20:19:46Z"
+          "points": 615,
+          "comments": 304,
+          "observedAt": "2026-12-15T20:45:18Z"
         }
       ],
       "featured": false
@@ -434,27 +447,6 @@
         "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "8ebb679cf8c9a0df852a",
-      "title": "Grafana introduces open-weight models for Observability",
-      "summary": "28 comments on Hacker News.",
-      "publishedAt": "2026-12-10T19:37:37Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50843120",
-          "points": 354,
-          "comments": 28,
-          "observedAt": "2026-12-15T17:17:55Z"
-        }
-      ],
       "featured": false
     }
   ]
