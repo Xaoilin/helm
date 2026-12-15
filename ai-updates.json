@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:27:12Z",
+  "updatedAt": "2026-12-15T12:51:30Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "313 comments on Hacker News.",
+      "summary": "318 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -28,9 +28,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 693,
-          "comments": 313,
-          "observedAt": "2026-12-15T12:27:12Z"
+          "points": 703,
+          "comments": 318,
+          "observedAt": "2026-12-15T12:51:30Z"
         }
       ],
       "featured": false
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 560,
+          "points": 565,
           "comments": 270,
-          "observedAt": "2026-12-15T12:27:12Z"
+          "observedAt": "2026-12-15T12:51:30Z"
         }
       ],
       "featured": false
@@ -98,7 +98,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "935 comments on Hacker News.",
+      "summary": "942 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -109,9 +109,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2218,
-          "comments": 935,
-          "observedAt": "2026-12-15T12:27:12Z"
+          "points": 2227,
+          "comments": 942,
+          "observedAt": "2026-12-15T12:51:30Z"
         }
       ],
       "featured": false
@@ -225,9 +225,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50857431",
           "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1772,
+          "points": 1773,
           "comments": 1008,
-          "observedAt": "2026-12-15T06:57:32Z"
+          "observedAt": "2026-12-15T12:51:30Z"
         }
       ],
       "featured": false
