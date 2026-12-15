@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:18:48Z",
+  "updatedAt": "2026-12-15T21:45:47Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -43,7 +43,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "414 comments on Hacker News.",
+      "summary": "416 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -54,9 +54,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 885,
-          "comments": 414,
-          "observedAt": "2026-12-15T21:18:48Z"
+          "points": 889,
+          "comments": 416,
+          "observedAt": "2026-12-15T21:45:47Z"
         }
       ],
       "featured": false
@@ -83,6 +83,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-mcp-client-spans"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "9781aca66801f1c4e57d",
+      "title": "Claude Platform: Opentelemetry chat completions spans",
+      "summary": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span. A destination set to Full content also…",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-chat-completions-spans"
       },
       "discussions": [],
       "featured": false
@@ -140,9 +153,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 615,
+          "points": 617,
           "comments": 307,
-          "observedAt": "2026-12-15T21:18:48Z"
+          "observedAt": "2026-12-15T21:45:47Z"
         }
       ],
       "featured": false
@@ -176,7 +189,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "984 comments on Hacker News.",
+      "summary": "987 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -187,9 +200,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2312,
-          "comments": 984,
-          "observedAt": "2026-12-15T21:18:48Z"
+          "points": 2313,
+          "comments": 987,
+          "observedAt": "2026-12-15T21:45:47Z"
         }
       ],
       "featured": false
@@ -432,19 +445,6 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#github-release-477503919"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "9383ff8e5d104f1ef5d3",
-      "title": "Claude Code v2.1.345",
-      "summary": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run…",
-      "publishedAt": "2026-12-10T22:04:55Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
       },
       "discussions": [],
       "featured": false
