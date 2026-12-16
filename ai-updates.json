@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:45:01Z",
+  "updatedAt": "2026-12-16T20:15:59Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,6 +10,32 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "426d0015ac9915237d67",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-16T20:03:38Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "6992a219ca332afb7fba",
+      "title": "Claude Code v2.1.350",
+      "summary": "Bug fixes and reliability improvements",
+      "publishedAt": "2026-12-16T19:45:09Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
       },
       "discussions": [],
       "featured": false
@@ -54,9 +80,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921547",
-          "points": 490,
-          "comments": 231,
-          "observedAt": "2026-12-16T19:45:01Z"
+          "points": 526,
+          "comments": 242,
+          "observedAt": "2026-12-16T20:15:59Z"
         }
       ],
       "featured": false
@@ -76,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1128,
+          "points": 1136,
           "comments": 382,
-          "observedAt": "2026-12-16T19:45:01Z"
+          "observedAt": "2026-12-16T20:15:59Z"
         }
       ],
       "featured": false
@@ -189,9 +215,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50911482",
           "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-          "points": 598,
+          "points": 600,
           "comments": 175,
-          "observedAt": "2026-12-16T19:45:01Z"
+          "observedAt": "2026-12-16T20:15:59Z"
         }
       ],
       "featured": false
@@ -225,7 +251,7 @@
     {
       "id": "6dee9d87e9d020e01e48",
       "title": "Go Contributions in the LLM Era",
-      "summary": "191 comments on Hacker News.",
+      "summary": "192 comments on Hacker News.",
       "publishedAt": "2026-12-15T14:53:47Z",
       "category": "research",
       "source": {
@@ -237,8 +263,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
           "points": 507,
-          "comments": 191,
-          "observedAt": "2026-12-16T19:45:01Z"
+          "comments": 192,
+          "observedAt": "2026-12-16T20:15:59Z"
         }
       ],
       "featured": false
@@ -257,9 +283,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 937,
+          "points": 938,
           "comments": 452,
-          "observedAt": "2026-12-16T19:45:01Z"
+          "observedAt": "2026-12-16T20:15:59Z"
         }
       ],
       "featured": false
@@ -421,32 +447,6 @@
           "observedAt": "2026-12-16T19:45:01Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "f4c1801c41f8d16625bf",
-      "title": "Claude Platform: Plugins api out of beta",
-      "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include…",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "f6243db8f5221e9ff7d0",
-      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
-      "summary": "🚀 DeepSeek-V4.1-Flash-1214 is here!",
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "DeepSeek",
-        "url": "https://api-docs.deepseek.com/news/news261214/"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
