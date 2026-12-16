@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:14:59Z",
+  "updatedAt": "2026-12-16T16:44:57Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -30,7 +30,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "346 comments on Hacker News.",
+      "summary": "350 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -42,11 +42,37 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1061,
-          "comments": 346,
-          "observedAt": "2026-12-16T16:14:59Z"
+          "points": 1084,
+          "comments": 350,
+          "observedAt": "2026-12-16T16:44:57Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "6e4dc76ba3a7961f8b6b",
+      "title": "Claude Platform: Sign in with Claude self serve",
+      "summary": "You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "4b433410dd401301ddb8",
+      "title": "Claude Platform: Sign in with Claude",
+      "summary": "We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -90,9 +116,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50911482",
           "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-          "points": 544,
-          "comments": 159,
-          "observedAt": "2026-12-16T16:14:59Z"
+          "points": 550,
+          "comments": 163,
+          "observedAt": "2026-12-16T16:44:57Z"
         }
       ],
       "featured": false
@@ -137,9 +163,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": 495,
+          "points": 498,
           "comments": 183,
-          "observedAt": "2026-12-16T16:14:59Z"
+          "observedAt": "2026-12-16T16:44:57Z"
         }
       ],
       "featured": false
@@ -158,9 +184,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 930,
+          "points": 931,
           "comments": 449,
-          "observedAt": "2026-12-16T16:14:59Z"
+          "observedAt": "2026-12-16T16:44:57Z"
         }
       ],
       "featured": false
@@ -317,9 +343,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2350,
+          "points": 2351,
           "comments": 1004,
-          "observedAt": "2026-12-16T16:14:59Z"
+          "observedAt": "2026-12-16T16:44:57Z"
         }
       ],
       "featured": false
@@ -436,41 +462,6 @@
           "points": 1777,
           "comments": 1009,
           "observedAt": "2026-12-16T02:18:04Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "470c3da240f30e89a189",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "Details in the Hugging Face release notes.",
-      "publishedAt": "2026-12-15T18:00:53Z",
-      "category": "research",
-      "source": {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "0e6525780b25591f40c5",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "summary": "1,023 comments on Hacker News.",
-      "publishedAt": "2026-12-11T12:28:05Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "preview": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
-          "points": 2105,
-          "comments": 1023,
-          "observedAt": "2026-12-16T15:15:38Z"
         }
       ],
       "featured": false
