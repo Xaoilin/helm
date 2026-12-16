@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:16:47Z",
+  "updatedAt": "2026-12-16T07:45:20Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "243 comments on Hacker News.",
+      "summary": "249 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -29,9 +29,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 673,
-          "comments": 243,
-          "observedAt": "2026-12-16T07:16:47Z"
+          "points": 693,
+          "comments": 249,
+          "observedAt": "2026-12-16T07:45:20Z"
         }
       ],
       "featured": false
@@ -76,10 +76,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50911482",
-          "points": 358,
-          "comments": 103,
-          "observedAt": "2026-12-16T07:16:47Z",
-          "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi..."
+          "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+          "points": 374,
+          "comments": 107,
+          "observedAt": "2026-12-16T07:45:20Z"
         }
       ],
       "featured": false
@@ -124,9 +124,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": 400,
+          "points": 408,
           "comments": 139,
-          "observedAt": "2026-12-16T07:16:47Z"
+          "observedAt": "2026-12-16T07:45:20Z"
         }
       ],
       "featured": false
@@ -293,7 +293,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "999 comments on Hacker News.",
+      "summary": "995 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -304,9 +304,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2335,
-          "comments": 999,
-          "observedAt": "2026-12-16T07:16:47Z"
+          "points": 2337,
+          "comments": 995,
+          "observedAt": "2026-12-16T07:45:20Z"
         }
       ],
       "featured": false
