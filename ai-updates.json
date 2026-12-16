@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:45:09Z",
+  "updatedAt": "2026-12-16T00:35:40Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,6 +10,32 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "0624db91a35da68a8414",
+      "title": "Claude Platform: Opentelemetry compaction spans",
+      "summary": "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "b35ba63ad8139eb83b53",
+      "title": "Claude Platform: Opentelemetry advisor call spans",
+      "summary": "API tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans"
       },
       "discussions": [],
       "featured": false
@@ -56,7 +82,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "423 comments on Hacker News.",
+      "summary": "425 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -67,9 +93,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 894,
-          "comments": 423,
-          "observedAt": "2026-12-15T23:45:09Z"
+          "points": 899,
+          "comments": 425,
+          "observedAt": "2026-12-16T00:35:40Z"
         }
       ],
       "featured": false
@@ -168,7 +194,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "309 comments on Hacker News.",
+      "summary": "311 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -179,9 +205,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 620,
-          "comments": 309,
-          "observedAt": "2026-12-15T23:18:41Z"
+          "points": 623,
+          "comments": 311,
+          "observedAt": "2026-12-16T00:35:40Z"
         }
       ],
       "featured": false
@@ -215,7 +241,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "993 comments on Hacker News.",
+      "summary": "996 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -226,9 +252,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2322,
-          "comments": 993,
-          "observedAt": "2026-12-15T23:45:09Z"
+          "points": 2324,
+          "comments": 996,
+          "observedAt": "2026-12-16T00:35:40Z"
         }
       ],
       "featured": false
@@ -419,32 +445,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "8388d7d4a95dee004ea6",
-      "title": "Codex CLI Release: 0.177.3",
-      "summary": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276)…",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-478976751"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "0b5607abe24c58801ac7",
-      "title": "Codex CLI Release: 0.177.1",
-      "summary": "Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-477730322"
       },
       "discussions": [],
       "featured": false
