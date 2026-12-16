@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:45:03Z",
+  "updatedAt": "2026-12-16T16:14:59Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -15,9 +15,22 @@
       "featured": false
     },
     {
+      "id": "4cebee8e00bfdb0d777c",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-16T16:00:35Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "336 comments on Hacker News.",
+      "summary": "346 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -29,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1034,
-          "comments": 336,
-          "observedAt": "2026-12-16T15:45:03Z"
+          "points": 1061,
+          "comments": 346,
+          "observedAt": "2026-12-16T16:14:59Z"
         }
       ],
       "featured": false
@@ -77,9 +90,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50911482",
           "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-          "points": 535,
-          "comments": 156,
-          "observedAt": "2026-12-16T15:45:03Z"
+          "points": 544,
+          "comments": 159,
+          "observedAt": "2026-12-16T16:14:59Z"
         }
       ],
       "featured": false
@@ -113,7 +126,7 @@
     {
       "id": "6dee9d87e9d020e01e48",
       "title": "Go Contributions in the LLM Era",
-      "summary": "179 comments on Hacker News.",
+      "summary": "183 comments on Hacker News.",
       "publishedAt": "2026-12-15T14:53:47Z",
       "category": "research",
       "source": {
@@ -124,9 +137,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": 491,
-          "comments": 179,
-          "observedAt": "2026-12-16T15:45:03Z"
+          "points": 495,
+          "comments": 183,
+          "observedAt": "2026-12-16T16:14:59Z"
         }
       ],
       "featured": false
@@ -134,7 +147,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "448 comments on Hacker News.",
+      "summary": "449 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -146,8 +159,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
           "points": 930,
-          "comments": 448,
-          "observedAt": "2026-12-16T15:45:03Z"
+          "comments": 449,
+          "observedAt": "2026-12-16T16:14:59Z"
         }
       ],
       "featured": false
@@ -257,9 +270,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 628,
+          "points": 629,
           "comments": 324,
-          "observedAt": "2026-12-16T15:15:38Z"
+          "observedAt": "2026-12-16T16:14:59Z"
         }
       ],
       "featured": false
@@ -304,9 +317,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2349,
+          "points": 2350,
           "comments": 1004,
-          "observedAt": "2026-12-16T15:45:03Z"
+          "observedAt": "2026-12-16T16:14:59Z"
         }
       ],
       "featured": false
@@ -460,19 +473,6 @@
           "observedAt": "2026-12-16T15:15:38Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "f273a16c3b75f325440a",
-      "title": "Claude Platform: Compliance api delete new projects",
-      "summary": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote…",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
