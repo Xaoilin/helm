@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:15:59Z",
+  "updatedAt": "2026-12-16T20:44:53Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -80,9 +80,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921547",
-          "points": 526,
-          "comments": 242,
-          "observedAt": "2026-12-16T20:15:59Z"
+          "points": 541,
+          "comments": 247,
+          "observedAt": "2026-12-16T20:44:53Z"
         }
       ],
       "featured": false
@@ -90,7 +90,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "382 comments on Hacker News.",
+      "summary": "385 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1136,
-          "comments": 382,
-          "observedAt": "2026-12-16T20:15:59Z"
+          "points": 1138,
+          "comments": 385,
+          "observedAt": "2026-12-16T20:44:53Z"
         }
       ],
       "featured": false
@@ -283,9 +283,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 938,
+          "points": 939,
           "comments": 452,
-          "observedAt": "2026-12-16T20:15:59Z"
+          "observedAt": "2026-12-16T20:44:53Z"
         }
       ],
       "featured": false
@@ -442,9 +442,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2355,
+          "points": 2356,
           "comments": 1007,
-          "observedAt": "2026-12-16T19:45:01Z"
+          "observedAt": "2026-12-16T20:44:53Z"
         }
       ],
       "featured": false
