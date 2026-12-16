@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:15:20Z",
+  "updatedAt": "2026-12-16T05:45:16Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "226 comments on Hacker News.",
+      "summary": "232 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -29,9 +29,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 552,
-          "comments": 226,
-          "observedAt": "2026-12-16T05:15:20Z"
+          "points": 593,
+          "comments": 232,
+          "observedAt": "2026-12-16T05:45:16Z"
         }
       ],
       "featured": false
@@ -104,7 +104,7 @@
     {
       "id": "6dee9d87e9d020e01e48",
       "title": "Go Contributions in the LLM Era",
-      "summary": "128 comments on Hacker News.",
+      "summary": "133 comments on Hacker News.",
       "publishedAt": "2026-12-15T14:53:47Z",
       "category": "research",
       "source": {
@@ -115,9 +115,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": 373,
-          "comments": 128,
-          "observedAt": "2026-12-16T05:15:20Z"
+          "points": 380,
+          "comments": 133,
+          "observedAt": "2026-12-16T05:45:16Z"
         }
       ],
       "featured": false
@@ -237,7 +237,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "316 comments on Hacker News.",
+      "summary": "319 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -249,8 +249,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
           "points": 625,
-          "comments": 316,
-          "observedAt": "2026-12-16T04:45:04Z"
+          "comments": 319,
+          "observedAt": "2026-12-16T05:45:16Z"
         }
       ],
       "featured": false
@@ -284,7 +284,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "998 comments on Hacker News.",
+      "summary": "999 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -295,9 +295,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2332,
-          "comments": 998,
-          "observedAt": "2026-12-16T05:15:20Z"
+          "points": 2333,
+          "comments": 999,
+          "observedAt": "2026-12-16T05:45:16Z"
         }
       ],
       "featured": false
@@ -331,7 +331,7 @@
     {
       "id": "68ba022bdf557af4908d",
       "title": "Search smuggling: AI rigs its research to prove its point",
-      "summary": "219 comments on Hacker News.",
+      "summary": "220 comments on Hacker News.",
       "publishedAt": "2026-12-12T06:09:21Z",
       "category": "research",
       "source": {
@@ -343,8 +343,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50863065",
           "points": 788,
-          "comments": 219,
-          "observedAt": "2026-12-15T23:18:41Z"
+          "comments": 220,
+          "observedAt": "2026-12-16T05:45:16Z"
         }
       ],
       "featured": false
