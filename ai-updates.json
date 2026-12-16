@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:15:02Z",
+  "updatedAt": "2026-12-16T23:45:10Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,6 +10,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "5ead5662b18e297ff0ad",
+      "title": "Claude Code v2.1.351",
+      "summary": "Bug fixes and reliability improvements",
+      "publishedAt": "2026-12-16T23:15:14Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
       },
       "discussions": [],
       "featured": false
@@ -80,9 +93,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921547",
-          "points": 602,
-          "comments": 291,
-          "observedAt": "2026-12-16T23:15:02Z"
+          "points": 617,
+          "comments": 293,
+          "observedAt": "2026-12-16T23:45:10Z"
         }
       ],
       "featured": false
@@ -90,7 +103,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "391 comments on Hacker News.",
+      "summary": "392 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -102,9 +115,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1156,
-          "comments": 391,
-          "observedAt": "2026-12-16T23:15:02Z"
+          "points": 1160,
+          "comments": 392,
+          "observedAt": "2026-12-16T23:45:10Z"
         }
       ],
       "featured": false
@@ -216,8 +229,8 @@
           "url": "https://news.ycombinator.com/item?id=50911482",
           "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
           "points": 606,
-          "comments": 178,
-          "observedAt": "2026-12-16T23:15:02Z"
+          "comments": 179,
+          "observedAt": "2026-12-16T23:45:10Z"
         }
       ],
       "featured": false
@@ -283,9 +296,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 940,
+          "points": 942,
           "comments": 453,
-          "observedAt": "2026-12-16T22:44:51Z"
+          "observedAt": "2026-12-16T23:45:10Z"
         }
       ],
       "featured": false
@@ -426,27 +439,6 @@
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "f7e4c71be154cc589de0",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "1,009 comments on Hacker News.",
-      "publishedAt": "2026-12-14T12:40:17Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://api-docs.deepseek.com/zh-cn/updates/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2357,
-          "comments": 1009,
-          "observedAt": "2026-12-16T23:15:02Z"
-        }
-      ],
       "featured": false
     }
   ]
