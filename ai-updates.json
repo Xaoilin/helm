@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:15:38Z",
+  "updatedAt": "2026-12-16T15:45:03Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "330 comments on Hacker News.",
+      "summary": "336 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -29,9 +29,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1005,
-          "comments": 330,
-          "observedAt": "2026-12-16T15:15:38Z"
+          "points": 1034,
+          "comments": 336,
+          "observedAt": "2026-12-16T15:45:03Z"
         }
       ],
       "featured": false
@@ -77,9 +77,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50911482",
           "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-          "points": 522,
-          "comments": 151,
-          "observedAt": "2026-12-16T15:15:38Z"
+          "points": 535,
+          "comments": 156,
+          "observedAt": "2026-12-16T15:45:03Z"
         }
       ],
       "featured": false
@@ -113,7 +113,7 @@
     {
       "id": "6dee9d87e9d020e01e48",
       "title": "Go Contributions in the LLM Era",
-      "summary": "175 comments on Hacker News.",
+      "summary": "179 comments on Hacker News.",
       "publishedAt": "2026-12-15T14:53:47Z",
       "category": "research",
       "source": {
@@ -124,9 +124,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": 487,
-          "comments": 175,
-          "observedAt": "2026-12-16T15:15:38Z"
+          "points": 491,
+          "comments": 179,
+          "observedAt": "2026-12-16T15:45:03Z"
         }
       ],
       "featured": false
@@ -134,7 +134,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "447 comments on Hacker News.",
+      "summary": "448 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -145,9 +145,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 928,
-          "comments": 447,
-          "observedAt": "2026-12-16T15:15:38Z"
+          "points": 930,
+          "comments": 448,
+          "observedAt": "2026-12-16T15:45:03Z"
         }
       ],
       "featured": false
@@ -293,7 +293,7 @@
     {
       "id": "f7e4c71be154cc589de0",
       "title": "DeepSeek-v4.1-Flash-1214",
-      "summary": "1,001 comments on Hacker News.",
+      "summary": "1,004 comments on Hacker News.",
       "publishedAt": "2026-12-14T12:40:17Z",
       "category": "models",
       "source": {
@@ -305,8 +305,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
           "points": 2349,
-          "comments": 1001,
-          "observedAt": "2026-12-16T15:15:38Z"
+          "comments": 1004,
+          "observedAt": "2026-12-16T15:45:03Z"
         }
       ],
       "featured": false
