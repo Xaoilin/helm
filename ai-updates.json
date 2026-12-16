@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:44:56Z",
+  "updatedAt": "2026-12-16T03:16:54Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -12,6 +12,28 @@
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "fec49a11119163b33d13",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "summary": "171 comments on Hacker News.",
+      "publishedAt": "2026-12-16T00:36:57Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://openintelligence.foundation/protect-open-models/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50913048",
+          "points": 373,
+          "comments": 171,
+          "observedAt": "2026-12-16T03:16:54Z",
+          "preview": "https://web.archive.org/web/20261216004833/https://openintel..."
+        }
+      ],
       "featured": false
     },
     {
@@ -82,7 +104,7 @@
     {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "429 comments on Hacker News.",
+      "summary": "432 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -93,9 +115,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 903,
-          "comments": 429,
-          "observedAt": "2026-12-16T02:44:56Z"
+          "points": 905,
+          "comments": 432,
+          "observedAt": "2026-12-16T03:16:54Z"
         }
       ],
       "featured": false
@@ -408,19 +430,6 @@
           "observedAt": "2026-12-15T23:18:41Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "8914fd3ef0b5b92c8744",
-      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "summary": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
-      "publishedAt": "2026-12-02T17:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-      },
-      "discussions": [],
       "featured": false
     },
     {
