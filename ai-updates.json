@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:16:08Z",
+  "updatedAt": "2026-12-16T10:45:08Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "274 comments on Hacker News.",
+      "summary": "277 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -29,9 +29,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 808,
-          "comments": 274,
-          "observedAt": "2026-12-16T10:16:08Z"
+          "points": 822,
+          "comments": 277,
+          "observedAt": "2026-12-16T10:45:08Z"
         }
       ],
       "featured": false
@@ -77,9 +77,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50911482",
           "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-          "points": 428,
-          "comments": 124,
-          "observedAt": "2026-12-16T10:16:08Z"
+          "points": 440,
+          "comments": 128,
+          "observedAt": "2026-12-16T10:45:08Z"
         }
       ],
       "featured": false
@@ -113,7 +113,7 @@
     {
       "id": "6dee9d87e9d020e01e48",
       "title": "Go Contributions in the LLM Era",
-      "summary": "153 comments on Hacker News.",
+      "summary": "158 comments on Hacker News.",
       "publishedAt": "2026-12-15T14:53:47Z",
       "category": "research",
       "source": {
@@ -124,9 +124,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": 439,
-          "comments": 153,
-          "observedAt": "2026-12-16T10:16:08Z"
+          "points": 442,
+          "comments": 158,
+          "observedAt": "2026-12-16T10:45:08Z"
         }
       ],
       "featured": false
@@ -257,9 +257,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
-          "points": 626,
+          "points": 627,
           "comments": 320,
-          "observedAt": "2026-12-16T09:45:11Z"
+          "observedAt": "2026-12-16T10:45:08Z"
         }
       ],
       "featured": false
@@ -304,9 +304,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2340,
+          "points": 2342,
           "comments": 998,
-          "observedAt": "2026-12-16T10:16:08Z"
+          "observedAt": "2026-12-16T10:45:08Z"
         }
       ],
       "featured": false
