@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:44:43Z",
+  "updatedAt": "2026-12-16T18:16:54Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -10,6 +10,19 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "a1e774bd9fee4b3c3351",
+      "title": "Claude Code v2.1.349",
+      "summary": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added…",
+      "publishedAt": "2026-12-16T18:15:07Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
       },
       "discussions": [],
       "featured": false
@@ -30,7 +43,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "361 comments on Hacker News.",
+      "summary": "370 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -42,9 +55,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1098,
-          "comments": 361,
-          "observedAt": "2026-12-16T17:44:43Z"
+          "points": 1106,
+          "comments": 370,
+          "observedAt": "2026-12-16T18:16:54Z"
         }
       ],
       "featured": false
@@ -76,6 +89,32 @@
       "featured": false
     },
     {
+      "id": "c14b13ab789c9d7b4bab",
+      "title": "Claude Platform: Rust sdk",
+      "summary": "We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "9be09f6e17994be55527",
+      "title": "Claude Platform: Opentelemetry out of beta",
+      "summary": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "0624db91a35da68a8414",
       "title": "Claude Platform: Opentelemetry compaction spans",
       "summary": "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its…",
@@ -102,6 +141,19 @@
       "featured": false
     },
     {
+      "id": "f09766856173188de24a",
+      "title": "Claude Platform: Activity feed telemetry destination urls",
+      "summary": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#activity-feed-telemetry-destination-urls"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "c876e3b0ceac1fe4b518",
       "title": "Gemini Decision 2: A frontier decision model",
       "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
@@ -116,9 +168,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50911482",
           "preview": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
-          "points": 566,
-          "comments": 166,
-          "observedAt": "2026-12-16T17:44:43Z"
+          "points": 576,
+          "comments": 168,
+          "observedAt": "2026-12-16T18:16:54Z"
         }
       ],
       "featured": false
@@ -152,7 +204,7 @@
     {
       "id": "6dee9d87e9d020e01e48",
       "title": "Go Contributions in the LLM Era",
-      "summary": "183 comments on Hacker News.",
+      "summary": "184 comments on Hacker News.",
       "publishedAt": "2026-12-15T14:53:47Z",
       "category": "research",
       "source": {
@@ -163,9 +215,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50905666",
-          "points": 502,
-          "comments": 183,
-          "observedAt": "2026-12-16T17:44:43Z"
+          "points": 503,
+          "comments": 184,
+          "observedAt": "2026-12-16T18:16:54Z"
         }
       ],
       "featured": false
@@ -184,9 +236,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 933,
+          "points": 934,
           "comments": 452,
-          "observedAt": "2026-12-16T17:44:43Z"
+          "observedAt": "2026-12-16T18:16:54Z"
         }
       ],
       "featured": false
@@ -393,75 +445,6 @@
           "points": 789,
           "comments": 220,
           "observedAt": "2026-12-16T08:21:36Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "f61fdaa32f6c0add8147",
-      "title": "Codex CLI Release: 0.177.4",
-      "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
-      "publishedAt": "2026-12-12T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-479869332"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "a784a5303c5054c8a91f",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "summary": "244 comments on Hacker News.",
-      "publishedAt": "2026-12-11T21:12:51Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50859326",
-          "points": 530,
-          "comments": 244,
-          "observedAt": "2026-12-16T15:15:38Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "2e704767775667bc5bfc",
-      "title": "Claude Code v2.1.346",
-      "summary": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to…",
-      "publishedAt": "2026-12-11T19:54:56Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "c530ccf1893932c2fbed",
-      "title": "GPT-6.3 Astra",
-      "summary": "1,009 comments on Hacker News.",
-      "publishedAt": "2026-12-11T18:57:48Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50857431",
-          "preview": "https://x.com/ArtificialAnlys/status/2131467792155312418",
-          "points": 1777,
-          "comments": 1009,
-          "observedAt": "2026-12-16T02:18:04Z"
         }
       ],
       "featured": false
