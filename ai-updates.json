@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:16:54Z",
+  "updatedAt": "2026-12-16T03:44:56Z",
   "stories": [
     {
       "id": "6d1c9701f922fad143d0",
@@ -17,7 +17,7 @@
     {
       "id": "fec49a11119163b33d13",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "171 comments on Hacker News.",
+      "summary": "194 comments on Hacker News.",
       "publishedAt": "2026-12-16T00:36:57Z",
       "category": "models",
       "source": {
@@ -28,10 +28,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
-          "points": 373,
-          "comments": 171,
-          "observedAt": "2026-12-16T03:16:54Z",
-          "preview": "https://web.archive.org/web/20261216004833/https://openintel..."
+          "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
+          "points": 422,
+          "comments": 194,
+          "observedAt": "2026-12-16T03:44:56Z"
         }
       ],
       "featured": false
@@ -102,9 +102,30 @@
       "featured": false
     },
     {
+      "id": "6dee9d87e9d020e01e48",
+      "title": "Go Contributions in the LLM Era",
+      "summary": "121 comments on Hacker News.",
+      "publishedAt": "2026-12-15T14:53:47Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://go.dev/blog/llm-era"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50905666",
+          "points": 355,
+          "comments": 121,
+          "observedAt": "2026-12-16T03:44:56Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "36f69b9bba569b8009a0",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "432 comments on Hacker News.",
+      "summary": "433 comments on Hacker News.",
       "publishedAt": "2026-12-15T00:41:50Z",
       "category": "models",
       "source": {
@@ -115,9 +136,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50899404",
-          "points": 905,
-          "comments": 432,
-          "observedAt": "2026-12-16T03:16:54Z"
+          "points": 906,
+          "comments": 433,
+          "observedAt": "2026-12-16T03:44:56Z"
         }
       ],
       "featured": false
@@ -216,7 +237,7 @@
     {
       "id": "300e45c3aa4c8ab1fa28",
       "title": "Gemini Agent",
-      "summary": "312 comments on Hacker News.",
+      "summary": "313 comments on Hacker News.",
       "publishedAt": "2026-12-14T17:12:31Z",
       "category": "models",
       "source": {
@@ -228,8 +249,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50893169",
           "points": 625,
-          "comments": 312,
-          "observedAt": "2026-12-16T01:44:52Z"
+          "comments": 313,
+          "observedAt": "2026-12-16T03:44:56Z"
         }
       ],
       "featured": false
@@ -274,9 +295,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50889013",
-          "points": 2328,
+          "points": 2330,
           "comments": 998,
-          "observedAt": "2026-12-16T02:44:56Z"
+          "observedAt": "2026-12-16T03:44:56Z"
         }
       ],
       "featured": false
@@ -441,19 +462,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "e81222d1930030d56abf",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and…",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
       },
       "discussions": [],
       "featured": false
