@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:44:50Z",
+  "updatedAt": "2026-12-19T15:15:13Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 756,
-          "comments": 615,
-          "observedAt": "2026-12-19T14:44:50Z"
+          "points": 762,
+          "comments": 620,
+          "observedAt": "2026-12-19T15:15:13Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "637 comments on Hacker News.",
+      "summary": "647 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 609,
-          "comments": 637,
-          "observedAt": "2026-12-19T14:44:50Z"
+          "points": 618,
+          "comments": 647,
+          "observedAt": "2026-12-19T15:15:13Z"
         }
       ],
       "featured": false
@@ -355,7 +355,7 @@
     {
       "id": "649847bd81a948e3ef68",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "272 comments on Hacker News.",
+      "summary": "271 comments on Hacker News.",
       "publishedAt": "2026-12-16T16:23:17Z",
       "category": "research",
       "source": {
@@ -367,8 +367,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921804",
           "points": 629,
-          "comments": 272,
-          "observedAt": "2026-12-18T21:44:55Z"
+          "comments": 271,
+          "observedAt": "2026-12-19T15:15:13Z"
         }
       ],
       "featured": false
