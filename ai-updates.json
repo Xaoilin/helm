@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:44:58Z",
+  "updatedAt": "2026-12-19T20:14:51Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 799,
-          "comments": 645,
-          "observedAt": "2026-12-19T19:44:58Z"
+          "points": 800,
+          "comments": 648,
+          "observedAt": "2026-12-19T20:14:51Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "277 comments on Hacker News.",
+      "summary": "316 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 986,
-          "comments": 277,
-          "observedAt": "2026-12-19T19:44:58Z"
+          "points": 1133,
+          "comments": 316,
+          "observedAt": "2026-12-19T20:14:51Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "720 comments on Hacker News.",
+      "summary": "727 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 669,
-          "comments": 720,
-          "observedAt": "2026-12-19T19:44:58Z"
+          "points": 685,
+          "comments": 727,
+          "observedAt": "2026-12-19T20:14:51Z"
         }
       ],
       "featured": false
@@ -80,7 +80,7 @@
     {
       "id": "f6de8fae77277eeded1f",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "summary": "114 comments on Hacker News.",
+      "summary": "115 comments on Hacker News.",
       "publishedAt": "2026-12-18T19:57:18Z",
       "category": "models",
       "source": {
@@ -91,9 +91,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 403,
-          "comments": 114,
-          "observedAt": "2026-12-19T19:44:58Z"
+          "points": 404,
+          "comments": 115,
+          "observedAt": "2026-12-19T20:14:51Z"
         }
       ],
       "featured": false
@@ -226,7 +226,7 @@
     {
       "id": "dba874626752be32ec1e",
       "title": "Claude Conjectures",
-      "summary": "405 comments on Hacker News.",
+      "summary": "406 comments on Hacker News.",
       "publishedAt": "2026-12-17T17:05:34Z",
       "category": "models",
       "source": {
@@ -238,8 +238,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
           "points": 671,
-          "comments": 405,
-          "observedAt": "2026-12-19T15:45:19Z"
+          "comments": 406,
+          "observedAt": "2026-12-19T20:14:51Z"
         }
       ],
       "featured": false
