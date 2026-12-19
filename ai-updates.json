@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:45:20Z",
+  "updatedAt": "2026-12-19T09:14:55Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 676,
-          "comments": 554,
-          "observedAt": "2026-12-19T08:45:20Z"
+          "points": 682,
+          "comments": 561,
+          "observedAt": "2026-12-19T09:14:55Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "499 comments on Hacker News.",
+      "summary": "524 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 496,
-          "comments": 499,
-          "observedAt": "2026-12-19T08:45:20Z"
+          "points": 505,
+          "comments": 524,
+          "observedAt": "2026-12-19T09:14:55Z"
         }
       ],
       "featured": false
@@ -163,7 +163,7 @@
     {
       "id": "12be5a024826a8201fa2",
       "title": "Mistral 5 Nano and Flash",
-      "summary": "391 comments on Hacker News.",
+      "summary": "392 comments on Hacker News.",
       "publishedAt": "2026-12-17T18:33:57Z",
       "category": "models",
       "source": {
@@ -175,8 +175,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
           "points": 1654,
-          "comments": 391,
-          "observedAt": "2026-12-19T08:16:44Z"
+          "comments": 392,
+          "observedAt": "2026-12-19T09:14:55Z"
         }
       ],
       "featured": false
@@ -195,9 +195,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
-          "points": 669,
+          "points": 670,
           "comments": 403,
-          "observedAt": "2026-12-19T08:16:44Z"
+          "observedAt": "2026-12-19T09:14:55Z"
         }
       ],
       "featured": false
