@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:45:10Z",
+  "updatedAt": "2026-12-19T21:14:54Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 800,
-          "comments": 651,
-          "observedAt": "2026-12-19T20:45:10Z"
+          "points": 803,
+          "comments": 652,
+          "observedAt": "2026-12-19T21:14:54Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "342 comments on Hacker News.",
+      "summary": "357 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1253,
-          "comments": 342,
-          "observedAt": "2026-12-19T20:45:10Z"
+          "points": 1328,
+          "comments": 357,
+          "observedAt": "2026-12-19T21:14:54Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "735 comments on Hacker News.",
+      "summary": "740 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 701,
-          "comments": 735,
-          "observedAt": "2026-12-19T20:45:10Z"
+          "points": 711,
+          "comments": 740,
+          "observedAt": "2026-12-19T21:14:54Z"
         }
       ],
       "featured": false
@@ -91,9 +91,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 405,
+          "points": 406,
           "comments": 116,
-          "observedAt": "2026-12-19T20:45:10Z"
+          "observedAt": "2026-12-19T21:14:54Z"
         }
       ],
       "featured": false
@@ -216,9 +216,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1673,
+          "points": 1675,
           "comments": 392,
-          "observedAt": "2026-12-19T19:44:58Z"
+          "observedAt": "2026-12-19T21:14:54Z"
         }
       ],
       "featured": false
