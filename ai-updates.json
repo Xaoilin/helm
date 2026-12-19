@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:45:07Z",
+  "updatedAt": "2026-12-19T11:15:04Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 705,
-          "comments": 577,
-          "observedAt": "2026-12-19T10:45:07Z"
+          "points": 717,
+          "comments": 582,
+          "observedAt": "2026-12-19T11:15:04Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "561 comments on Hacker News.",
+      "summary": "567 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 533,
-          "comments": 561,
-          "observedAt": "2026-12-19T10:45:07Z"
+          "points": 540,
+          "comments": 567,
+          "observedAt": "2026-12-19T11:15:04Z"
         }
       ],
       "featured": false
@@ -327,27 +327,6 @@
       "featured": false
     },
     {
-      "id": "aca19848d698d837b3fd",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50925298",
-          "points": 362,
-          "comments": 142,
-          "observedAt": "2026-12-18T19:15:06Z"
-        }
-      ],
-      "featured": false
-    },
-    {
       "id": "6992a219ca332afb7fba",
       "title": "Claude Code v2.1.350",
       "summary": "Bug fixes and reliability improvements",
@@ -485,6 +464,19 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "c14b13ab789c9d7b4bab",
+      "title": "Claude Platform: Rust sdk",
+      "summary": "We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming…",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk"
       },
       "discussions": [],
       "featured": false
