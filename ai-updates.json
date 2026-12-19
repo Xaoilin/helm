@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:45:23Z",
+  "updatedAt": "2026-12-19T13:14:54Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 731,
-          "comments": 601,
-          "observedAt": "2026-12-19T12:45:23Z"
+          "points": 736,
+          "comments": 606,
+          "observedAt": "2026-12-19T13:14:54Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "599 comments on Hacker News.",
+      "summary": "606 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 571,
-          "comments": 599,
-          "observedAt": "2026-12-19T12:45:23Z"
+          "points": 583,
+          "comments": 606,
+          "observedAt": "2026-12-19T13:14:54Z"
         }
       ],
       "featured": false
@@ -174,9 +174,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1660,
+          "points": 1661,
           "comments": 392,
-          "observedAt": "2026-12-19T12:45:23Z"
+          "observedAt": "2026-12-19T13:14:54Z"
         }
       ],
       "featured": false
