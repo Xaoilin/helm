@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:44:58Z",
+  "updatedAt": "2026-12-19T08:16:44Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 669,
-          "comments": 551,
-          "observedAt": "2026-12-19T07:44:58Z"
+          "points": 675,
+          "comments": 553,
+          "observedAt": "2026-12-19T08:16:44Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "439 comments on Hacker News.",
+      "summary": "474 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 450,
-          "comments": 439,
-          "observedAt": "2026-12-19T07:44:58Z"
+          "points": 474,
+          "comments": 474,
+          "observedAt": "2026-12-19T08:16:44Z"
         }
       ],
       "featured": false
@@ -174,9 +174,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1651,
+          "points": 1654,
           "comments": 391,
-          "observedAt": "2026-12-19T07:44:58Z"
+          "observedAt": "2026-12-19T08:16:44Z"
         }
       ],
       "featured": false
@@ -195,9 +195,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
-          "points": 668,
+          "points": 669,
           "comments": 403,
-          "observedAt": "2026-12-19T06:44:55Z"
+          "observedAt": "2026-12-19T08:16:44Z"
         }
       ],
       "featured": false
@@ -216,9 +216,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938539",
-          "points": 457,
+          "points": 458,
           "comments": 199,
-          "observedAt": "2026-12-19T07:14:58Z"
+          "observedAt": "2026-12-19T08:16:44Z"
         }
       ],
       "featured": false
