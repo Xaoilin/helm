@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:45:15Z",
+  "updatedAt": "2026-12-19T19:14:51Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,17 +15,38 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 795,
-          "comments": 643,
-          "observedAt": "2026-12-19T18:45:15Z"
+          "points": 798,
+          "comments": 646,
+          "observedAt": "2026-12-19T19:14:51Z"
         }
       ],
       "featured": true
     },
     {
+      "id": "da8a37e0b4973d676edf",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "252 comments on Hacker News.",
+      "publishedAt": "2026-12-19T16:14:51Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/the-shop/mitnc"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "points": 833,
+          "comments": 252,
+          "observedAt": "2026-12-19T19:14:51Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "702 comments on Hacker News.",
+      "summary": "705 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -36,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 651,
-          "comments": 702,
-          "observedAt": "2026-12-19T18:45:15Z"
+          "points": 655,
+          "comments": 705,
+          "observedAt": "2026-12-19T19:14:51Z"
         }
       ],
       "featured": false
@@ -70,9 +91,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 395,
+          "points": 400,
           "comments": 114,
-          "observedAt": "2026-12-19T18:45:15Z"
+          "observedAt": "2026-12-19T19:14:51Z"
         }
       ],
       "featured": false
@@ -99,19 +120,6 @@
       "source": {
         "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "225b3409f5f46e705488",
-      "title": "Introducing Gemini Helium",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-08T14:20:38Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
       },
       "discussions": [],
       "featured": false
@@ -169,6 +177,19 @@
       "featured": false
     },
     {
+      "id": "225b3409f5f46e705488",
+      "title": "Introducing Gemini Helium",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-08T14:20:38Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "8e7b1ebc00f5ca211f74",
       "title": "Claude Code v2.1.352",
       "summary": "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With…",
@@ -195,9 +216,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1669,
+          "points": 1672,
           "comments": 392,
-          "observedAt": "2026-12-19T18:16:02Z"
+          "observedAt": "2026-12-19T19:14:51Z"
         }
       ],
       "featured": false
@@ -472,19 +493,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "4b433410dd401301ddb8",
-      "title": "Claude Platform: Sign in with Claude",
-      "summary": "We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account…",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude"
       },
       "discussions": [],
       "featured": false
