@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:16:23Z",
+  "updatedAt": "2026-12-19T03:45:06Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 633,
-          "comments": 517,
-          "observedAt": "2026-12-19T03:16:23Z"
+          "points": 634,
+          "comments": 521,
+          "observedAt": "2026-12-19T03:45:06Z"
         }
       ],
       "featured": true
@@ -153,9 +153,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1646,
+          "points": 1647,
           "comments": 390,
-          "observedAt": "2026-12-19T03:16:23Z"
+          "observedAt": "2026-12-19T03:45:06Z"
         }
       ],
       "featured": false
@@ -174,9 +174,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
-          "points": 664,
+          "points": 665,
           "comments": 402,
-          "observedAt": "2026-12-19T03:16:23Z"
+          "observedAt": "2026-12-19T03:45:06Z"
         }
       ],
       "featured": false
@@ -184,7 +184,7 @@
     {
       "id": "095028da83b4b782b94e",
       "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "summary": "198 comments on Hacker News.",
+      "summary": "199 comments on Hacker News.",
       "publishedAt": "2026-12-17T16:45:43Z",
       "category": "models",
       "source": {
@@ -196,8 +196,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938539",
           "points": 456,
-          "comments": 198,
-          "observedAt": "2026-12-18T23:44:50Z"
+          "comments": 199,
+          "observedAt": "2026-12-19T03:45:06Z"
         }
       ],
       "featured": false
