@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:14:55Z",
+  "updatedAt": "2026-12-19T09:44:57Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 682,
-          "comments": 561,
-          "observedAt": "2026-12-19T09:14:55Z"
+          "points": 691,
+          "comments": 569,
+          "observedAt": "2026-12-19T09:44:57Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "524 comments on Hacker News.",
+      "summary": "535 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 505,
-          "comments": 524,
-          "observedAt": "2026-12-19T09:14:55Z"
+          "points": 516,
+          "comments": 535,
+          "observedAt": "2026-12-19T09:44:57Z"
         }
       ],
       "featured": false
@@ -184,7 +184,7 @@
     {
       "id": "dba874626752be32ec1e",
       "title": "Claude Conjectures",
-      "summary": "403 comments on Hacker News.",
+      "summary": "404 comments on Hacker News.",
       "publishedAt": "2026-12-17T17:05:34Z",
       "category": "models",
       "source": {
@@ -196,8 +196,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
           "points": 670,
-          "comments": 403,
-          "observedAt": "2026-12-19T09:14:55Z"
+          "comments": 404,
+          "observedAt": "2026-12-19T09:44:57Z"
         }
       ],
       "featured": false
