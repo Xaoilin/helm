@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:14:51Z",
+  "updatedAt": "2026-12-19T20:45:10Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -16,8 +16,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
           "points": 800,
-          "comments": 648,
-          "observedAt": "2026-12-19T20:14:51Z"
+          "comments": 651,
+          "observedAt": "2026-12-19T20:45:10Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "316 comments on Hacker News.",
+      "summary": "342 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1133,
-          "comments": 316,
-          "observedAt": "2026-12-19T20:14:51Z"
+          "points": 1253,
+          "comments": 342,
+          "observedAt": "2026-12-19T20:45:10Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "727 comments on Hacker News.",
+      "summary": "735 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 685,
-          "comments": 727,
-          "observedAt": "2026-12-19T20:14:51Z"
+          "points": 701,
+          "comments": 735,
+          "observedAt": "2026-12-19T20:45:10Z"
         }
       ],
       "featured": false
@@ -80,7 +80,7 @@
     {
       "id": "f6de8fae77277eeded1f",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "summary": "115 comments on Hacker News.",
+      "summary": "116 comments on Hacker News.",
       "publishedAt": "2026-12-18T19:57:18Z",
       "category": "models",
       "source": {
@@ -91,9 +91,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 404,
-          "comments": 115,
-          "observedAt": "2026-12-19T20:14:51Z"
+          "points": 405,
+          "comments": 116,
+          "observedAt": "2026-12-19T20:45:10Z"
         }
       ],
       "featured": false
@@ -464,9 +464,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1238,
+          "points": 1239,
           "comments": 409,
-          "observedAt": "2026-12-19T05:14:49Z"
+          "observedAt": "2026-12-19T20:45:10Z"
         }
       ],
       "featured": false
