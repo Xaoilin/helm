@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:17:49Z",
+  "updatedAt": "2026-12-20T08:44:55Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "330 comments on Hacker News.",
+      "summary": "335 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 716,
-          "comments": 330,
-          "observedAt": "2026-12-20T08:17:49Z"
+          "points": 733,
+          "comments": 335,
+          "observedAt": "2026-12-20T08:44:55Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "442 comments on Hacker News.",
+      "summary": "444 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1865,
-          "comments": 442,
-          "observedAt": "2026-12-20T08:17:49Z"
+          "points": 1877,
+          "comments": 444,
+          "observedAt": "2026-12-20T08:44:55Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "794 comments on Hacker News.",
+      "summary": "795 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 778,
-          "comments": 794,
-          "observedAt": "2026-12-20T08:17:49Z"
+          "points": 780,
+          "comments": 795,
+          "observedAt": "2026-12-20T08:44:55Z"
         }
       ],
       "featured": false
