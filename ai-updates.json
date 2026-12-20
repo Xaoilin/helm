@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:15:45Z",
+  "updatedAt": "2026-12-20T21:45:23Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 824,
+          "points": 825,
           "comments": 671,
-          "observedAt": "2026-12-20T20:45:22Z"
+          "observedAt": "2026-12-20T21:45:23Z"
         }
       ],
       "featured": true
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "428 comments on Hacker News.",
+      "summary": "429 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -58,8 +58,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
           "points": 948,
-          "comments": 428,
-          "observedAt": "2026-12-20T21:15:45Z"
+          "comments": 429,
+          "observedAt": "2026-12-20T21:45:23Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "493 comments on Hacker News.",
+      "summary": "497 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2065,
-          "comments": 493,
-          "observedAt": "2026-12-20T21:15:45Z"
+          "points": 2066,
+          "comments": 497,
+          "observedAt": "2026-12-20T21:45:23Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "817 comments on Hacker News.",
+      "summary": "818 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 805,
-          "comments": 817,
-          "observedAt": "2026-12-20T21:15:45Z"
+          "points": 807,
+          "comments": 818,
+          "observedAt": "2026-12-20T21:45:23Z"
         }
       ],
       "featured": false
@@ -485,8 +485,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921547",
           "points": 743,
-          "comments": 343,
-          "observedAt": "2026-12-20T04:16:39Z"
+          "comments": 344,
+          "observedAt": "2026-12-20T21:45:23Z"
         }
       ],
       "featured": false
@@ -506,9 +506,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1243,
+          "points": 1244,
           "comments": 410,
-          "observedAt": "2026-12-20T13:45:45Z"
+          "observedAt": "2026-12-20T21:45:23Z"
         }
       ],
       "featured": false
