@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:45:16Z",
+  "updatedAt": "2026-12-20T18:18:52Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "219 comments on Hacker News.",
+      "summary": "221 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -37,8 +37,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
           "points": 466,
-          "comments": 219,
-          "observedAt": "2026-12-20T17:45:16Z"
+          "comments": 221,
+          "observedAt": "2026-12-20T18:18:52Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "415 comments on Hacker News.",
+      "summary": "418 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 932,
-          "comments": 415,
-          "observedAt": "2026-12-20T17:45:16Z"
+          "points": 939,
+          "comments": 418,
+          "observedAt": "2026-12-20T18:18:52Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "485 comments on Hacker News.",
+      "summary": "488 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2044,
-          "comments": 485,
-          "observedAt": "2026-12-20T17:45:16Z"
+          "points": 2049,
+          "comments": 488,
+          "observedAt": "2026-12-20T18:18:52Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 799,
+          "points": 800,
           "comments": 813,
-          "observedAt": "2026-12-20T17:45:16Z"
+          "observedAt": "2026-12-20T18:18:52Z"
         }
       ],
       "featured": false
@@ -133,9 +133,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 418,
+          "points": 419,
           "comments": 116,
-          "observedAt": "2026-12-20T17:45:16Z"
+          "observedAt": "2026-12-20T18:18:52Z"
         }
       ],
       "featured": false
@@ -439,7 +439,7 @@
     {
       "id": "649847bd81a948e3ef68",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "271 comments on Hacker News.",
+      "summary": "272 comments on Hacker News.",
       "publishedAt": "2026-12-16T16:23:17Z",
       "category": "research",
       "source": {
@@ -451,8 +451,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50921804",
           "points": 631,
-          "comments": 271,
-          "observedAt": "2026-12-20T11:45:05Z"
+          "comments": 272,
+          "observedAt": "2026-12-20T18:18:52Z"
         }
       ],
       "featured": false
