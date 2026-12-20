@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:32:58Z",
+  "updatedAt": "2026-12-20T00:49:29Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "400 comments on Hacker News.",
+      "summary": "403 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1629,
-          "comments": 400,
-          "observedAt": "2026-12-20T00:32:58Z"
+          "points": 1642,
+          "comments": 403,
+          "observedAt": "2026-12-20T00:49:29Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 752,
+          "points": 754,
           "comments": 765,
-          "observedAt": "2026-12-20T00:32:58Z"
+          "observedAt": "2026-12-20T00:49:29Z"
         }
       ],
       "featured": false
@@ -216,9 +216,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1678,
+          "points": 1679,
           "comments": 392,
-          "observedAt": "2026-12-19T22:15:01Z"
+          "observedAt": "2026-12-20T00:49:29Z"
         }
       ],
       "featured": false
