@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:45:12Z",
+  "updatedAt": "2026-12-20T13:16:36Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "211 comments on Hacker News.",
+      "summary": "212 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
-          "points": 455,
-          "comments": 211,
-          "observedAt": "2026-12-20T12:45:12Z"
+          "points": 457,
+          "comments": 212,
+          "observedAt": "2026-12-20T13:16:36Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "385 comments on Hacker News.",
+      "summary": "387 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 824,
-          "comments": 385,
-          "observedAt": "2026-12-20T12:45:12Z"
+          "points": 833,
+          "comments": 387,
+          "observedAt": "2026-12-20T13:16:36Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "459 comments on Hacker News.",
+      "summary": "461 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1966,
-          "comments": 459,
-          "observedAt": "2026-12-20T12:45:12Z"
+          "points": 1979,
+          "comments": 461,
+          "observedAt": "2026-12-20T13:16:36Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 785,
+          "points": 786,
           "comments": 800,
-          "observedAt": "2026-12-20T12:45:12Z"
+          "observedAt": "2026-12-20T13:16:36Z"
         }
       ],
       "featured": false
@@ -133,9 +133,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 416,
+          "points": 417,
           "comments": 116,
-          "observedAt": "2026-12-20T12:18:42Z"
+          "observedAt": "2026-12-20T13:16:36Z"
         }
       ],
       "featured": false
@@ -255,7 +255,7 @@
     {
       "id": "dba874626752be32ec1e",
       "title": "Claude Conjectures",
-      "summary": "407 comments on Hacker News.",
+      "summary": "408 comments on Hacker News.",
       "publishedAt": "2026-12-17T17:05:34Z",
       "category": "models",
       "source": {
@@ -267,8 +267,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
           "points": 673,
-          "comments": 407,
-          "observedAt": "2026-12-20T09:14:52Z"
+          "comments": 408,
+          "observedAt": "2026-12-20T13:16:36Z"
         }
       ],
       "featured": false
@@ -295,19 +295,6 @@
       "featured": false
     },
     {
-      "id": "225b3409f5f46e705488",
-      "title": "Introducing Gemini Helium",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-08T14:20:38Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "a510a3146ad2bf780b51",
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
       "summary": "298 comments on Hacker News.",
@@ -326,6 +313,19 @@
           "observedAt": "2026-12-17T19:14:45Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "225b3409f5f46e705488",
+      "title": "Introducing Gemini Helium",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-08T14:20:38Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -506,9 +506,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1242,
+          "points": 1243,
           "comments": 409,
-          "observedAt": "2026-12-20T12:45:12Z"
+          "observedAt": "2026-12-20T13:16:36Z"
         }
       ],
       "featured": false
