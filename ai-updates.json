@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:17:24Z",
+  "updatedAt": "2026-12-20T22:45:12Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "429 comments on Hacker News.",
+      "summary": "428 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 948,
-          "comments": 429,
-          "observedAt": "2026-12-20T21:45:23Z"
+          "points": 949,
+          "comments": 428,
+          "observedAt": "2026-12-20T22:45:12Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "497 comments on Hacker News.",
+      "summary": "499 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2069,
-          "comments": 497,
-          "observedAt": "2026-12-20T22:17:24Z"
+          "points": 2071,
+          "comments": 499,
+          "observedAt": "2026-12-20T22:45:12Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 807,
+          "points": 808,
           "comments": 818,
-          "observedAt": "2026-12-20T21:45:23Z"
+          "observedAt": "2026-12-20T22:45:12Z"
         }
       ],
       "featured": false
