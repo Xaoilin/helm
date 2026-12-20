@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:45:05Z",
+  "updatedAt": "2026-12-20T12:18:42Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -16,8 +16,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
           "points": 818,
-          "comments": 669,
-          "observedAt": "2026-12-20T09:14:52Z"
+          "comments": 670,
+          "observedAt": "2026-12-20T12:18:42Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "203 comments on Hacker News.",
+      "summary": "209 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
-          "points": 444,
-          "comments": 203,
-          "observedAt": "2026-12-20T11:45:05Z"
+          "points": 454,
+          "comments": 209,
+          "observedAt": "2026-12-20T12:18:42Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "371 comments on Hacker News.",
+      "summary": "377 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 810,
-          "comments": 371,
-          "observedAt": "2026-12-20T11:45:05Z"
+          "points": 815,
+          "comments": 377,
+          "observedAt": "2026-12-20T12:18:42Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "451 comments on Hacker News.",
+      "summary": "456 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1948,
-          "comments": 451,
-          "observedAt": "2026-12-20T11:45:05Z"
+          "points": 1958,
+          "comments": 456,
+          "observedAt": "2026-12-20T12:18:42Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "798 comments on Hacker News.",
+      "summary": "799 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 783,
-          "comments": 798,
-          "observedAt": "2026-12-20T10:45:03Z"
+          "points": 784,
+          "comments": 799,
+          "observedAt": "2026-12-20T12:18:42Z"
         }
       ],
       "featured": false
@@ -133,9 +133,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 414,
+          "points": 416,
           "comments": 116,
-          "observedAt": "2026-12-20T06:21:38Z"
+          "observedAt": "2026-12-20T12:18:42Z"
         }
       ],
       "featured": false
