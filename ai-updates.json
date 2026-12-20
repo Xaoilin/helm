@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:17:58Z",
+  "updatedAt": "2026-12-20T03:45:07Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -16,8 +16,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
           "points": 811,
-          "comments": 660,
-          "observedAt": "2026-12-20T02:45:10Z"
+          "comments": 661,
+          "observedAt": "2026-12-20T03:45:07Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "232 comments on Hacker News.",
+      "summary": "244 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 498,
-          "comments": 232,
-          "observedAt": "2026-12-20T03:17:58Z"
+          "points": 525,
+          "comments": 244,
+          "observedAt": "2026-12-20T03:45:07Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1729,
+          "points": 1743,
           "comments": 415,
-          "observedAt": "2026-12-20T03:17:58Z"
+          "observedAt": "2026-12-20T03:45:07Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "779 comments on Hacker News.",
+      "summary": "780 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 762,
-          "comments": 779,
-          "observedAt": "2026-12-20T03:17:58Z"
+          "points": 763,
+          "comments": 780,
+          "observedAt": "2026-12-20T03:45:07Z"
         }
       ],
       "featured": false
@@ -237,9 +237,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1680,
+          "points": 1682,
           "comments": 392,
-          "observedAt": "2026-12-20T01:15:52Z"
+          "observedAt": "2026-12-20T03:45:07Z"
         }
       ],
       "featured": false
