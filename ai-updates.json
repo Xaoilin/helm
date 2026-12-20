@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:16:28Z",
+  "updatedAt": "2026-12-20T23:44:54Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "224 comments on Hacker News.",
+      "summary": "225 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -37,8 +37,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
           "points": 467,
-          "comments": 224,
-          "observedAt": "2026-12-20T22:17:24Z"
+          "comments": 225,
+          "observedAt": "2026-12-20T23:44:54Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 951,
+          "points": 953,
           "comments": 429,
-          "observedAt": "2026-12-20T23:16:28Z"
+          "observedAt": "2026-12-20T23:44:54Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "500 comments on Hacker News.",
+      "summary": "502 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2072,
-          "comments": 500,
-          "observedAt": "2026-12-20T23:16:28Z"
+          "points": 2074,
+          "comments": 502,
+          "observedAt": "2026-12-20T23:44:54Z"
         }
       ],
       "featured": false
@@ -232,9 +232,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1689,
+          "points": 1690,
           "comments": 396,
-          "observedAt": "2026-12-20T16:22:00Z"
+          "observedAt": "2026-12-20T23:44:54Z"
         }
       ],
       "featured": false
