@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:44:46Z",
+  "updatedAt": "2026-12-20T02:18:32Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -23,9 +23,30 @@
       "featured": true
     },
     {
+      "id": "c26f7d3e6897d4dc0687",
+      "title": "Don't pay Claude API rates",
+      "summary": "210 comments on Hacker News.",
+      "publishedAt": "2026-12-19T22:47:07Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50971112",
+          "points": 430,
+          "comments": 210,
+          "observedAt": "2026-12-20T02:18:32Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "407 comments on Hacker News.",
+      "summary": "410 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -36,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1679,
-          "comments": 407,
-          "observedAt": "2026-12-20T01:44:46Z"
+          "points": 1698,
+          "comments": 410,
+          "observedAt": "2026-12-20T02:18:32Z"
         }
       ],
       "featured": false
@@ -46,7 +67,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "772 comments on Hacker News.",
+      "summary": "775 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -57,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 759,
-          "comments": 772,
-          "observedAt": "2026-12-20T01:44:46Z"
+          "points": 761,
+          "comments": 775,
+          "observedAt": "2026-12-20T02:18:32Z"
         }
       ],
       "featured": false
@@ -258,9 +279,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938539",
-          "points": 459,
+          "points": 460,
           "comments": 199,
-          "observedAt": "2026-12-19T12:45:23Z"
+          "observedAt": "2026-12-20T02:18:32Z"
         }
       ],
       "featured": false
@@ -480,19 +501,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "6e4dc76ba3a7961f8b6b",
-      "title": "Claude Platform: Sign in with Claude self serve",
-      "summary": "You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up…",
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve"
       },
       "discussions": [],
       "featured": false
