@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:15:52Z",
+  "updatedAt": "2026-12-20T01:44:46Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "404 comments on Hacker News.",
+      "summary": "407 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1658,
-          "comments": 404,
-          "observedAt": "2026-12-20T01:15:52Z"
+          "points": 1679,
+          "comments": 407,
+          "observedAt": "2026-12-20T01:44:46Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "770 comments on Hacker News.",
+      "summary": "772 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 756,
-          "comments": 770,
-          "observedAt": "2026-12-20T01:15:52Z"
+          "points": 759,
+          "comments": 772,
+          "observedAt": "2026-12-20T01:44:46Z"
         }
       ],
       "featured": false
@@ -464,9 +464,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50913048",
           "preview": "https://web.archive.org/web/20261216004833/https://openintel...",
-          "points": 1239,
+          "points": 1240,
           "comments": 409,
-          "observedAt": "2026-12-19T20:45:10Z"
+          "observedAt": "2026-12-20T01:44:46Z"
         }
       ],
       "featured": false
