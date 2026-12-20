@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:18:52Z",
+  "updatedAt": "2026-12-20T18:45:35Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "418 comments on Hacker News.",
+      "summary": "420 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 939,
-          "comments": 418,
-          "observedAt": "2026-12-20T18:18:52Z"
+          "points": 941,
+          "comments": 420,
+          "observedAt": "2026-12-20T18:45:35Z"
         }
       ],
       "featured": false
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2049,
+          "points": 2054,
           "comments": 488,
-          "observedAt": "2026-12-20T18:18:52Z"
+          "observedAt": "2026-12-20T18:45:35Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "813 comments on Hacker News.",
+      "summary": "814 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 800,
-          "comments": 813,
-          "observedAt": "2026-12-20T18:18:52Z"
+          "points": 801,
+          "comments": 814,
+          "observedAt": "2026-12-20T18:45:35Z"
         }
       ],
       "featured": false
@@ -253,9 +253,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
-          "points": 673,
+          "points": 674,
           "comments": 409,
-          "observedAt": "2026-12-20T14:19:10Z"
+          "observedAt": "2026-12-20T18:45:35Z"
         }
       ],
       "featured": false
