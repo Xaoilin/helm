@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:45:03Z",
+  "updatedAt": "2026-12-20T06:21:38Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "284 comments on Hacker News.",
+      "summary": "290 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 618,
-          "comments": 284,
-          "observedAt": "2026-12-20T05:45:03Z"
+          "points": 638,
+          "comments": 290,
+          "observedAt": "2026-12-20T06:21:38Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1789,
+          "points": 1809,
           "comments": 427,
-          "observedAt": "2026-12-20T05:45:03Z"
+          "observedAt": "2026-12-20T06:21:38Z"
         }
       ],
       "featured": false
@@ -112,9 +112,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
-          "points": 413,
+          "points": 414,
           "comments": 116,
-          "observedAt": "2026-12-20T04:16:39Z"
+          "observedAt": "2026-12-20T06:21:38Z"
         }
       ],
       "featured": false
@@ -198,19 +198,6 @@
       "featured": false
     },
     {
-      "id": "225b3409f5f46e705488",
-      "title": "Introducing Gemini Helium",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-08T14:20:38Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "8e7b1ebc00f5ca211f74",
       "title": "Claude Code v2.1.352",
       "summary": "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With…",
@@ -242,6 +229,19 @@
           "observedAt": "2026-12-20T04:16:39Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "225b3409f5f46e705488",
+      "title": "Introducing Gemini Helium",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-08T14:20:38Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
