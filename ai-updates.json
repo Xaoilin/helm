@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:15:03Z",
+  "updatedAt": "2026-12-20T10:45:03Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "169 comments on Hacker News.",
+      "summary": "180 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
-          "points": 400,
-          "comments": 169,
-          "observedAt": "2026-12-20T10:15:03Z"
+          "points": 421,
+          "comments": 180,
+          "observedAt": "2026-12-20T10:45:03Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "358 comments on Hacker News.",
+      "summary": "362 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 773,
-          "comments": 358,
-          "observedAt": "2026-12-20T10:15:03Z"
+          "points": 790,
+          "comments": 362,
+          "observedAt": "2026-12-20T10:45:03Z"
         }
       ],
       "featured": false
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1907,
+          "points": 1923,
           "comments": 449,
-          "observedAt": "2026-12-20T10:15:03Z"
+          "observedAt": "2026-12-20T10:45:03Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "796 comments on Hacker News.",
+      "summary": "798 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -100,8 +100,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
           "points": 783,
-          "comments": 796,
-          "observedAt": "2026-12-20T09:44:58Z"
+          "comments": 798,
+          "observedAt": "2026-12-20T10:45:03Z"
         }
       ],
       "featured": false
@@ -245,9 +245,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1685,
+          "points": 1686,
           "comments": 395,
-          "observedAt": "2026-12-20T10:15:03Z"
+          "observedAt": "2026-12-20T10:45:03Z"
         }
       ],
       "featured": false
