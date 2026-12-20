@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:44:55Z",
+  "updatedAt": "2026-12-20T09:14:52Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 817,
-          "comments": 667,
-          "observedAt": "2026-12-20T08:17:49Z"
+          "points": 818,
+          "comments": 669,
+          "observedAt": "2026-12-20T09:14:52Z"
         }
       ],
       "featured": true
@@ -25,7 +25,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "335 comments on Hacker News.",
+      "summary": "346 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 733,
-          "comments": 335,
-          "observedAt": "2026-12-20T08:44:55Z"
+          "points": 747,
+          "comments": 346,
+          "observedAt": "2026-12-20T09:14:52Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 1877,
+          "points": 1886,
           "comments": 444,
-          "observedAt": "2026-12-20T08:44:55Z"
+          "observedAt": "2026-12-20T09:14:52Z"
         }
       ],
       "featured": false
@@ -232,22 +232,9 @@
       "featured": false
     },
     {
-      "id": "225b3409f5f46e705488",
-      "title": "Introducing Gemini Helium",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-08T14:20:38Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "dba874626752be32ec1e",
       "title": "Claude Conjectures",
-      "summary": "406 comments on Hacker News.",
+      "summary": "407 comments on Hacker News.",
       "publishedAt": "2026-12-17T17:05:34Z",
       "category": "models",
       "source": {
@@ -259,10 +246,23 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
           "points": 673,
-          "comments": 406,
-          "observedAt": "2026-12-19T22:15:01Z"
+          "comments": 407,
+          "observedAt": "2026-12-20T09:14:52Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "225b3409f5f46e705488",
+      "title": "Introducing Gemini Helium",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-08T14:20:38Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
