@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:44:57Z",
+  "updatedAt": "2026-12-21T12:20:52Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 552,
+          "points": 553,
           "comments": 122,
-          "observedAt": "2026-12-21T11:44:57Z"
+          "observedAt": "2026-12-21T12:20:52Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "194 comments on Hacker News.",
+      "summary": "195 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 790,
-          "comments": 194,
-          "observedAt": "2026-12-21T11:44:57Z"
+          "points": 800,
+          "comments": 195,
+          "observedAt": "2026-12-21T12:20:52Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2122,
+          "points": 2125,
           "comments": 513,
-          "observedAt": "2026-12-21T11:15:21Z"
+          "observedAt": "2026-12-21T12:20:52Z"
         }
       ],
       "featured": false
@@ -141,9 +141,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 817,
+          "points": 818,
           "comments": 824,
-          "observedAt": "2026-12-21T11:15:21Z"
+          "observedAt": "2026-12-21T12:20:52Z"
         }
       ],
       "featured": false
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 497,
+          "points": 513,
           "comments": 55,
-          "observedAt": "2026-12-21T11:44:57Z"
+          "observedAt": "2026-12-21T12:20:52Z"
         }
       ],
       "featured": false
@@ -295,9 +295,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1692,
+          "points": 1693,
           "comments": 398,
-          "observedAt": "2026-12-21T10:45:01Z"
+          "observedAt": "2026-12-21T12:20:52Z"
         }
       ],
       "featured": false
