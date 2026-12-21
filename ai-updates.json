@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:44:53Z",
+  "updatedAt": "2026-12-21T16:16:52Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -20,7 +20,7 @@
           "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "62e65a4b46fb01261a59",
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "226 comments on Hacker News.",
+      "summary": "229 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 827,
-          "comments": 226,
-          "observedAt": "2026-12-21T15:44:53Z"
+          "points": 828,
+          "comments": 229,
+          "observedAt": "2026-12-21T16:16:52Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2136,
+          "points": 2139,
           "comments": 522,
-          "observedAt": "2026-12-21T15:44:53Z"
+          "observedAt": "2026-12-21T16:16:52Z"
         }
       ],
       "featured": false
@@ -185,7 +185,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "60 comments on Hacker News.",
+      "summary": "61 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 556,
-          "comments": 60,
-          "observedAt": "2026-12-21T15:44:53Z"
+          "points": 558,
+          "comments": 61,
+          "observedAt": "2026-12-21T16:16:52Z"
         }
       ],
       "featured": false
