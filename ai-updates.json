@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:45:03Z",
+  "updatedAt": "2026-12-21T20:16:25Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 557,
+          "points": 560,
           "comments": 127,
-          "observedAt": "2026-12-21T17:45:23Z"
+          "observedAt": "2026-12-21T20:16:25Z"
         }
       ],
       "featured": false
@@ -109,6 +109,19 @@
       "featured": false
     },
     {
+      "id": "251d9f0c65b35052ec7a",
+      "title": "Claude Platform: Fast mode Claude Opus 5.6 google cloud google managed",
+      "summary": "On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium…",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "03b3d82709fb1190ac53",
       "title": "Claude Platform: Academy enrollments",
       "summary": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.…",
@@ -135,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 836,
+          "points": 838,
           "comments": 235,
-          "observedAt": "2026-12-21T19:45:03Z"
+          "observedAt": "2026-12-21T20:16:25Z"
         }
       ],
       "featured": false
@@ -177,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 982,
+          "points": 983,
           "comments": 449,
-          "observedAt": "2026-12-21T19:45:03Z"
+          "observedAt": "2026-12-21T20:16:25Z"
         }
       ],
       "featured": false
@@ -219,9 +232,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 821,
+          "points": 823,
           "comments": 824,
-          "observedAt": "2026-12-21T17:45:23Z"
+          "observedAt": "2026-12-21T20:16:25Z"
         }
       ],
       "featured": false
@@ -373,9 +386,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1694,
+          "points": 1695,
           "comments": 398,
-          "observedAt": "2026-12-21T12:45:23Z"
+          "observedAt": "2026-12-21T20:16:25Z"
         }
       ],
       "featured": false
@@ -478,19 +491,6 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#github-release-487135826"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "225b3409f5f46e705488",
-      "title": "Introducing Gemini Helium",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-08T14:20:38Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-helium/"
       },
       "discussions": [],
       "featured": false
