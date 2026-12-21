@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:16:52Z",
+  "updatedAt": "2026-12-21T16:45:23Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "125 comments on Hacker News.",
+      "summary": "126 comments on Hacker News.",
       "publishedAt": "2026-12-21T01:30:52Z",
       "category": "models",
       "source": {
@@ -37,10 +37,23 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
           "points": 557,
-          "comments": 125,
-          "observedAt": "2026-12-21T15:44:53Z"
+          "comments": 126,
+          "observedAt": "2026-12-21T16:45:23Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "03b3d82709fb1190ac53",
+      "title": "Claude Platform: Academy enrollments",
+      "summary": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.…",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -196,9 +209,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 558,
+          "points": 565,
           "comments": 61,
-          "observedAt": "2026-12-21T16:16:52Z"
+          "observedAt": "2026-12-21T16:45:23Z"
         }
       ],
       "featured": false
@@ -497,27 +510,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "649847bd81a948e3ef68",
-      "title": "AI undermines decades of research on effective problem solving",
-      "summary": "272 comments on Hacker News.",
-      "publishedAt": "2026-12-16T16:23:17Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50921804",
-          "points": 631,
-          "comments": 272,
-          "observedAt": "2026-12-20T18:18:52Z"
-        }
-      ],
       "featured": false
     }
   ]
