@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:45:20Z",
+  "updatedAt": "2026-12-21T22:16:03Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 561,
+          "points": 562,
           "comments": 129,
-          "observedAt": "2026-12-21T21:45:20Z"
+          "observedAt": "2026-12-21T22:16:03Z"
         }
       ],
       "featured": false
@@ -137,7 +137,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "237 comments on Hacker News.",
+      "summary": "238 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -148,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 842,
-          "comments": 237,
-          "observedAt": "2026-12-21T21:45:20Z"
+          "points": 843,
+          "comments": 238,
+          "observedAt": "2026-12-21T22:16:03Z"
         }
       ],
       "featured": false
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 984,
+          "points": 985,
           "comments": 449,
-          "observedAt": "2026-12-21T20:45:13Z"
+          "observedAt": "2026-12-21T22:16:03Z"
         }
       ],
       "featured": false
@@ -211,9 +211,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2146,
+          "points": 2147,
           "comments": 528,
-          "observedAt": "2026-12-21T20:45:13Z"
+          "observedAt": "2026-12-21T22:16:03Z"
         }
       ],
       "featured": false
