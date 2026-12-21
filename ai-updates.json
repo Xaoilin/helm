@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:45:23Z",
+  "updatedAt": "2026-12-21T17:15:21Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -59,7 +59,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "229 comments on Hacker News.",
+      "summary": "230 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -70,9 +70,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 828,
-          "comments": 229,
-          "observedAt": "2026-12-21T16:16:52Z"
+          "points": 830,
+          "comments": 230,
+          "observedAt": "2026-12-21T17:15:21Z"
         }
       ],
       "featured": false
@@ -80,7 +80,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "232 comments on Hacker News.",
+      "summary": "233 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -91,9 +91,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
-          "points": 471,
-          "comments": 232,
-          "observedAt": "2026-12-21T14:17:21Z"
+          "points": 472,
+          "comments": 233,
+          "observedAt": "2026-12-21T17:15:21Z"
         }
       ],
       "featured": false
@@ -101,7 +101,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "447 comments on Hacker News.",
+      "summary": "448 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -113,8 +113,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
           "points": 981,
-          "comments": 447,
-          "observedAt": "2026-12-21T15:44:53Z"
+          "comments": 448,
+          "observedAt": "2026-12-21T17:15:21Z"
         }
       ],
       "featured": false
@@ -122,7 +122,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "522 comments on Hacker News.",
+      "summary": "523 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -134,8 +134,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
           "points": 2139,
-          "comments": 522,
-          "observedAt": "2026-12-21T16:16:52Z"
+          "comments": 523,
+          "observedAt": "2026-12-21T17:15:21Z"
         }
       ],
       "featured": false
@@ -198,7 +198,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "61 comments on Hacker News.",
+      "summary": "62 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -209,9 +209,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 565,
-          "comments": 61,
-          "observedAt": "2026-12-21T16:45:23Z"
+          "points": 570,
+          "comments": 62,
+          "observedAt": "2026-12-21T17:15:21Z"
         }
       ],
       "featured": false
