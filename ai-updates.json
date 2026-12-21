@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:44:59Z",
+  "updatedAt": "2026-12-21T14:17:21Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -16,8 +16,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50953587",
           "points": 827,
-          "comments": 671,
-          "observedAt": "2026-12-21T09:20:47Z"
+          "comments": 672,
+          "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
       "featured": true
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "214 comments on Hacker News.",
+      "summary": "219 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 812,
-          "comments": 214,
-          "observedAt": "2026-12-21T13:44:59Z"
+          "points": 818,
+          "comments": 219,
+          "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
       "featured": false
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
-          "points": 470,
+          "points": 471,
           "comments": 232,
-          "observedAt": "2026-12-21T09:20:47Z"
+          "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
       "featured": false
@@ -109,7 +109,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "515 comments on Hacker News.",
+      "summary": "519 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2129,
-          "comments": 515,
-          "observedAt": "2026-12-21T13:44:59Z"
+          "points": 2132,
+          "comments": 519,
+          "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
       "featured": false
@@ -141,9 +141,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 819,
+          "points": 820,
           "comments": 824,
-          "observedAt": "2026-12-21T13:44:59Z"
+          "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
       "featured": false
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 536,
+          "points": 543,
           "comments": 56,
-          "observedAt": "2026-12-21T13:44:59Z"
+          "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
       "featured": false
