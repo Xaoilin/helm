@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-21T06:30:25Z",
+  "updatedAt": "2026-12-21T06:53:39Z",
   "stories": [
+    {
+      "id": "bbc9f70e777a5d3f8d06",
+      "title": "Introducing Gemini Helium",
+      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50953587",
+          "points": 826,
+          "comments": 671,
+          "observedAt": "2026-12-21T01:02:10Z"
+        }
+      ],
+      "featured": true
+    },
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
@@ -15,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 627,
+          "points": 637,
           "comments": 174,
-          "observedAt": "2026-12-21T06:30:25Z"
+          "observedAt": "2026-12-21T06:53:39Z"
         }
       ],
       "featured": false
@@ -25,7 +46,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "229 comments on Hacker News.",
+      "summary": "230 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -37,8 +58,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
           "points": 470,
-          "comments": 229,
-          "observedAt": "2026-12-21T06:30:25Z"
+          "comments": 230,
+          "observedAt": "2026-12-21T06:53:39Z"
         }
       ],
       "featured": false
@@ -78,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2099,
+          "points": 2104,
           "comments": 510,
-          "observedAt": "2026-12-21T06:30:25Z"
+          "observedAt": "2026-12-21T06:53:39Z"
         }
       ],
       "featured": false
@@ -135,27 +156,6 @@
           "url": "https://news.ycombinator.com/item?id=50956530",
           "points": 421,
           "comments": 119,
-          "observedAt": "2026-12-21T01:02:10Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "bbc9f70e777a5d3f8d06",
-      "title": "Gemini Helium",
-      "summary": "671 comments on Hacker News.",
-      "publishedAt": "2026-12-18T16:33:12Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 826,
-          "comments": 671,
           "observedAt": "2026-12-21T01:02:10Z"
         }
       ],
@@ -479,13 +479,26 @@
       "featured": false
     },
     {
-      "id": "624afa75f327c5f9ad8d",
-      "title": "Gemini Titanium",
-      "summary": "344 comments on Hacker News.",
-      "publishedAt": "2026-12-16T16:03:28Z",
+      "id": "4cebee8e00bfdb0d777c",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-16T16:00:35Z",
       "category": "models",
       "source": {
-        "label": "Hacker News",
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "624afa75f327c5f9ad8d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       },
       "discussions": [
@@ -497,19 +510,6 @@
           "observedAt": "2026-12-20T21:45:23Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "4cebee8e00bfdb0d777c",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-16T16:00:35Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
