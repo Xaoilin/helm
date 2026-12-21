@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:15:21Z",
+  "updatedAt": "2026-12-21T11:44:57Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 549,
+          "points": 552,
           "comments": 122,
-          "observedAt": "2026-12-21T11:15:21Z"
+          "observedAt": "2026-12-21T11:44:57Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "193 comments on Hacker News.",
+      "summary": "194 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 787,
-          "comments": 193,
-          "observedAt": "2026-12-21T11:15:21Z"
+          "points": 790,
+          "comments": 194,
+          "observedAt": "2026-12-21T11:44:57Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "442 comments on Hacker News.",
+      "summary": "443 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 977,
-          "comments": 442,
-          "observedAt": "2026-12-21T10:45:01Z"
+          "points": 978,
+          "comments": 443,
+          "observedAt": "2026-12-21T11:44:57Z"
         }
       ],
       "featured": false
@@ -185,7 +185,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "54 comments on Hacker News.",
+      "summary": "55 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 489,
-          "comments": 54,
-          "observedAt": "2026-12-21T11:15:21Z"
+          "points": 497,
+          "comments": 55,
+          "observedAt": "2026-12-21T11:44:57Z"
         }
       ],
       "featured": false
