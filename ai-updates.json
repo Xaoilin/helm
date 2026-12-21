@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:21:57Z",
+  "updatedAt": "2026-12-21T01:49:21Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "136 comments on Hacker News.",
+      "summary": "145 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 438,
-          "comments": 136,
-          "observedAt": "2026-12-21T01:21:57Z"
+          "points": 469,
+          "comments": 145,
+          "observedAt": "2026-12-21T01:49:21Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "432 comments on Hacker News.",
+      "summary": "433 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 958,
-          "comments": 432,
-          "observedAt": "2026-12-21T01:02:10Z"
+          "points": 960,
+          "comments": 433,
+          "observedAt": "2026-12-21T01:49:21Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2081,
+          "points": 2082,
           "comments": 504,
-          "observedAt": "2026-12-21T01:21:57Z"
+          "observedAt": "2026-12-21T01:49:21Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 810,
+          "points": 811,
           "comments": 819,
-          "observedAt": "2026-12-21T00:38:50Z"
+          "observedAt": "2026-12-21T01:49:21Z"
         }
       ],
       "featured": false
@@ -242,7 +242,7 @@
     {
       "id": "12be5a024826a8201fa2",
       "title": "Mistral 5 Nano and Flash",
-      "summary": "396 comments on Hacker News.",
+      "summary": "397 comments on Hacker News.",
       "publishedAt": "2026-12-17T18:33:57Z",
       "category": "models",
       "source": {
@@ -254,8 +254,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
           "points": 1690,
-          "comments": 396,
-          "observedAt": "2026-12-20T23:44:54Z"
+          "comments": 397,
+          "observedAt": "2026-12-21T01:49:21Z"
         }
       ],
       "featured": false
