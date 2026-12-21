@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:19:56Z",
+  "updatedAt": "2026-12-21T03:45:06Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "165 comments on Hacker News.",
+      "summary": "168 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 540,
-          "comments": 165,
-          "observedAt": "2026-12-21T03:19:56Z"
+          "points": 552,
+          "comments": 168,
+          "observedAt": "2026-12-21T03:45:06Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
-          "points": 468,
+          "points": 469,
           "comments": 228,
-          "observedAt": "2026-12-21T02:21:04Z"
+          "observedAt": "2026-12-21T03:45:06Z"
         }
       ],
       "featured": false
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 963,
+          "points": 965,
           "comments": 436,
-          "observedAt": "2026-12-21T03:19:56Z"
+          "observedAt": "2026-12-21T03:45:06Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2085,
+          "points": 2087,
           "comments": 505,
-          "observedAt": "2026-12-21T03:19:56Z"
+          "observedAt": "2026-12-21T03:45:06Z"
         }
       ],
       "featured": false
