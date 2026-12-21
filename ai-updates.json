@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:44:54Z",
+  "updatedAt": "2026-12-21T03:19:56Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "158 comments on Hacker News.",
+      "summary": "165 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 522,
-          "comments": 158,
-          "observedAt": "2026-12-21T02:44:54Z"
+          "points": 540,
+          "comments": 165,
+          "observedAt": "2026-12-21T03:19:56Z"
         }
       ],
       "featured": false
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 962,
+          "points": 963,
           "comments": 436,
-          "observedAt": "2026-12-21T02:44:54Z"
+          "observedAt": "2026-12-21T03:19:56Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "504 comments on Hacker News.",
+      "summary": "505 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2084,
-          "comments": 504,
-          "observedAt": "2026-12-21T02:44:54Z"
+          "points": 2085,
+          "comments": 505,
+          "observedAt": "2026-12-21T03:19:56Z"
         }
       ],
       "featured": false
