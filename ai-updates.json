@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:49:21Z",
+  "updatedAt": "2026-12-21T02:21:04Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "145 comments on Hacker News.",
+      "summary": "157 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 469,
-          "comments": 145,
-          "observedAt": "2026-12-21T01:49:21Z"
+          "points": 503,
+          "comments": 157,
+          "observedAt": "2026-12-21T02:21:04Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "227 comments on Hacker News.",
+      "summary": "228 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -58,8 +58,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
           "points": 468,
-          "comments": 227,
-          "observedAt": "2026-12-21T01:02:10Z"
+          "comments": 228,
+          "observedAt": "2026-12-21T02:21:04Z"
         }
       ],
       "featured": false
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 960,
+          "points": 961,
           "comments": 433,
-          "observedAt": "2026-12-21T01:49:21Z"
+          "observedAt": "2026-12-21T02:21:04Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2082,
+          "points": 2083,
           "comments": 504,
-          "observedAt": "2026-12-21T01:49:21Z"
+          "observedAt": "2026-12-21T02:21:04Z"
         }
       ],
       "featured": false
