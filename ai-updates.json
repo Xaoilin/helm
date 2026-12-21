@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:21:04Z",
+  "updatedAt": "2026-12-21T02:44:54Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "157 comments on Hacker News.",
+      "summary": "158 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 503,
-          "comments": 157,
-          "observedAt": "2026-12-21T02:21:04Z"
+          "points": 522,
+          "comments": 158,
+          "observedAt": "2026-12-21T02:44:54Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "433 comments on Hacker News.",
+      "summary": "436 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 961,
-          "comments": 433,
-          "observedAt": "2026-12-21T02:21:04Z"
+          "points": 962,
+          "comments": 436,
+          "observedAt": "2026-12-21T02:44:54Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2083,
+          "points": 2084,
           "comments": 504,
-          "observedAt": "2026-12-21T02:21:04Z"
+          "observedAt": "2026-12-21T02:44:54Z"
         }
       ],
       "featured": false
@@ -253,9 +253,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1690,
+          "points": 1691,
           "comments": 397,
-          "observedAt": "2026-12-21T01:49:21Z"
+          "observedAt": "2026-12-21T02:44:54Z"
         }
       ],
       "featured": false
