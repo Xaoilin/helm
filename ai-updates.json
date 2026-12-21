@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:45:16Z",
+  "updatedAt": "2026-12-21T05:18:07Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "171 comments on Hacker News.",
+      "summary": "173 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 578,
-          "comments": 171,
-          "observedAt": "2026-12-21T04:45:16Z"
+          "points": 587,
+          "comments": 173,
+          "observedAt": "2026-12-21T05:18:07Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2092,
+          "points": 2093,
           "comments": 507,
-          "observedAt": "2026-12-21T04:45:16Z"
+          "observedAt": "2026-12-21T05:18:07Z"
         }
       ],
       "featured": false
@@ -109,7 +109,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "819 comments on Hacker News.",
+      "summary": "823 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -121,8 +121,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
           "points": 812,
-          "comments": 819,
-          "observedAt": "2026-12-21T04:18:37Z"
+          "comments": 823,
+          "observedAt": "2026-12-21T05:18:07Z"
         }
       ],
       "featured": false
