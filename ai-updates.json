@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:45:23Z",
+  "updatedAt": "2026-12-21T18:17:33Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -122,7 +122,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "524 comments on Hacker News.",
+      "summary": "527 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -133,9 +133,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2140,
-          "comments": 524,
-          "observedAt": "2026-12-21T17:45:23Z"
+          "points": 2142,
+          "comments": 527,
+          "observedAt": "2026-12-21T18:17:33Z"
         }
       ],
       "featured": false
@@ -177,7 +177,7 @@
     {
       "id": "f6de8fae77277eeded1f",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "summary": "120 comments on Hacker News.",
+      "summary": "121 comments on Hacker News.",
       "publishedAt": "2026-12-18T19:57:18Z",
       "category": "models",
       "source": {
@@ -189,8 +189,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
           "points": 421,
-          "comments": 120,
-          "observedAt": "2026-12-21T13:16:56Z"
+          "comments": 121,
+          "observedAt": "2026-12-21T18:17:33Z"
         }
       ],
       "featured": false
@@ -209,9 +209,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 575,
+          "points": 581,
           "comments": 62,
-          "observedAt": "2026-12-21T17:45:23Z"
+          "observedAt": "2026-12-21T18:17:33Z"
         }
       ],
       "featured": false
