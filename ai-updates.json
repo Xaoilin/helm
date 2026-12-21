@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:44:54Z",
+  "updatedAt": "2026-12-21T00:38:50Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -46,7 +46,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "429 comments on Hacker News.",
+      "summary": "431 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 953,
-          "comments": 429,
-          "observedAt": "2026-12-20T23:44:54Z"
+          "points": 958,
+          "comments": 431,
+          "observedAt": "2026-12-21T00:38:50Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "502 comments on Hacker News.",
+      "summary": "503 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2074,
-          "comments": 502,
-          "observedAt": "2026-12-20T23:44:54Z"
+          "points": 2078,
+          "comments": 503,
+          "observedAt": "2026-12-21T00:38:50Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "818 comments on Hacker News.",
+      "summary": "819 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 809,
-          "comments": 818,
-          "observedAt": "2026-12-20T23:16:28Z"
+          "points": 810,
+          "comments": 819,
+          "observedAt": "2026-12-21T00:38:50Z"
         }
       ],
       "featured": false
@@ -122,7 +122,7 @@
     {
       "id": "f6de8fae77277eeded1f",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "summary": "118 comments on Hacker News.",
+      "summary": "119 comments on Hacker News.",
       "publishedAt": "2026-12-18T19:57:18Z",
       "category": "models",
       "source": {
@@ -134,8 +134,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
           "points": 420,
-          "comments": 118,
-          "observedAt": "2026-12-20T22:17:24Z"
+          "comments": 119,
+          "observedAt": "2026-12-21T00:38:50Z"
         }
       ],
       "featured": false
