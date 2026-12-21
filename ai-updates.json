@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:45:06Z",
+  "updatedAt": "2026-12-21T04:18:37Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "168 comments on Hacker News.",
+      "summary": "170 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 552,
-          "comments": 168,
-          "observedAt": "2026-12-21T03:45:06Z"
+          "points": 561,
+          "comments": 170,
+          "observedAt": "2026-12-21T04:18:37Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "645af50809bccd5c030f",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "228 comments on Hacker News.",
+      "summary": "229 comments on Hacker News.",
       "publishedAt": "2026-12-20T02:44:21Z",
       "category": "models",
       "source": {
@@ -58,8 +58,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50972876",
           "points": 469,
-          "comments": 228,
-          "observedAt": "2026-12-21T03:45:06Z"
+          "comments": 229,
+          "observedAt": "2026-12-21T04:18:37Z"
         }
       ],
       "featured": false
@@ -78,9 +78,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 965,
+          "points": 966,
           "comments": 436,
-          "observedAt": "2026-12-21T03:45:06Z"
+          "observedAt": "2026-12-21T04:18:37Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2087,
+          "points": 2090,
           "comments": 505,
-          "observedAt": "2026-12-21T03:45:06Z"
+          "observedAt": "2026-12-21T04:18:37Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 811,
+          "points": 812,
           "comments": 819,
-          "observedAt": "2026-12-21T01:49:21Z"
+          "observedAt": "2026-12-21T04:18:37Z"
         }
       ],
       "featured": false
@@ -284,7 +284,7 @@
     {
       "id": "095028da83b4b782b94e",
       "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "summary": "199 comments on Hacker News.",
+      "summary": "200 comments on Hacker News.",
       "publishedAt": "2026-12-17T16:45:43Z",
       "category": "models",
       "source": {
@@ -296,8 +296,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938539",
           "points": 462,
-          "comments": 199,
-          "observedAt": "2026-12-20T16:45:38Z"
+          "comments": 200,
+          "observedAt": "2026-12-21T04:18:37Z"
         }
       ],
       "featured": false
