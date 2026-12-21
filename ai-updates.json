@@ -1,27 +1,6 @@
 {
-  "updatedAt": "2026-12-21T18:17:33Z",
+  "updatedAt": "2026-12-21T18:45:14Z",
   "stories": [
-    {
-      "id": "bbc9f70e777a5d3f8d06",
-      "title": "Introducing Gemini Helium",
-      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-      "publishedAt": "2026-12-18T16:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 827,
-          "comments": 672,
-          "observedAt": "2026-12-21T14:17:21Z"
-        }
-      ],
-      "featured": false
-    },
     {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -70,9 +49,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 831,
+          "points": 832,
           "comments": 230,
-          "observedAt": "2026-12-21T17:45:23Z"
+          "observedAt": "2026-12-21T18:45:14Z"
         }
       ],
       "featured": false
@@ -122,7 +101,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "527 comments on Hacker News.",
+      "summary": "528 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -133,9 +112,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2142,
-          "comments": 527,
-          "observedAt": "2026-12-21T18:17:33Z"
+          "points": 2143,
+          "comments": 528,
+          "observedAt": "2026-12-21T18:45:14Z"
         }
       ],
       "featured": false
@@ -196,6 +175,27 @@
       "featured": false
     },
     {
+      "id": "bbc9f70e777a5d3f8d06",
+      "title": "Gemini Helium",
+      "summary": "672 comments on Hacker News.",
+      "publishedAt": "2026-12-18T16:33:12Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50953587",
+          "points": 827,
+          "comments": 672,
+          "observedAt": "2026-12-21T14:17:21Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
       "summary": "62 comments on Hacker News.",
@@ -209,9 +209,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 581,
+          "points": 586,
           "comments": 62,
-          "observedAt": "2026-12-21T18:17:33Z"
+          "observedAt": "2026-12-21T18:45:14Z"
         }
       ],
       "featured": false
