@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:20:47Z",
+  "updatedAt": "2026-12-21T09:45:07Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "120 comments on Hacker News.",
+      "summary": "121 comments on Hacker News.",
       "publishedAt": "2026-12-21T01:30:52Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 545,
-          "comments": 120,
-          "observedAt": "2026-12-21T09:20:47Z"
+          "points": 546,
+          "comments": 121,
+          "observedAt": "2026-12-21T09:45:07Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "188 comments on Hacker News.",
+      "summary": "189 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 763,
-          "comments": 188,
-          "observedAt": "2026-12-21T09:20:47Z"
+          "points": 767,
+          "comments": 189,
+          "observedAt": "2026-12-21T09:45:07Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2116,
+          "points": 2118,
           "comments": 512,
-          "observedAt": "2026-12-21T09:20:47Z"
+          "observedAt": "2026-12-21T09:45:07Z"
         }
       ],
       "featured": false
@@ -130,7 +130,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "823 comments on Hacker News.",
+      "summary": "824 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -141,9 +141,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 814,
-          "comments": 823,
-          "observedAt": "2026-12-21T07:45:22Z"
+          "points": 815,
+          "comments": 824,
+          "observedAt": "2026-12-21T09:45:07Z"
         }
       ],
       "featured": false
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 457,
+          "points": 462,
           "comments": 52,
-          "observedAt": "2026-12-21T09:20:47Z"
+          "observedAt": "2026-12-21T09:45:07Z"
         }
       ],
       "featured": false
