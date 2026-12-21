@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:16:03Z",
+  "updatedAt": "2026-12-21T22:44:51Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 562,
+          "points": 563,
           "comments": 129,
-          "observedAt": "2026-12-21T22:16:03Z"
+          "observedAt": "2026-12-21T22:44:51Z"
         }
       ],
       "featured": false
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 985,
+          "points": 987,
           "comments": 449,
-          "observedAt": "2026-12-21T22:16:03Z"
+          "observedAt": "2026-12-21T22:44:51Z"
         }
       ],
       "featured": false
@@ -276,7 +276,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "62 comments on Hacker News.",
+      "summary": "63 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -287,9 +287,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 589,
-          "comments": 62,
-          "observedAt": "2026-12-21T21:15:04Z"
+          "points": 590,
+          "comments": 63,
+          "observedAt": "2026-12-21T22:44:51Z"
         }
       ],
       "featured": false
