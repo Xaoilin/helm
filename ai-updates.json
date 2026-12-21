@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:16:09Z",
+  "updatedAt": "2026-12-21T10:45:01Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "121 comments on Hacker News.",
+      "summary": "122 comments on Hacker News.",
       "publishedAt": "2026-12-21T01:30:52Z",
       "category": "models",
       "source": {
@@ -37,8 +37,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
           "points": 546,
-          "comments": 121,
-          "observedAt": "2026-12-21T09:45:07Z"
+          "comments": 122,
+          "observedAt": "2026-12-21T10:45:01Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "190 comments on Hacker News.",
+      "summary": "193 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 777,
-          "comments": 190,
-          "observedAt": "2026-12-21T10:16:09Z"
+          "points": 783,
+          "comments": 193,
+          "observedAt": "2026-12-21T10:45:01Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 975,
+          "points": 977,
           "comments": 442,
-          "observedAt": "2026-12-21T10:16:09Z"
+          "observedAt": "2026-12-21T10:45:01Z"
         }
       ],
       "featured": false
@@ -109,7 +109,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "512 comments on Hacker News.",
+      "summary": "513 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2119,
-          "comments": 512,
-          "observedAt": "2026-12-21T10:16:09Z"
+          "points": 2120,
+          "comments": 513,
+          "observedAt": "2026-12-21T10:45:01Z"
         }
       ],
       "featured": false
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 474,
+          "points": 482,
           "comments": 53,
-          "observedAt": "2026-12-21T10:16:09Z"
+          "observedAt": "2026-12-21T10:45:01Z"
         }
       ],
       "featured": false
@@ -295,9 +295,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1691,
+          "points": 1692,
           "comments": 398,
-          "observedAt": "2026-12-21T06:30:25Z"
+          "observedAt": "2026-12-21T10:45:01Z"
         }
       ],
       "featured": false
@@ -305,7 +305,7 @@
     {
       "id": "dba874626752be32ec1e",
       "title": "Claude Conjectures",
-      "summary": "409 comments on Hacker News.",
+      "summary": "410 comments on Hacker News.",
       "publishedAt": "2026-12-17T17:05:34Z",
       "category": "models",
       "source": {
@@ -317,8 +317,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
           "points": 675,
-          "comments": 409,
-          "observedAt": "2026-12-20T21:15:45Z"
+          "comments": 410,
+          "observedAt": "2026-12-21T10:45:01Z"
         }
       ],
       "featured": false
