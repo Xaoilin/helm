@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:17:21Z",
+  "updatedAt": "2026-12-21T14:45:34Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -25,7 +25,7 @@
     {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "124 comments on Hacker News.",
+      "summary": "125 comments on Hacker News.",
       "publishedAt": "2026-12-21T01:30:52Z",
       "category": "models",
       "source": {
@@ -37,8 +37,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
           "points": 555,
-          "comments": 124,
-          "observedAt": "2026-12-21T13:44:59Z"
+          "comments": 125,
+          "observedAt": "2026-12-21T14:45:34Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "219 comments on Hacker News.",
+      "summary": "224 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 818,
-          "comments": 219,
-          "observedAt": "2026-12-21T14:17:21Z"
+          "points": 822,
+          "comments": 224,
+          "observedAt": "2026-12-21T14:45:34Z"
         }
       ],
       "featured": false
@@ -88,7 +88,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "444 comments on Hacker News.",
+      "summary": "445 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -100,8 +100,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
           "points": 981,
-          "comments": 444,
-          "observedAt": "2026-12-21T13:44:59Z"
+          "comments": 445,
+          "observedAt": "2026-12-21T14:45:34Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2132,
+          "points": 2135,
           "comments": 519,
-          "observedAt": "2026-12-21T14:17:21Z"
+          "observedAt": "2026-12-21T14:45:34Z"
         }
       ],
       "featured": false
@@ -185,7 +185,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "56 comments on Hacker News.",
+      "summary": "58 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 543,
-          "comments": 56,
-          "observedAt": "2026-12-21T14:17:21Z"
+          "points": 547,
+          "comments": 58,
+          "observedAt": "2026-12-21T14:45:34Z"
         }
       ],
       "featured": false
