@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:16:25Z",
+  "updatedAt": "2026-12-21T20:45:13Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 560,
+          "points": 561,
           "comments": 127,
-          "observedAt": "2026-12-21T20:16:25Z"
+          "observedAt": "2026-12-21T20:45:13Z"
         }
       ],
       "featured": false
@@ -137,7 +137,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "235 comments on Hacker News.",
+      "summary": "236 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -148,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 838,
-          "comments": 235,
-          "observedAt": "2026-12-21T20:16:25Z"
+          "points": 840,
+          "comments": 236,
+          "observedAt": "2026-12-21T20:45:13Z"
         }
       ],
       "featured": false
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 983,
+          "points": 984,
           "comments": 449,
-          "observedAt": "2026-12-21T20:16:25Z"
+          "observedAt": "2026-12-21T20:45:13Z"
         }
       ],
       "featured": false
@@ -211,9 +211,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2144,
+          "points": 2146,
           "comments": 528,
-          "observedAt": "2026-12-21T19:15:16Z"
+          "observedAt": "2026-12-21T20:45:13Z"
         }
       ],
       "featured": false
@@ -221,7 +221,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "824 comments on Hacker News.",
+      "summary": "826 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -233,8 +233,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
           "points": 823,
-          "comments": 824,
-          "observedAt": "2026-12-21T20:16:25Z"
+          "comments": 826,
+          "observedAt": "2026-12-21T20:45:13Z"
         }
       ],
       "featured": false
