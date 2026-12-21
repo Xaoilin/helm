@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:45:23Z",
+  "updatedAt": "2026-12-21T13:16:56Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 554,
+          "points": 555,
           "comments": 122,
-          "observedAt": "2026-12-21T12:45:23Z"
+          "observedAt": "2026-12-21T13:16:56Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "198 comments on Hacker News.",
+      "summary": "204 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 808,
-          "comments": 198,
-          "observedAt": "2026-12-21T12:45:23Z"
+          "points": 810,
+          "comments": 204,
+          "observedAt": "2026-12-21T13:16:56Z"
         }
       ],
       "featured": false
@@ -99,9 +99,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 978,
+          "points": 979,
           "comments": 443,
-          "observedAt": "2026-12-21T11:44:57Z"
+          "observedAt": "2026-12-21T13:16:56Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2127,
+          "points": 2128,
           "comments": 514,
-          "observedAt": "2026-12-21T12:45:23Z"
+          "observedAt": "2026-12-21T13:16:56Z"
         }
       ],
       "featured": false
@@ -164,7 +164,7 @@
     {
       "id": "f6de8fae77277eeded1f",
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "summary": "119 comments on Hacker News.",
+      "summary": "120 comments on Hacker News.",
       "publishedAt": "2026-12-18T19:57:18Z",
       "category": "models",
       "source": {
@@ -176,8 +176,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50956530",
           "points": 421,
-          "comments": 119,
-          "observedAt": "2026-12-21T01:02:10Z"
+          "comments": 120,
+          "observedAt": "2026-12-21T13:16:56Z"
         }
       ],
       "featured": false
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 521,
+          "points": 531,
           "comments": 56,
-          "observedAt": "2026-12-21T12:45:23Z"
+          "observedAt": "2026-12-21T13:16:56Z"
         }
       ],
       "featured": false
