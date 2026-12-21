@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-21T19:15:16Z",
+  "updatedAt": "2026-12-21T19:45:03Z",
   "stories": [
+    {
+      "id": "0c7300ed7ce46c3dfeae",
+      "title": "Claude Platform: Claude Sonnet 5.6",
+      "summary": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input…",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6"
+      },
+      "discussions": [],
+      "featured": true
+    },
+    {
+      "id": "3d649051b4401d2fcdca",
+      "title": "Claude Platform: Claude Opus 5.6",
+      "summary": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input…",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6"
+      },
+      "discussions": [],
+      "featured": true
+    },
     {
       "id": "bbc9f70e777a5d3f8d06",
       "title": "Introducing Gemini Helium",
@@ -20,6 +46,19 @@
           "observedAt": "2026-12-21T14:17:21Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "1609549fe24c1d29c73b",
+      "title": "Claude Code v2.1.354",
+      "summary": "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added…",
+      "publishedAt": "2026-12-21T19:35:06Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -44,6 +83,32 @@
       "featured": false
     },
     {
+      "id": "c48f58392883d6228641",
+      "title": "Claude Platform: Thinking titles",
+      "summary": "We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claude is…",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#thinking-titles"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "c45cb8287e2c7bdd78e1",
+      "title": "Claude Platform: Structured outputs later models",
+      "summary": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason…",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "03b3d82709fb1190ac53",
       "title": "Claude Platform: Academy enrollments",
       "summary": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.…",
@@ -59,7 +124,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "234 comments on Hacker News.",
+      "summary": "235 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -70,9 +135,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 833,
-          "comments": 234,
-          "observedAt": "2026-12-21T19:15:16Z"
+          "points": 836,
+          "comments": 235,
+          "observedAt": "2026-12-21T19:45:03Z"
         }
       ],
       "featured": false
@@ -101,7 +166,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "448 comments on Hacker News.",
+      "summary": "449 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -112,9 +177,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 981,
-          "comments": 448,
-          "observedAt": "2026-12-21T17:15:21Z"
+          "points": 982,
+          "comments": 449,
+          "observedAt": "2026-12-21T19:45:03Z"
         }
       ],
       "featured": false
@@ -329,9 +394,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50938868",
-          "points": 676,
+          "points": 677,
           "comments": 410,
-          "observedAt": "2026-12-21T15:44:53Z"
+          "observedAt": "2026-12-21T19:45:03Z"
         }
       ],
       "featured": false
@@ -426,88 +491,6 @@
       "source": {
         "label": "Google DeepMind",
         "url": "https://deepmind.google/blog/introducing-gemini-helium/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "32376f983eb9989b0095",
-      "title": "I don't want your Claude output",
-      "summary": "850 comments on Hacker News.",
-      "publishedAt": "2026-12-16T23:28:40Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50927814"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50927814",
-          "preview": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No…",
-          "points": 1917,
-          "comments": 850,
-          "observedAt": "2026-12-21T17:45:23Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "5ead5662b18e297ff0ad",
-      "title": "Claude Code v2.1.351",
-      "summary": "Bug fixes and reliability improvements",
-      "publishedAt": "2026-12-16T23:15:14Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "426d0015ac9915237d67",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-16T20:03:38Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50925298",
-          "points": 362,
-          "comments": 142,
-          "observedAt": "2026-12-18T19:15:06Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "6992a219ca332afb7fba",
-      "title": "Claude Code v2.1.350",
-      "summary": "Bug fixes and reliability improvements",
-      "publishedAt": "2026-12-16T19:45:09Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "a1e774bd9fee4b3c3351",
-      "title": "Claude Code v2.1.349",
-      "summary": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added…",
-      "publishedAt": "2026-12-16T18:15:07Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
       },
       "discussions": [],
       "featured": false
