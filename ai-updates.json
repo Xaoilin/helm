@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:45:01Z",
+  "updatedAt": "2026-12-21T11:15:21Z",
   "stories": [
     {
       "id": "bbc9f70e777a5d3f8d06",
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 546,
+          "points": 549,
           "comments": 122,
-          "observedAt": "2026-12-21T10:45:01Z"
+          "observedAt": "2026-12-21T11:15:21Z"
         }
       ],
       "featured": false
@@ -57,9 +57,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 783,
+          "points": 787,
           "comments": 193,
-          "observedAt": "2026-12-21T10:45:01Z"
+          "observedAt": "2026-12-21T11:15:21Z"
         }
       ],
       "featured": false
@@ -120,9 +120,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2120,
+          "points": 2122,
           "comments": 513,
-          "observedAt": "2026-12-21T10:45:01Z"
+          "observedAt": "2026-12-21T11:15:21Z"
         }
       ],
       "featured": false
@@ -141,9 +141,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
-          "points": 815,
+          "points": 817,
           "comments": 824,
-          "observedAt": "2026-12-21T09:45:07Z"
+          "observedAt": "2026-12-21T11:15:21Z"
         }
       ],
       "featured": false
@@ -185,7 +185,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "53 comments on Hacker News.",
+      "summary": "54 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -196,9 +196,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 482,
-          "comments": 53,
-          "observedAt": "2026-12-21T10:45:01Z"
+          "points": 489,
+          "comments": 54,
+          "observedAt": "2026-12-21T11:15:21Z"
         }
       ],
       "featured": false
