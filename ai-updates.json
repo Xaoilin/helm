@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:19:16Z",
+  "updatedAt": "2026-12-22T08:45:19Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -64,7 +64,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "206 comments on Hacker News.",
+      "summary": "225 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 542,
-          "comments": 206,
-          "observedAt": "2026-12-22T08:19:16Z"
+          "points": 580,
+          "comments": 225,
+          "observedAt": "2026-12-22T08:45:19Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "104 comments on Hacker News.",
+      "summary": "110 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 513,
-          "comments": 104,
-          "observedAt": "2026-12-22T08:19:16Z"
+          "points": 531,
+          "comments": 110,
+          "observedAt": "2026-12-22T08:45:19Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "241 comments on Hacker News.",
+      "summary": "246 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 684,
-          "comments": 241,
-          "observedAt": "2026-12-22T08:19:16Z"
+          "points": 694,
+          "comments": 246,
+          "observedAt": "2026-12-22T08:45:19Z"
         }
       ],
       "featured": false
@@ -290,7 +290,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "532 comments on Hacker News.",
+      "summary": "533 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -302,8 +302,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
           "points": 2151,
-          "comments": 532,
-          "observedAt": "2026-12-22T07:45:04Z"
+          "comments": 533,
+          "observedAt": "2026-12-22T08:45:19Z"
         }
       ],
       "featured": false
