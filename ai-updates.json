@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:16:22Z",
+  "updatedAt": "2026-12-22T10:45:14Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "150 comments on Hacker News.",
+      "summary": "168 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 596,
-          "comments": 150,
-          "observedAt": "2026-12-22T10:16:22Z"
+          "points": 655,
+          "comments": 168,
+          "observedAt": "2026-12-22T10:45:14Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "284 comments on Hacker News.",
+      "summary": "305 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 680,
-          "comments": 284,
-          "observedAt": "2026-12-22T10:16:22Z"
+          "points": 714,
+          "comments": 305,
+          "observedAt": "2026-12-22T10:45:14Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "117 comments on Hacker News.",
+      "summary": "123 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -117,9 +117,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 607,
-          "comments": 117,
-          "observedAt": "2026-12-22T10:16:22Z"
+          "points": 627,
+          "comments": 123,
+          "observedAt": "2026-12-22T10:45:14Z"
         }
       ],
       "featured": false
@@ -127,7 +127,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "72 comments on Hacker News.",
+      "summary": "73 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -138,9 +138,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 460,
-          "comments": 72,
-          "observedAt": "2026-12-22T10:16:22Z"
+          "points": 472,
+          "comments": 73,
+          "observedAt": "2026-12-22T10:45:14Z"
         }
       ],
       "featured": false
@@ -160,9 +160,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 750,
+          "points": 762,
           "comments": 249,
-          "observedAt": "2026-12-22T10:16:22Z"
+          "observedAt": "2026-12-22T10:45:14Z"
         }
       ],
       "featured": false
