@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:44:53Z",
+  "updatedAt": "2026-12-22T18:18:09Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,9 +49,30 @@
       "featured": false
     },
     {
+      "id": "2a519ed88fc78ce24f5d",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "summary": "108 comments on Hacker News.",
+      "publishedAt": "2026-12-22T15:58:09Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://mistral.ai/news/mistral-discovery/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51008586",
+          "points": 545,
+          "comments": 108,
+          "observedAt": "2026-12-22T18:18:09Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "413 comments on Hacker News.",
+      "summary": "426 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -63,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 921,
-          "comments": 413,
-          "observedAt": "2026-12-22T17:44:53Z"
+          "points": 964,
+          "comments": 426,
+          "observedAt": "2026-12-22T18:18:09Z"
         }
       ],
       "featured": false
@@ -73,7 +94,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "443 comments on Hacker News.",
+      "summary": "454 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -84,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1449,
-          "comments": 443,
-          "observedAt": "2026-12-22T17:44:53Z"
+          "points": 1482,
+          "comments": 454,
+          "observedAt": "2026-12-22T18:18:09Z"
         }
       ],
       "featured": false
@@ -107,7 +128,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "544 comments on Hacker News.",
+      "summary": "561 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -118,9 +139,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1086,
-          "comments": 544,
-          "observedAt": "2026-12-22T17:44:53Z"
+          "points": 1114,
+          "comments": 561,
+          "observedAt": "2026-12-22T18:18:09Z"
         }
       ],
       "featured": false
@@ -128,7 +149,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "161 comments on Hacker News.",
+      "summary": "166 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -139,9 +160,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 851,
-          "comments": 161,
-          "observedAt": "2026-12-22T17:44:53Z"
+          "points": 866,
+          "comments": 166,
+          "observedAt": "2026-12-22T18:18:09Z"
         }
       ],
       "featured": false
@@ -149,7 +170,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "102 comments on Hacker News.",
+      "summary": "103 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -160,11 +181,24 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 675,
-          "comments": 102,
-          "observedAt": "2026-12-22T17:44:53Z"
+          "points": 688,
+          "comments": 103,
+          "observedAt": "2026-12-22T18:18:09Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "212289893f35bd28ec4a",
+      "title": "Claude Platform: Resumption",
+      "summary": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or…",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#resumption"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -182,9 +216,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 912,
+          "points": 917,
           "comments": 261,
-          "observedAt": "2026-12-22T17:44:53Z"
+          "observedAt": "2026-12-22T18:18:09Z"
         }
       ],
       "featured": false
@@ -441,9 +475,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 596,
+          "points": 597,
           "comments": 66,
-          "observedAt": "2026-12-22T16:17:36Z"
+          "observedAt": "2026-12-22T18:18:09Z"
         }
       ],
       "featured": false
@@ -483,32 +517,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "60d906334cd59b2267d1",
-      "title": "Claude Platform: Mcp tool images beta",
-      "summary": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that…",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "30bc467cf00aa22895aa",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of…",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "category": "research",
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/faster-inference-with-etched"
       },
       "discussions": [],
       "featured": false
