@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:17:07Z",
+  "updatedAt": "2026-12-22T14:45:03Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "308 comments on Hacker News.",
+      "summary": "318 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 691,
-          "comments": 308,
-          "observedAt": "2026-12-22T14:17:07Z"
+          "points": 726,
+          "comments": 318,
+          "observedAt": "2026-12-22T14:45:03Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "289 comments on Hacker News.",
+      "summary": "320 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1105,
-          "comments": 289,
-          "observedAt": "2026-12-22T14:17:07Z"
+          "points": 1167,
+          "comments": 320,
+          "observedAt": "2026-12-22T14:45:03Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "450 comments on Hacker News.",
+      "summary": "455 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 900,
-          "comments": 450,
-          "observedAt": "2026-12-22T14:17:07Z"
+          "points": 931,
+          "comments": 455,
+          "observedAt": "2026-12-22T14:45:03Z"
         }
       ],
       "featured": false
@@ -139,9 +139,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 752,
+          "points": 769,
           "comments": 145,
-          "observedAt": "2026-12-22T14:17:07Z"
+          "observedAt": "2026-12-22T14:45:03Z"
         }
       ],
       "featured": false
@@ -149,7 +149,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "90 comments on Hacker News.",
+      "summary": "94 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -160,9 +160,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 581,
-          "comments": 90,
-          "observedAt": "2026-12-22T14:17:07Z"
+          "points": 591,
+          "comments": 94,
+          "observedAt": "2026-12-22T14:45:03Z"
         }
       ],
       "featured": false
@@ -170,7 +170,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "255 comments on Hacker News.",
+      "summary": "256 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -182,9 +182,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 847,
-          "comments": 255,
-          "observedAt": "2026-12-22T14:17:07Z"
+          "points": 856,
+          "comments": 256,
+          "observedAt": "2026-12-22T14:45:03Z"
         }
       ],
       "featured": false
@@ -291,7 +291,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "240 comments on Hacker News.",
+      "summary": "241 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -303,8 +303,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
           "points": 847,
-          "comments": 240,
-          "observedAt": "2026-12-22T03:17:49Z"
+          "comments": 241,
+          "observedAt": "2026-12-22T14:45:03Z"
         }
       ],
       "featured": false
