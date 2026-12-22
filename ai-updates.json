@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:15:06Z",
+  "updatedAt": "2026-12-22T11:45:03Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "180 comments on Hacker News.",
+      "summary": "193 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 708,
-          "comments": 180,
-          "observedAt": "2026-12-22T11:15:06Z"
+          "points": 748,
+          "comments": 193,
+          "observedAt": "2026-12-22T11:45:03Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "323 comments on Hacker News.",
+      "summary": "337 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 740,
-          "comments": 323,
-          "observedAt": "2026-12-22T11:15:06Z"
+          "points": 760,
+          "comments": 337,
+          "observedAt": "2026-12-22T11:45:03Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "127 comments on Hacker News.",
+      "summary": "129 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -117,9 +117,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 645,
-          "comments": 127,
-          "observedAt": "2026-12-22T11:15:06Z"
+          "points": 657,
+          "comments": 129,
+          "observedAt": "2026-12-22T11:45:03Z"
         }
       ],
       "featured": false
@@ -127,7 +127,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "78 comments on Hacker News.",
+      "summary": "79 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -138,9 +138,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 490,
-          "comments": 78,
-          "observedAt": "2026-12-22T11:15:06Z"
+          "points": 504,
+          "comments": 79,
+          "observedAt": "2026-12-22T11:45:03Z"
         }
       ],
       "featured": false
@@ -148,7 +148,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "249 comments on Hacker News.",
+      "summary": "251 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -160,9 +160,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 774,
-          "comments": 249,
-          "observedAt": "2026-12-22T11:15:06Z"
+          "points": 783,
+          "comments": 251,
+          "observedAt": "2026-12-22T11:45:03Z"
         }
       ],
       "featured": false
@@ -343,9 +343,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2151,
+          "points": 2152,
           "comments": 534,
-          "observedAt": "2026-12-22T10:16:22Z"
+          "observedAt": "2026-12-22T11:45:03Z"
         }
       ],
       "featured": false
