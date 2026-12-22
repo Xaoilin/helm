@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:45:21Z",
+  "updatedAt": "2026-12-22T10:16:22Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "146 comments on Hacker News.",
+      "summary": "150 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 532,
-          "comments": 146,
-          "observedAt": "2026-12-22T09:45:21Z"
+          "points": 596,
+          "comments": 150,
+          "observedAt": "2026-12-22T10:16:22Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "268 comments on Hacker News.",
+      "summary": "284 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 649,
-          "comments": 268,
-          "observedAt": "2026-12-22T09:45:21Z"
+          "points": 680,
+          "comments": 284,
+          "observedAt": "2026-12-22T10:16:22Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "114 comments on Hacker News.",
+      "summary": "117 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -117,9 +117,30 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 575,
-          "comments": 114,
-          "observedAt": "2026-12-22T09:45:21Z"
+          "points": 607,
+          "comments": 117,
+          "observedAt": "2026-12-22T10:16:22Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "96f349ad0804e67be952",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "72 comments on Hacker News.",
+      "publishedAt": "2026-12-22T00:09:39Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50999634",
+          "points": 460,
+          "comments": 72,
+          "observedAt": "2026-12-22T10:16:22Z"
         }
       ],
       "featured": false
@@ -127,7 +148,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "248 comments on Hacker News.",
+      "summary": "249 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -139,9 +160,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 735,
-          "comments": 248,
-          "observedAt": "2026-12-22T09:45:21Z"
+          "points": 750,
+          "comments": 249,
+          "observedAt": "2026-12-22T10:16:22Z"
         }
       ],
       "featured": false
@@ -311,7 +332,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "533 comments on Hacker News.",
+      "summary": "534 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -323,8 +344,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
           "points": 2151,
-          "comments": 533,
-          "observedAt": "2026-12-22T08:45:19Z"
+          "comments": 534,
+          "observedAt": "2026-12-22T10:16:22Z"
         }
       ],
       "featured": false
@@ -481,27 +502,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "12be5a024826a8201fa2",
-      "title": "Mistral 5 Nano and Flash",
-      "summary": "398 comments on Hacker News.",
-      "publishedAt": "2026-12-17T18:33:57Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://mistral.ai/news/mistral-5/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50940325",
-          "points": 1696,
-          "comments": 398,
-          "observedAt": "2026-12-21T23:44:56Z"
-        }
-      ],
       "featured": false
     }
   ]
