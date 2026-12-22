@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:45:22Z",
+  "updatedAt": "2026-12-22T05:16:48Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 563,
+          "points": 587,
           "comments": 229,
-          "observedAt": "2026-12-22T04:45:22Z"
+          "observedAt": "2026-12-22T05:16:48Z"
         }
       ],
       "featured": false
