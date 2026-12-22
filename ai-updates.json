@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:45:19Z",
+  "updatedAt": "2026-12-22T09:17:15Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,6 +49,27 @@
       "featured": false
     },
     {
+      "id": "de3e0e2f43ddf24e52cb",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "summary": "135 comments on Hacker News.",
+      "publishedAt": "2026-12-22T06:05:14Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51002442",
+          "points": 480,
+          "comments": 135,
+          "observedAt": "2026-12-22T09:17:15Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "8fbd812baa4231aec666",
       "title": "Claude Code v2.1.355",
       "summary": "Bug fixes and reliability improvements",
@@ -64,7 +85,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "225 comments on Hacker News.",
+      "summary": "254 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -75,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 580,
-          "comments": 225,
-          "observedAt": "2026-12-22T08:45:19Z"
+          "points": 617,
+          "comments": 254,
+          "observedAt": "2026-12-22T09:17:15Z"
         }
       ],
       "featured": false
@@ -85,7 +106,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "110 comments on Hacker News.",
+      "summary": "112 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -96,9 +117,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 531,
-          "comments": 110,
-          "observedAt": "2026-12-22T08:45:19Z"
+          "points": 553,
+          "comments": 112,
+          "observedAt": "2026-12-22T09:17:15Z"
         }
       ],
       "featured": false
@@ -106,7 +127,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "246 comments on Hacker News.",
+      "summary": "247 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -118,9 +139,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 694,
-          "comments": 246,
-          "observedAt": "2026-12-22T08:45:19Z"
+          "points": 715,
+          "comments": 247,
+          "observedAt": "2026-12-22T09:17:15Z"
         }
       ],
       "featured": false
@@ -377,9 +398,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 594,
+          "points": 595,
           "comments": 65,
-          "observedAt": "2026-12-22T03:17:49Z"
+          "observedAt": "2026-12-22T09:17:15Z"
         }
       ],
       "featured": false
@@ -479,27 +500,6 @@
           "points": 1696,
           "comments": 398,
           "observedAt": "2026-12-21T23:44:56Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "dba874626752be32ec1e",
-      "title": "Claude Conjectures",
-      "summary": "410 comments on Hacker News.",
-      "publishedAt": "2026-12-17T17:05:34Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.anthropic.com/conjectures"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50938868",
-          "points": 677,
-          "comments": 410,
-          "observedAt": "2026-12-21T19:45:03Z"
         }
       ],
       "featured": false
