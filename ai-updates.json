@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:45:26Z",
+  "updatedAt": "2026-12-22T06:24:06Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,9 +49,22 @@
       "featured": false
     },
     {
+      "id": "8fbd812baa4231aec666",
+      "title": "Claude Code v2.1.355",
+      "summary": "Bug fixes and reliability improvements",
+      "publishedAt": "2026-12-22T05:55:45Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "231 comments on Hacker News.",
+      "summary": "233 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -63,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 598,
-          "comments": 231,
-          "observedAt": "2026-12-22T05:45:26Z"
+          "points": 625,
+          "comments": 233,
+          "observedAt": "2026-12-22T06:24:06Z"
         }
       ],
       "featured": false
@@ -225,9 +238,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 989,
+          "points": 990,
           "comments": 451,
-          "observedAt": "2026-12-22T03:45:12Z"
+          "observedAt": "2026-12-22T06:24:06Z"
         }
       ],
       "featured": false
@@ -235,7 +248,7 @@
     {
       "id": "da8a37e0b4973d676edf",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "529 comments on Hacker News.",
+      "summary": "532 comments on Hacker News.",
       "publishedAt": "2026-12-19T16:14:51Z",
       "category": "models",
       "source": {
@@ -247,8 +260,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50966598",
           "points": 2150,
-          "comments": 529,
-          "observedAt": "2026-12-22T03:17:49Z"
+          "comments": 532,
+          "observedAt": "2026-12-22T06:24:06Z"
         }
       ],
       "featured": false
@@ -489,19 +502,6 @@
           "observedAt": "2026-12-17T19:14:45Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "e473da134c3401e85683",
-      "title": "Claude Platform: Enterprise frontier safeguards for your customers",
-      "summary": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise…",
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
