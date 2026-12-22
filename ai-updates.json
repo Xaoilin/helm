@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:15:00Z",
+  "updatedAt": "2026-12-22T19:45:19Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,6 +49,19 @@
       "featured": false
     },
     {
+      "id": "c05100c725de54f9b182",
+      "title": "How we got Gemini back to the frontier",
+      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "publishedAt": "2026-12-22T19:20:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "485b3725f878d0a2ea3e",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial…",
@@ -77,7 +90,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "144 comments on Hacker News.",
+      "summary": "168 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -88,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 746,
-          "comments": 144,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "points": 829,
+          "comments": 168,
+          "observedAt": "2026-12-22T19:45:19Z"
         }
       ],
       "featured": false
@@ -98,7 +111,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "445 comments on Hacker News.",
+      "summary": "451 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -110,9 +123,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1032,
-          "comments": 445,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "points": 1070,
+          "comments": 451,
+          "observedAt": "2026-12-22T19:45:19Z"
         }
       ],
       "featured": false
@@ -120,7 +133,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "464 comments on Hacker News.",
+      "summary": "471 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -131,9 +144,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1542,
-          "comments": 464,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "points": 1566,
+          "comments": 471,
+          "observedAt": "2026-12-22T19:45:19Z"
         }
       ],
       "featured": false
@@ -154,7 +167,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "581 comments on Hacker News.",
+      "summary": "594 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -165,9 +178,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1147,
-          "comments": 581,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "points": 1159,
+          "comments": 594,
+          "observedAt": "2026-12-22T19:45:19Z"
         }
       ],
       "featured": false
@@ -175,7 +188,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "168 comments on Hacker News.",
+      "summary": "172 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -186,9 +199,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 871,
-          "comments": 168,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "points": 874,
+          "comments": 172,
+          "observedAt": "2026-12-22T19:45:19Z"
         }
       ],
       "featured": false
@@ -196,7 +209,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "108 comments on Hacker News.",
+      "summary": "109 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -207,9 +220,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 692,
-          "comments": 108,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "points": 694,
+          "comments": 109,
+          "observedAt": "2026-12-22T19:45:19Z"
         }
       ],
       "featured": false
@@ -228,9 +241,22 @@
       "featured": false
     },
     {
+      "id": "49afd908cdaf4f3cf937",
+      "title": "Claude Platform: Claude tag bundle credentials and domains",
+      "summary": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in…",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Claude Platform",
+        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "263 comments on Hacker News.",
+      "summary": "265 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -242,9 +268,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 921,
-          "comments": 263,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "points": 924,
+          "comments": 265,
+          "observedAt": "2026-12-22T19:45:19Z"
         }
       ],
       "featured": false
@@ -485,40 +511,6 @@
           "observedAt": "2026-12-22T03:45:12Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "a618081ed92c5b7c4984",
-      "title": "Mistral 5 Architecture Notes",
-      "summary": "67 comments on Hacker News.",
-      "publishedAt": "2026-12-18T14:51:24Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 597,
-          "comments": 67,
-          "observedAt": "2026-12-22T19:15:00Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "88f5bfc0a828ea1a25fb",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "publishedAt": "2026-12-18T11:30:00Z",
-      "category": "research",
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/human-oversight-of-ai-research"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
