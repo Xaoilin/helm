@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:14:45Z",
+  "updatedAt": "2026-12-22T21:45:26Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -90,7 +90,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "249 comments on Hacker News.",
+      "summary": "252 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -101,9 +101,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 540,
-          "comments": 249,
-          "observedAt": "2026-12-22T21:14:45Z"
+          "points": 559,
+          "comments": 252,
+          "observedAt": "2026-12-22T21:45:26Z"
         }
       ],
       "featured": false
@@ -111,7 +111,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "211 comments on Hacker News.",
+      "summary": "218 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -122,9 +122,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1015,
-          "comments": 211,
-          "observedAt": "2026-12-22T21:14:45Z"
+          "points": 1072,
+          "comments": 218,
+          "observedAt": "2026-12-22T21:45:26Z"
         }
       ],
       "featured": false
@@ -132,7 +132,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "476 comments on Hacker News.",
+      "summary": "487 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -144,9 +144,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1155,
-          "comments": 476,
-          "observedAt": "2026-12-22T21:14:45Z"
+          "points": 1186,
+          "comments": 487,
+          "observedAt": "2026-12-22T21:45:26Z"
         }
       ],
       "featured": false
@@ -154,7 +154,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "491 comments on Hacker News.",
+      "summary": "499 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -165,9 +165,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1627,
-          "comments": 491,
-          "observedAt": "2026-12-22T21:14:45Z"
+          "points": 1649,
+          "comments": 499,
+          "observedAt": "2026-12-22T21:45:26Z"
         }
       ],
       "featured": false
@@ -188,7 +188,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "610 comments on Hacker News.",
+      "summary": "617 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -199,9 +199,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1171,
-          "comments": 610,
-          "observedAt": "2026-12-22T21:14:45Z"
+          "points": 1172,
+          "comments": 617,
+          "observedAt": "2026-12-22T21:45:26Z"
         }
       ],
       "featured": false
@@ -325,7 +325,7 @@
     {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "131 comments on Hacker News.",
+      "summary": "134 comments on Hacker News.",
       "publishedAt": "2026-12-21T01:30:52Z",
       "category": "models",
       "source": {
@@ -337,8 +337,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
           "points": 568,
-          "comments": 131,
-          "observedAt": "2026-12-22T19:15:00Z"
+          "comments": 134,
+          "observedAt": "2026-12-22T21:45:26Z"
         }
       ],
       "featured": false
