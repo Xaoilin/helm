@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:47:31Z",
+  "updatedAt": "2026-12-22T07:17:21Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,6 +62,48 @@
       "featured": false
     },
     {
+      "id": "768fca9ff48d45f5ec3f",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "summary": "181 comments on Hacker News.",
+      "publishedAt": "2026-12-22T02:18:16Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51000839",
+          "points": 458,
+          "comments": 181,
+          "observedAt": "2026-12-22T07:17:21Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "a90d0a8a8fc9e892cea7",
+      "title": "Kimi K3.2 Flash",
+      "summary": "94 comments on Hacker News.",
+      "publishedAt": "2026-12-22T02:10:43Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51000756",
+          "points": 459,
+          "comments": 94,
+          "observedAt": "2026-12-22T07:17:21Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
       "summary": "238 comments on Hacker News.",
@@ -76,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 635,
+          "points": 649,
           "comments": 238,
-          "observedAt": "2026-12-22T06:47:31Z"
+          "observedAt": "2026-12-22T07:17:21Z"
         }
       ],
       "featured": false
@@ -458,48 +500,6 @@
           "points": 677,
           "comments": 410,
           "observedAt": "2026-12-21T19:45:03Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "095028da83b4b782b94e",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "summary": "200 comments on Hacker News.",
-      "publishedAt": "2026-12-17T16:45:43Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50938539",
-          "points": 462,
-          "comments": 200,
-          "observedAt": "2026-12-21T04:18:37Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "a510a3146ad2bf780b51",
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "summary": "298 comments on Hacker News.",
-      "publishedAt": "2026-12-17T15:01:06Z",
-      "category": "coding",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://opencode.ai/changelog/v2.6.0"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50936753",
-          "points": 574,
-          "comments": 298,
-          "observedAt": "2026-12-17T19:14:45Z"
         }
       ],
       "featured": false
