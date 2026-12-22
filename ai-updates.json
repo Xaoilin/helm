@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:49:56Z",
+  "updatedAt": "2026-12-22T01:17:51Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -64,7 +64,7 @@
     {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "130 comments on Hacker News.",
+      "summary": "128 comments on Hacker News.",
       "publishedAt": "2026-12-21T01:30:52Z",
       "category": "models",
       "source": {
@@ -76,8 +76,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
           "points": 563,
-          "comments": 130,
-          "observedAt": "2026-12-21T23:44:56Z"
+          "comments": 128,
+          "observedAt": "2026-12-22T01:17:51Z"
         }
       ],
       "featured": false
@@ -137,7 +137,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "238 comments on Hacker News.",
+      "summary": "239 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -149,8 +149,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
           "points": 846,
-          "comments": 238,
-          "observedAt": "2026-12-22T00:49:56Z"
+          "comments": 239,
+          "observedAt": "2026-12-22T01:17:51Z"
         }
       ],
       "featured": false
@@ -179,7 +179,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "450 comments on Hacker News.",
+      "summary": "451 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -191,8 +191,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
           "points": 987,
-          "comments": 450,
-          "observedAt": "2026-12-21T23:44:56Z"
+          "comments": 451,
+          "observedAt": "2026-12-22T01:17:51Z"
         }
       ],
       "featured": false
