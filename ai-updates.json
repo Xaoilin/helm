@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:16:48Z",
+  "updatedAt": "2026-12-22T13:45:20Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "277 comments on Hacker News.",
+      "summary": "298 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 576,
-          "comments": 277,
-          "observedAt": "2026-12-22T13:16:48Z"
+          "points": 629,
+          "comments": 298,
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "252 comments on Hacker News.",
+      "summary": "265 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 946,
-          "comments": 252,
-          "observedAt": "2026-12-22T13:16:48Z"
+          "points": 1001,
+          "comments": 265,
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "404 comments on Hacker News.",
+      "summary": "432 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 833,
-          "comments": 404,
-          "observedAt": "2026-12-22T13:16:48Z"
+          "points": 865,
+          "comments": 432,
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
@@ -128,7 +128,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "138 comments on Hacker News.",
+      "summary": "145 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -139,9 +139,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 717,
-          "comments": 138,
-          "observedAt": "2026-12-22T13:16:48Z"
+          "points": 732,
+          "comments": 145,
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
@@ -149,7 +149,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "83 comments on Hacker News.",
+      "summary": "87 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -160,9 +160,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 550,
-          "comments": 83,
-          "observedAt": "2026-12-22T13:16:48Z"
+          "points": 564,
+          "comments": 87,
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
@@ -170,7 +170,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "254 comments on Hacker News.",
+      "summary": "255 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -182,9 +182,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 829,
-          "comments": 254,
-          "observedAt": "2026-12-22T13:16:48Z"
+          "points": 836,
+          "comments": 255,
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
@@ -344,9 +344,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 990,
+          "points": 991,
           "comments": 452,
-          "observedAt": "2026-12-22T08:19:16Z"
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
@@ -430,7 +430,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "65 comments on Hacker News.",
+      "summary": "66 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -442,8 +442,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
           "points": 595,
-          "comments": 65,
-          "observedAt": "2026-12-22T09:17:15Z"
+          "comments": 66,
+          "observedAt": "2026-12-22T13:45:20Z"
         }
       ],
       "featured": false
