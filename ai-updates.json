@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:45:31Z",
+  "updatedAt": "2026-12-22T16:17:36Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "352 comments on Hacker News.",
+      "summary": "368 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 795,
-          "comments": 352,
-          "observedAt": "2026-12-22T15:45:31Z"
+          "points": 832,
+          "comments": 368,
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "370 comments on Hacker News.",
+      "summary": "390 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1277,
-          "comments": 370,
-          "observedAt": "2026-12-22T15:45:31Z"
+          "points": 1322,
+          "comments": 390,
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "490 comments on Hacker News.",
+      "summary": "499 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1000,
-          "comments": 490,
-          "observedAt": "2026-12-22T15:45:31Z"
+          "points": 1021,
+          "comments": 499,
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -128,7 +128,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "150 comments on Hacker News.",
+      "summary": "153 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -139,9 +139,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 800,
-          "comments": 150,
-          "observedAt": "2026-12-22T15:45:31Z"
+          "points": 814,
+          "comments": 153,
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -149,7 +149,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "96 comments on Hacker News.",
+      "summary": "97 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -160,9 +160,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 624,
-          "comments": 96,
-          "observedAt": "2026-12-22T15:45:31Z"
+          "points": 634,
+          "comments": 97,
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -182,9 +182,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 877,
+          "points": 886,
           "comments": 259,
-          "observedAt": "2026-12-22T15:45:31Z"
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -302,9 +302,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 847,
+          "points": 848,
           "comments": 241,
-          "observedAt": "2026-12-22T14:45:03Z"
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -333,7 +333,7 @@
     {
       "id": "c26f7d3e6897d4dc0687",
       "title": "Don't pay Claude API rates",
-      "summary": "454 comments on Hacker News.",
+      "summary": "455 comments on Hacker News.",
       "publishedAt": "2026-12-19T22:47:07Z",
       "category": "models",
       "source": {
@@ -345,8 +345,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50971112",
           "points": 991,
-          "comments": 454,
-          "observedAt": "2026-12-22T15:45:31Z"
+          "comments": 455,
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -375,7 +375,7 @@
     {
       "id": "c682aa497b42880ae9c8",
       "title": "Expanding our safeguards on AI research",
-      "summary": "826 comments on Hacker News.",
+      "summary": "827 comments on Hacker News.",
       "publishedAt": "2026-12-19T01:45:19Z",
       "category": "research",
       "source": {
@@ -387,8 +387,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50960304",
           "points": 826,
-          "comments": 826,
-          "observedAt": "2026-12-22T00:33:05Z"
+          "comments": 827,
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
@@ -441,9 +441,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
-          "points": 595,
+          "points": 596,
           "comments": 66,
-          "observedAt": "2026-12-22T13:45:20Z"
+          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
