@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:17:15Z",
+  "updatedAt": "2026-12-22T09:45:21Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "135 comments on Hacker News.",
+      "summary": "146 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 480,
-          "comments": 135,
-          "observedAt": "2026-12-22T09:17:15Z"
+          "points": 532,
+          "comments": 146,
+          "observedAt": "2026-12-22T09:45:21Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "254 comments on Hacker News.",
+      "summary": "268 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 617,
-          "comments": 254,
-          "observedAt": "2026-12-22T09:17:15Z"
+          "points": 649,
+          "comments": 268,
+          "observedAt": "2026-12-22T09:45:21Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "112 comments on Hacker News.",
+      "summary": "114 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -117,9 +117,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 553,
-          "comments": 112,
-          "observedAt": "2026-12-22T09:17:15Z"
+          "points": 575,
+          "comments": 114,
+          "observedAt": "2026-12-22T09:45:21Z"
         }
       ],
       "featured": false
@@ -127,7 +127,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "247 comments on Hacker News.",
+      "summary": "248 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -139,9 +139,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 715,
-          "comments": 247,
-          "observedAt": "2026-12-22T09:17:15Z"
+          "points": 735,
+          "comments": 248,
+          "observedAt": "2026-12-22T09:45:21Z"
         }
       ],
       "featured": false
@@ -173,9 +173,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 565,
+          "points": 566,
           "comments": 130,
-          "observedAt": "2026-12-22T05:45:26Z"
+          "observedAt": "2026-12-22T09:45:21Z"
         }
       ],
       "featured": false
