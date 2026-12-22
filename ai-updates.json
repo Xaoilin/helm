@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:45:26Z",
+  "updatedAt": "2026-12-22T19:15:00Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,9 +49,35 @@
       "featured": false
     },
     {
+      "id": "485b3725f878d0a2ea3e",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial…",
+      "publishedAt": "2026-12-22T19:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "OpenAI",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "bb45041cbcc5558b91ce",
+      "title": "Claude Code v2.1.356",
+      "summary": "Bug fixes and reliability improvements",
+      "publishedAt": "2026-12-22T18:45:18Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "125 comments on Hacker News.",
+      "summary": "144 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -62,9 +88,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 647,
-          "comments": 125,
-          "observedAt": "2026-12-22T18:45:26Z"
+          "points": 746,
+          "comments": 144,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -72,7 +98,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "435 comments on Hacker News.",
+      "summary": "445 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -84,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1001,
-          "comments": 435,
-          "observedAt": "2026-12-22T18:45:26Z"
+          "points": 1032,
+          "comments": 445,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -94,7 +120,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "457 comments on Hacker News.",
+      "summary": "464 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -105,9 +131,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1513,
-          "comments": 457,
-          "observedAt": "2026-12-22T18:45:26Z"
+          "points": 1542,
+          "comments": 464,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -128,7 +154,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "575 comments on Hacker News.",
+      "summary": "581 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -139,9 +165,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1136,
-          "comments": 575,
-          "observedAt": "2026-12-22T18:45:26Z"
+          "points": 1147,
+          "comments": 581,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -149,7 +175,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "167 comments on Hacker News.",
+      "summary": "168 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -160,9 +186,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 869,
-          "comments": 167,
-          "observedAt": "2026-12-22T18:45:26Z"
+          "points": 871,
+          "comments": 168,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -170,7 +196,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "106 comments on Hacker News.",
+      "summary": "108 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -181,9 +207,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 690,
-          "comments": 106,
-          "observedAt": "2026-12-22T18:45:26Z"
+          "points": 692,
+          "comments": 108,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -204,7 +230,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "262 comments on Hacker News.",
+      "summary": "263 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -216,9 +242,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 918,
-          "comments": 262,
-          "observedAt": "2026-12-22T18:45:26Z"
+          "points": 921,
+          "comments": 263,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -250,9 +276,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 567,
+          "points": 568,
           "comments": 131,
-          "observedAt": "2026-12-22T17:44:53Z"
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -464,7 +490,7 @@
     {
       "id": "a618081ed92c5b7c4984",
       "title": "Mistral 5 Architecture Notes",
-      "summary": "66 comments on Hacker News.",
+      "summary": "67 comments on Hacker News.",
       "publishedAt": "2026-12-18T14:51:24Z",
       "category": "models",
       "source": {
@@ -476,8 +502,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50952276",
           "points": 597,
-          "comments": 66,
-          "observedAt": "2026-12-22T18:18:09Z"
+          "comments": 67,
+          "observedAt": "2026-12-22T19:15:00Z"
         }
       ],
       "featured": false
@@ -491,32 +517,6 @@
       "source": {
         "label": "OpenAI",
         "url": "https://openai.com/index/human-oversight-of-ai-research"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "f4049e89dd10cec811b9",
-      "title": "Claude Platform: Plugins api synced updates wait for scan",
-      "summary": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches…",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "b52003279dad1e53a64a",
-      "title": "Claude Platform: P 384 tls certificates",
-      "summary": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If…",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates"
       },
       "discussions": [],
       "featured": false
