@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:16:48Z",
+  "updatedAt": "2026-12-22T05:45:26Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "229 comments on Hacker News.",
+      "summary": "231 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 587,
-          "comments": 229,
-          "observedAt": "2026-12-22T05:16:48Z"
+          "points": 598,
+          "comments": 231,
+          "observedAt": "2026-12-22T05:45:26Z"
         }
       ],
       "featured": false
@@ -97,9 +97,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 564,
+          "points": 565,
           "comments": 130,
-          "observedAt": "2026-12-22T04:45:22Z"
+          "observedAt": "2026-12-22T05:45:26Z"
         }
       ],
       "featured": false
