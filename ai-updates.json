@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:44:48Z",
+  "updatedAt": "2026-12-23T03:17:52Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -46,6 +46,19 @@
           "observedAt": "2026-12-22T07:45:04Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "74dfb01fcec61866252e",
+      "title": "Claude Code v2.1.357",
+      "summary": "Bug fixes and reliability improvements",
+      "publishedAt": "2026-12-23T03:05:04Z",
+      "category": "coding",
+      "source": {
+        "label": "Claude Code",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -103,7 +116,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "488 comments on Hacker News.",
+      "summary": "490 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -115,9 +128,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 486,
-          "comments": 488,
-          "observedAt": "2026-12-23T02:44:48Z"
+          "points": 489,
+          "comments": 490,
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -125,7 +138,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "268 comments on Hacker News.",
+      "summary": "269 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -136,9 +149,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 626,
-          "comments": 268,
-          "observedAt": "2026-12-23T02:44:48Z"
+          "points": 631,
+          "comments": 269,
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -146,7 +159,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "264 comments on Hacker News.",
+      "summary": "271 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -157,9 +170,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1322,
-          "comments": 264,
-          "observedAt": "2026-12-23T02:44:48Z"
+          "points": 1339,
+          "comments": 271,
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -179,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1281,
+          "points": 1284,
           "comments": 525,
-          "observedAt": "2026-12-23T02:44:48Z"
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -200,9 +213,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1684,
+          "points": 1688,
           "comments": 512,
-          "observedAt": "2026-12-23T02:19:51Z"
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -234,9 +247,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1185,
+          "points": 1189,
           "comments": 629,
-          "observedAt": "2026-12-23T02:44:48Z"
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -255,9 +268,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 893,
+          "points": 896,
           "comments": 174,
-          "observedAt": "2026-12-23T02:44:48Z"
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -276,9 +289,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 703,
+          "points": 704,
           "comments": 112,
-          "observedAt": "2026-12-23T02:44:48Z"
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -337,9 +350,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 930,
+          "points": 931,
           "comments": 267,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -446,7 +459,7 @@
     {
       "id": "cfe41e9e26c3a7774de3",
       "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "247 comments on Hacker News.",
+      "summary": "248 comments on Hacker News.",
       "publishedAt": "2026-12-20T19:52:05Z",
       "category": "models",
       "source": {
@@ -458,8 +471,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50980867",
           "points": 850,
-          "comments": 247,
-          "observedAt": "2026-12-22T21:14:45Z"
+          "comments": 248,
+          "observedAt": "2026-12-23T03:17:52Z"
         }
       ],
       "featured": false
@@ -481,27 +494,6 @@
           "points": 474,
           "comments": 235,
           "observedAt": "2026-12-22T12:20:14Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "c26f7d3e6897d4dc0687",
-      "title": "Don't pay Claude API rates",
-      "summary": "455 comments on Hacker News.",
-      "publishedAt": "2026-12-19T22:47:07Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50971112",
-          "points": 991,
-          "comments": 455,
-          "observedAt": "2026-12-22T16:17:36Z"
         }
       ],
       "featured": false
