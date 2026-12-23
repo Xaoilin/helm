@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:15:28Z",
+  "updatedAt": "2026-12-23T11:44:57Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -64,7 +64,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "61 comments on Hacker News.",
+      "summary": "62 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -76,9 +76,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 552,
-          "comments": 61,
-          "observedAt": "2026-12-23T11:15:28Z"
+          "points": 576,
+          "comments": 62,
+          "observedAt": "2026-12-23T11:44:57Z"
         }
       ],
       "featured": false
@@ -138,7 +138,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "513 comments on Hacker News.",
+      "summary": "514 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -150,9 +150,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 507,
-          "comments": 513,
-          "observedAt": "2026-12-23T10:44:52Z"
+          "points": 508,
+          "comments": 514,
+          "observedAt": "2026-12-23T11:44:57Z"
         }
       ],
       "featured": false
@@ -181,7 +181,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "310 comments on Hacker News.",
+      "summary": "311 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -192,9 +192,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1511,
-          "comments": 310,
-          "observedAt": "2026-12-23T11:15:28Z"
+          "points": 1512,
+          "comments": 311,
+          "observedAt": "2026-12-23T11:44:57Z"
         }
       ],
       "featured": false
@@ -202,7 +202,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "532 comments on Hacker News.",
+      "summary": "535 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -214,9 +214,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1326,
-          "comments": 532,
-          "observedAt": "2026-12-23T11:15:28Z"
+          "points": 1328,
+          "comments": 535,
+          "observedAt": "2026-12-23T11:44:57Z"
         }
       ],
       "featured": false
@@ -290,9 +290,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 915,
+          "points": 916,
           "comments": 181,
-          "observedAt": "2026-12-23T10:44:52Z"
+          "observedAt": "2026-12-23T11:44:57Z"
         }
       ],
       "featured": false
