@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:17:52Z",
+  "updatedAt": "2026-12-23T04:45:17Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -128,9 +128,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 492,
+          "points": 494,
           "comments": 500,
-          "observedAt": "2026-12-23T04:17:52Z"
+          "observedAt": "2026-12-23T04:45:17Z"
         }
       ],
       "featured": false
@@ -149,9 +149,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 637,
+          "points": 638,
           "comments": 270,
-          "observedAt": "2026-12-23T04:17:52Z"
+          "observedAt": "2026-12-23T04:45:17Z"
         }
       ],
       "featured": false
@@ -170,9 +170,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1376,
+          "points": 1385,
           "comments": 273,
-          "observedAt": "2026-12-23T04:17:52Z"
+          "observedAt": "2026-12-23T04:45:17Z"
         }
       ],
       "featured": false
@@ -192,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1296,
+          "points": 1302,
           "comments": 525,
-          "observedAt": "2026-12-23T04:17:52Z"
+          "observedAt": "2026-12-23T04:45:17Z"
         }
       ],
       "featured": false
@@ -213,9 +213,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1696,
+          "points": 1697,
           "comments": 514,
-          "observedAt": "2026-12-23T04:17:52Z"
+          "observedAt": "2026-12-23T04:45:17Z"
         }
       ],
       "featured": false
@@ -236,7 +236,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "630 comments on Hacker News.",
+      "summary": "631 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -247,9 +247,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1193,
-          "comments": 630,
-          "observedAt": "2026-12-23T04:17:52Z"
+          "points": 1194,
+          "comments": 631,
+          "observedAt": "2026-12-23T04:45:17Z"
         }
       ],
       "featured": false
@@ -350,9 +350,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 931,
+          "points": 932,
           "comments": 267,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "observedAt": "2026-12-23T04:45:17Z"
         }
       ],
       "featured": false
