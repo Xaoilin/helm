@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:45:08Z",
+  "updatedAt": "2026-12-23T18:18:46Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,9 +49,30 @@
       "featured": false
     },
     {
+      "id": "8a1c10d730630a29b8dc",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary": "134 comments on Hacker News.",
+      "publishedAt": "2026-12-23T13:19:20Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51022703",
+          "points": 465,
+          "comments": 134,
+          "observedAt": "2026-12-23T18:18:46Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "583 comments on Hacker News.",
+      "summary": "609 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -63,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1362,
-          "comments": 583,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "points": 1434,
+          "comments": 609,
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -86,7 +107,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "96 comments on Hacker News.",
+      "summary": "97 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -98,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 755,
-          "comments": 96,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "points": 767,
+          "comments": 97,
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -132,9 +153,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "points": 467,
-          "comments": 240,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "points": 469,
+          "comments": 241,
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -168,7 +189,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "527 comments on Hacker News.",
+      "summary": "528 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -180,9 +201,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 518,
-          "comments": 527,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "points": 520,
+          "comments": 528,
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -190,7 +211,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "276 comments on Hacker News.",
+      "summary": "277 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -201,9 +222,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 655,
-          "comments": 276,
-          "observedAt": "2026-12-23T16:17:37Z"
+          "points": 657,
+          "comments": 277,
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -222,9 +243,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1545,
+          "points": 1547,
           "comments": 324,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -265,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1727,
+          "points": 1728,
           "comments": 519,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -299,9 +320,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1212,
+          "points": 1213,
           "comments": 645,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -320,9 +341,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 921,
+          "points": 922,
           "comments": 183,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "observedAt": "2026-12-23T18:18:46Z"
         }
       ],
       "featured": false
@@ -491,19 +512,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "8d12fe1fc95325c9ac77",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
       },
       "discussions": [],
       "featured": false
