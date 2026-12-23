@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:16:45Z",
+  "updatedAt": "2026-12-23T01:44:58Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -90,7 +90,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "478 comments on Hacker News.",
+      "summary": "480 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 477,
-          "comments": 478,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "points": 480,
+          "comments": 480,
+          "observedAt": "2026-12-23T01:44:58Z"
         }
       ],
       "featured": false
@@ -123,9 +123,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 620,
+          "points": 623,
           "comments": 266,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "observedAt": "2026-12-23T01:44:58Z"
         }
       ],
       "featured": false
@@ -133,7 +133,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "259 comments on Hacker News.",
+      "summary": "261 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -144,9 +144,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1277,
-          "comments": 259,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "points": 1295,
+          "comments": 261,
+          "observedAt": "2026-12-23T01:44:58Z"
         }
       ],
       "featured": false
@@ -154,7 +154,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "522 comments on Hacker News.",
+      "summary": "523 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -166,9 +166,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1268,
-          "comments": 522,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "points": 1271,
+          "comments": 523,
+          "observedAt": "2026-12-23T01:44:58Z"
         }
       ],
       "featured": false
@@ -176,7 +176,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "510 comments on Hacker News.",
+      "summary": "511 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -187,9 +187,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1679,
-          "comments": 510,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "points": 1681,
+          "comments": 511,
+          "observedAt": "2026-12-23T01:44:58Z"
         }
       ],
       "featured": false
