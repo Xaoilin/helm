@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:19:51Z",
+  "updatedAt": "2026-12-23T02:44:48Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -115,9 +115,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 483,
+          "points": 486,
           "comments": 488,
-          "observedAt": "2026-12-23T02:19:51Z"
+          "observedAt": "2026-12-23T02:44:48Z"
         }
       ],
       "featured": false
@@ -125,7 +125,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "267 comments on Hacker News.",
+      "summary": "268 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -137,8 +137,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 626,
-          "comments": 267,
-          "observedAt": "2026-12-23T02:19:51Z"
+          "comments": 268,
+          "observedAt": "2026-12-23T02:44:48Z"
         }
       ],
       "featured": false
@@ -146,7 +146,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "262 comments on Hacker News.",
+      "summary": "264 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -157,9 +157,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1309,
-          "comments": 262,
-          "observedAt": "2026-12-23T02:19:51Z"
+          "points": 1322,
+          "comments": 264,
+          "observedAt": "2026-12-23T02:44:48Z"
         }
       ],
       "featured": false
@@ -179,9 +179,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1277,
+          "points": 1281,
           "comments": 525,
-          "observedAt": "2026-12-23T02:19:51Z"
+          "observedAt": "2026-12-23T02:44:48Z"
         }
       ],
       "featured": false
@@ -223,7 +223,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "628 comments on Hacker News.",
+      "summary": "629 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -235,8 +235,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
           "points": 1185,
-          "comments": 628,
-          "observedAt": "2026-12-23T02:19:51Z"
+          "comments": 629,
+          "observedAt": "2026-12-23T02:44:48Z"
         }
       ],
       "featured": false
@@ -255,9 +255,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 892,
+          "points": 893,
           "comments": 174,
-          "observedAt": "2026-12-23T02:19:51Z"
+          "observedAt": "2026-12-23T02:44:48Z"
         }
       ],
       "featured": false
@@ -265,7 +265,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "111 comments on Hacker News.",
+      "summary": "112 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -276,9 +276,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 702,
-          "comments": 111,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "points": 703,
+          "comments": 112,
+          "observedAt": "2026-12-23T02:44:48Z"
         }
       ],
       "featured": false
