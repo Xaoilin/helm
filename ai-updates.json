@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T20:15:43Z",
+  "updatedAt": "2026-12-23T20:45:16Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "8a1c10d730630a29b8dc",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "174 comments on Hacker News.",
+      "summary": "175 comments on Hacker News.",
       "publishedAt": "2026-12-23T13:19:20Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 554,
-          "comments": 174,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "points": 559,
+          "comments": 175,
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "680 comments on Hacker News.",
+      "summary": "684 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1542,
-          "comments": 680,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "points": 1550,
+          "comments": 684,
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "100 comments on Hacker News.",
+      "summary": "102 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -119,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 800,
-          "comments": 100,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "points": 802,
+          "comments": 102,
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "points": 472,
-          "comments": 248,
-          "observedAt": "2026-12-23T19:45:17Z"
+          "points": 474,
+          "comments": 249,
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -201,9 +201,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 525,
+          "points": 526,
           "comments": 530,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -243,9 +243,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1555,
+          "points": 1556,
           "comments": 326,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -265,9 +265,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1357,
+          "points": 1359,
           "comments": 542,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -275,7 +275,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "519 comments on Hacker News.",
+      "summary": "520 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -286,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1735,
-          "comments": 519,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "points": 1737,
+          "comments": 520,
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -320,9 +320,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1219,
+          "points": 1221,
           "comments": 649,
-          "observedAt": "2026-12-23T20:15:43Z"
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
@@ -351,7 +351,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "115 comments on Hacker News.",
+      "summary": "116 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -362,9 +362,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 713,
-          "comments": 115,
-          "observedAt": "2026-12-23T19:15:00Z"
+          "points": 714,
+          "comments": 116,
+          "observedAt": "2026-12-23T20:45:16Z"
         }
       ],
       "featured": false
