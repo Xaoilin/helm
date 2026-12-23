@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:17:30Z",
+  "updatedAt": "2026-12-23T09:45:01Z",
   "stories": [
     {
       "id": "2bc1010a1a584c0066bd",
@@ -89,9 +89,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 491,
+          "points": 508,
           "comments": 54,
-          "observedAt": "2026-12-23T09:17:30Z"
+          "observedAt": "2026-12-23T09:45:01Z"
         }
       ],
       "featured": false
@@ -138,7 +138,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "507 comments on Hacker News.",
+      "summary": "508 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -151,8 +151,8 @@
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
           "points": 506,
-          "comments": 507,
-          "observedAt": "2026-12-23T08:45:08Z"
+          "comments": 508,
+          "observedAt": "2026-12-23T09:45:01Z"
         }
       ],
       "featured": false
@@ -171,9 +171,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 650,
+          "points": 651,
           "comments": 273,
-          "observedAt": "2026-12-23T08:19:29Z"
+          "observedAt": "2026-12-23T09:45:01Z"
         }
       ],
       "featured": false
@@ -181,7 +181,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "307 comments on Hacker News.",
+      "summary": "308 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -192,9 +192,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1488,
-          "comments": 307,
-          "observedAt": "2026-12-23T09:17:30Z"
+          "points": 1496,
+          "comments": 308,
+          "observedAt": "2026-12-23T09:45:01Z"
         }
       ],
       "featured": false
@@ -279,7 +279,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "178 comments on Hacker News.",
+      "summary": "180 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -290,9 +290,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 911,
-          "comments": 178,
-          "observedAt": "2026-12-23T09:17:30Z"
+          "points": 913,
+          "comments": 180,
+          "observedAt": "2026-12-23T09:45:01Z"
         }
       ],
       "featured": false
