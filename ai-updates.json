@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:24:12Z",
+  "updatedAt": "2026-12-23T06:47:10Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -116,7 +116,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "502 comments on Hacker News.",
+      "summary": "505 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -128,9 +128,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 497,
-          "comments": 502,
-          "observedAt": "2026-12-23T06:24:12Z"
+          "points": 501,
+          "comments": 505,
+          "observedAt": "2026-12-23T06:47:10Z"
         }
       ],
       "featured": false
@@ -138,7 +138,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "272 comments on Hacker News.",
+      "summary": "273 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -150,8 +150,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 644,
-          "comments": 272,
-          "observedAt": "2026-12-23T06:24:12Z"
+          "comments": 273,
+          "observedAt": "2026-12-23T06:47:10Z"
         }
       ],
       "featured": false
@@ -159,7 +159,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "280 comments on Hacker News.",
+      "summary": "288 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -170,9 +170,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1427,
-          "comments": 280,
-          "observedAt": "2026-12-23T06:24:12Z"
+          "points": 1438,
+          "comments": 288,
+          "observedAt": "2026-12-23T06:47:10Z"
         }
       ],
       "featured": false
@@ -192,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1312,
+          "points": 1313,
           "comments": 526,
-          "observedAt": "2026-12-23T06:24:12Z"
+          "observedAt": "2026-12-23T06:47:10Z"
         }
       ],
       "featured": false
@@ -213,9 +213,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1702,
+          "points": 1703,
           "comments": 514,
-          "observedAt": "2026-12-23T06:24:12Z"
+          "observedAt": "2026-12-23T06:47:10Z"
         }
       ],
       "featured": false
@@ -236,7 +236,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "634 comments on Hacker News.",
+      "summary": "635 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -247,9 +247,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1198,
-          "comments": 634,
-          "observedAt": "2026-12-23T06:24:12Z"
+          "points": 1199,
+          "comments": 635,
+          "observedAt": "2026-12-23T06:47:10Z"
         }
       ],
       "featured": false
