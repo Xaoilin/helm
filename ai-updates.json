@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:16:24Z",
+  "updatedAt": "2026-12-23T05:45:16Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -116,7 +116,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "501 comments on Hacker News.",
+      "summary": "502 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -128,9 +128,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 495,
-          "comments": 501,
-          "observedAt": "2026-12-23T05:16:24Z"
+          "points": 496,
+          "comments": 502,
+          "observedAt": "2026-12-23T05:45:16Z"
         }
       ],
       "featured": false
@@ -138,7 +138,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "271 comments on Hacker News.",
+      "summary": "272 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -149,9 +149,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 638,
-          "comments": 271,
-          "observedAt": "2026-12-23T05:16:24Z"
+          "points": 642,
+          "comments": 272,
+          "observedAt": "2026-12-23T05:45:16Z"
         }
       ],
       "featured": false
@@ -159,7 +159,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "274 comments on Hacker News.",
+      "summary": "275 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -170,9 +170,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1398,
-          "comments": 274,
-          "observedAt": "2026-12-23T05:16:24Z"
+          "points": 1410,
+          "comments": 275,
+          "observedAt": "2026-12-23T05:45:16Z"
         }
       ],
       "featured": false
@@ -192,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1303,
+          "points": 1307,
           "comments": 526,
-          "observedAt": "2026-12-23T05:16:24Z"
+          "observedAt": "2026-12-23T05:45:16Z"
         }
       ],
       "featured": false
@@ -247,9 +247,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1196,
+          "points": 1197,
           "comments": 632,
-          "observedAt": "2026-12-23T05:16:24Z"
+          "observedAt": "2026-12-23T05:45:16Z"
         }
       ],
       "featured": false
@@ -257,7 +257,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "174 comments on Hacker News.",
+      "summary": "175 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -268,9 +268,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 896,
-          "comments": 174,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "points": 897,
+          "comments": 175,
+          "observedAt": "2026-12-23T05:45:16Z"
         }
       ],
       "featured": false
