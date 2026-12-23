@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:45:03Z",
+  "updatedAt": "2026-12-23T17:15:21Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "492 comments on Hacker News.",
+      "summary": "545 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1219,
-          "comments": 492,
-          "observedAt": "2026-12-23T16:45:03Z"
+          "points": 1293,
+          "comments": 545,
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -86,7 +86,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "90 comments on Hacker News.",
+      "summary": "93 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -98,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 730,
-          "comments": 90,
-          "observedAt": "2026-12-23T16:45:03Z"
+          "points": 745,
+          "comments": 93,
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -132,9 +132,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "points": 464,
+          "points": 465,
           "comments": 238,
-          "observedAt": "2026-12-23T16:45:03Z"
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -168,7 +168,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "524 comments on Hacker News.",
+      "summary": "525 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -180,9 +180,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 516,
-          "comments": 524,
-          "observedAt": "2026-12-23T16:17:37Z"
+          "points": 518,
+          "comments": 525,
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -222,9 +222,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1541,
+          "points": 1543,
           "comments": 324,
-          "observedAt": "2026-12-23T16:45:03Z"
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -265,9 +265,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1724,
+          "points": 1725,
           "comments": 517,
-          "observedAt": "2026-12-23T16:17:37Z"
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -288,7 +288,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "643 comments on Hacker News.",
+      "summary": "644 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -299,9 +299,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1210,
-          "comments": 643,
-          "observedAt": "2026-12-23T16:17:37Z"
+          "points": 1211,
+          "comments": 644,
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 710,
+          "points": 711,
           "comments": 114,
-          "observedAt": "2026-12-23T16:17:37Z"
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
@@ -402,9 +402,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 938,
+          "points": 939,
           "comments": 267,
-          "observedAt": "2026-12-23T15:44:47Z"
+          "observedAt": "2026-12-23T17:15:21Z"
         }
       ],
       "featured": false
