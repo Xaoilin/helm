@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:15:17Z",
+  "updatedAt": "2026-12-23T22:44:57Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -72,7 +72,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "698 comments on Hacker News.",
+      "summary": "699 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -84,9 +84,30 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1565,
-          "comments": 698,
-          "observedAt": "2026-12-23T22:15:17Z"
+          "points": 1568,
+          "comments": 699,
+          "observedAt": "2026-12-23T22:44:57Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "c2adbc2301fa76692365",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "summary": "148 comments on Hacker News.",
+      "publishedAt": "2026-12-23T06:27:34Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51019176",
+          "points": 457,
+          "comments": 148,
+          "observedAt": "2026-12-23T22:44:57Z"
         }
       ],
       "featured": false
@@ -107,7 +128,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "102 comments on Hacker News.",
+      "summary": "105 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -119,9 +140,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 804,
-          "comments": 102,
-          "observedAt": "2026-12-23T21:14:51Z"
+          "points": 805,
+          "comments": 105,
+          "observedAt": "2026-12-23T22:44:57Z"
         }
       ],
       "featured": false
@@ -153,9 +174,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "points": 477,
+          "points": 478,
           "comments": 249,
-          "observedAt": "2026-12-23T22:15:17Z"
+          "observedAt": "2026-12-23T22:44:57Z"
         }
       ],
       "featured": false
@@ -243,9 +264,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1560,
+          "points": 1562,
           "comments": 327,
-          "observedAt": "2026-12-23T22:15:17Z"
+          "observedAt": "2026-12-23T22:44:57Z"
         }
       ],
       "featured": false
@@ -265,9 +286,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1360,
+          "points": 1363,
           "comments": 544,
-          "observedAt": "2026-12-23T22:15:17Z"
+          "observedAt": "2026-12-23T22:44:57Z"
         }
       ],
       "featured": false
@@ -286,9 +307,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1738,
+          "points": 1740,
           "comments": 520,
-          "observedAt": "2026-12-23T21:14:51Z"
+          "observedAt": "2026-12-23T22:44:57Z"
         }
       ],
       "featured": false
@@ -309,7 +330,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "650 comments on Hacker News.",
+      "summary": "651 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -320,9 +341,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1222,
-          "comments": 650,
-          "observedAt": "2026-12-23T21:14:51Z"
+          "points": 1223,
+          "comments": 651,
+          "observedAt": "2026-12-23T22:44:57Z"
         }
       ],
       "featured": false
@@ -499,19 +520,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "03b3d82709fb1190ac53",
-      "title": "Claude Platform: Academy enrollments",
-      "summary": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them.…",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments"
       },
       "discussions": [],
       "featured": false
