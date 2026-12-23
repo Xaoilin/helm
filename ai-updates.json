@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:33:11Z",
+  "updatedAt": "2026-12-23T00:51:02Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 471,
+          "points": 475,
           "comments": 474,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -123,9 +123,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 616,
+          "points": 618,
           "comments": 265,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -133,7 +133,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "257 comments on Hacker News.",
+      "summary": "256 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -144,9 +144,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1260,
-          "comments": 257,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "points": 1268,
+          "comments": 256,
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -166,9 +166,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1257,
+          "points": 1262,
           "comments": 520,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -187,9 +187,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1673,
+          "points": 1674,
           "comments": 508,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -221,9 +221,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1182,
+          "points": 1183,
           "comments": 627,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -231,7 +231,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "173 comments on Hacker News.",
+      "summary": "174 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -242,9 +242,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 888,
-          "comments": 173,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "points": 889,
+          "comments": 174,
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -263,9 +263,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 700,
+          "points": 701,
           "comments": 111,
-          "observedAt": "2026-12-23T00:33:11Z"
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
@@ -312,7 +312,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "266 comments on Hacker News.",
+      "summary": "267 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -325,8 +325,8 @@
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
           "points": 928,
-          "comments": 266,
-          "observedAt": "2026-12-22T23:45:24Z"
+          "comments": 267,
+          "observedAt": "2026-12-23T00:51:02Z"
         }
       ],
       "featured": false
