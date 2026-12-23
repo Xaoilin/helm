@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:14:51Z",
+  "updatedAt": "2026-12-23T21:45:28Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "8a1c10d730630a29b8dc",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "177 comments on Hacker News.",
+      "summary": "179 comments on Hacker News.",
       "publishedAt": "2026-12-23T13:19:20Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 562,
-          "comments": 177,
-          "observedAt": "2026-12-23T21:14:51Z"
+          "points": 563,
+          "comments": 179,
+          "observedAt": "2026-12-23T21:45:28Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "689 comments on Hacker News.",
+      "summary": "694 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1559,
-          "comments": 689,
-          "observedAt": "2026-12-23T21:14:51Z"
+          "points": 1561,
+          "comments": 694,
+          "observedAt": "2026-12-23T21:45:28Z"
         }
       ],
       "featured": false
@@ -232,7 +232,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "326 comments on Hacker News.",
+      "summary": "327 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -243,9 +243,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1558,
-          "comments": 326,
-          "observedAt": "2026-12-23T21:14:51Z"
+          "points": 1559,
+          "comments": 327,
+          "observedAt": "2026-12-23T21:45:28Z"
         }
       ],
       "featured": false
@@ -423,9 +423,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 940,
+          "points": 941,
           "comments": 267,
-          "observedAt": "2026-12-23T19:15:00Z"
+          "observedAt": "2026-12-23T21:45:28Z"
         }
       ],
       "featured": false
