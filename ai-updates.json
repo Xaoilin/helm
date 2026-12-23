@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:17:09Z",
+  "updatedAt": "2026-12-23T10:44:52Z",
   "stories": [
     {
       "id": "2bc1010a1a584c0066bd",
@@ -77,7 +77,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "57 comments on Hacker News.",
+      "summary": "58 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -89,9 +89,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 523,
-          "comments": 57,
-          "observedAt": "2026-12-23T10:17:09Z"
+          "points": 541,
+          "comments": 58,
+          "observedAt": "2026-12-23T10:44:52Z"
         }
       ],
       "featured": false
@@ -138,7 +138,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "508 comments on Hacker News.",
+      "summary": "513 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -151,8 +151,8 @@
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
           "points": 507,
-          "comments": 508,
-          "observedAt": "2026-12-23T10:17:09Z"
+          "comments": 513,
+          "observedAt": "2026-12-23T10:44:52Z"
         }
       ],
       "featured": false
@@ -171,9 +171,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 651,
+          "points": 652,
           "comments": 273,
-          "observedAt": "2026-12-23T09:45:01Z"
+          "observedAt": "2026-12-23T10:44:52Z"
         }
       ],
       "featured": false
@@ -181,7 +181,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "308 comments on Hacker News.",
+      "summary": "309 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -192,9 +192,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1502,
-          "comments": 308,
-          "observedAt": "2026-12-23T10:17:09Z"
+          "points": 1509,
+          "comments": 309,
+          "observedAt": "2026-12-23T10:44:52Z"
         }
       ],
       "featured": false
@@ -202,7 +202,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "530 comments on Hacker News.",
+      "summary": "532 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -215,8 +215,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1324,
-          "comments": 530,
-          "observedAt": "2026-12-23T10:17:09Z"
+          "comments": 532,
+          "observedAt": "2026-12-23T10:44:52Z"
         }
       ],
       "featured": false
@@ -279,7 +279,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "180 comments on Hacker News.",
+      "summary": "181 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -290,9 +290,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 913,
-          "comments": 180,
-          "observedAt": "2026-12-23T09:45:01Z"
+          "points": 915,
+          "comments": 181,
+          "observedAt": "2026-12-23T10:44:52Z"
         }
       ],
       "featured": false
