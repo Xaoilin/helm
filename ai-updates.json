@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:45:01Z",
+  "updatedAt": "2026-12-23T10:17:09Z",
   "stories": [
     {
       "id": "2bc1010a1a584c0066bd",
@@ -77,7 +77,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "54 comments on Hacker News.",
+      "summary": "57 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -89,9 +89,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 508,
-          "comments": 54,
-          "observedAt": "2026-12-23T09:45:01Z"
+          "points": 523,
+          "comments": 57,
+          "observedAt": "2026-12-23T10:17:09Z"
         }
       ],
       "featured": false
@@ -150,9 +150,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 506,
+          "points": 507,
           "comments": 508,
-          "observedAt": "2026-12-23T09:45:01Z"
+          "observedAt": "2026-12-23T10:17:09Z"
         }
       ],
       "featured": false
@@ -192,9 +192,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1496,
+          "points": 1502,
           "comments": 308,
-          "observedAt": "2026-12-23T09:45:01Z"
+          "observedAt": "2026-12-23T10:17:09Z"
         }
       ],
       "featured": false
@@ -214,9 +214,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1323,
+          "points": 1324,
           "comments": 530,
-          "observedAt": "2026-12-23T09:17:30Z"
+          "observedAt": "2026-12-23T10:17:09Z"
         }
       ],
       "featured": false
@@ -235,9 +235,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1709,
+          "points": 1711,
           "comments": 515,
-          "observedAt": "2026-12-23T09:17:30Z"
+          "observedAt": "2026-12-23T10:17:09Z"
         }
       ],
       "featured": false
