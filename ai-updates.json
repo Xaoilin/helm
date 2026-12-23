@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:44:58Z",
+  "updatedAt": "2026-12-23T02:19:51Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,6 +49,19 @@
       "featured": false
     },
     {
+      "id": "2bc1010a1a584c0066bd",
+      "title": "Codex CLI Release: 0.180.0",
+      "summary": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378) Control…",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-493867928"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "c05100c725de54f9b182",
       "title": "How we got Gemini back to the frontier",
       "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
@@ -90,7 +103,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "480 comments on Hacker News.",
+      "summary": "488 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -102,9 +115,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 480,
-          "comments": 480,
-          "observedAt": "2026-12-23T01:44:58Z"
+          "points": 483,
+          "comments": 488,
+          "observedAt": "2026-12-23T02:19:51Z"
         }
       ],
       "featured": false
@@ -112,7 +125,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "266 comments on Hacker News.",
+      "summary": "267 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -123,9 +136,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 623,
-          "comments": 266,
-          "observedAt": "2026-12-23T01:44:58Z"
+          "points": 626,
+          "comments": 267,
+          "observedAt": "2026-12-23T02:19:51Z"
         }
       ],
       "featured": false
@@ -133,7 +146,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "261 comments on Hacker News.",
+      "summary": "262 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -144,9 +157,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1295,
-          "comments": 261,
-          "observedAt": "2026-12-23T01:44:58Z"
+          "points": 1309,
+          "comments": 262,
+          "observedAt": "2026-12-23T02:19:51Z"
         }
       ],
       "featured": false
@@ -154,7 +167,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "523 comments on Hacker News.",
+      "summary": "525 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -166,9 +179,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1271,
-          "comments": 523,
-          "observedAt": "2026-12-23T01:44:58Z"
+          "points": 1277,
+          "comments": 525,
+          "observedAt": "2026-12-23T02:19:51Z"
         }
       ],
       "featured": false
@@ -176,7 +189,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "511 comments on Hacker News.",
+      "summary": "512 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -187,9 +200,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1681,
-          "comments": 511,
-          "observedAt": "2026-12-23T01:44:58Z"
+          "points": 1684,
+          "comments": 512,
+          "observedAt": "2026-12-23T02:19:51Z"
         }
       ],
       "featured": false
@@ -210,7 +223,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "627 comments on Hacker News.",
+      "summary": "628 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -221,9 +234,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1184,
-          "comments": 627,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "points": 1185,
+          "comments": 628,
+          "observedAt": "2026-12-23T02:19:51Z"
         }
       ],
       "featured": false
@@ -242,9 +255,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 890,
+          "points": 892,
           "comments": 174,
-          "observedAt": "2026-12-23T01:16:45Z"
+          "observedAt": "2026-12-23T02:19:51Z"
         }
       ],
       "featured": false
@@ -489,27 +502,6 @@
           "points": 991,
           "comments": 455,
           "observedAt": "2026-12-22T16:17:36Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "da8a37e0b4973d676edf",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "535 comments on Hacker News.",
-      "publishedAt": "2026-12-19T16:14:51Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://github.com/the-shop/mitnc"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50966598",
-          "points": 2154,
-          "comments": 535,
-          "observedAt": "2026-12-22T23:45:24Z"
         }
       ],
       "featured": false
