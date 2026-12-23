@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:18:46Z",
+  "updatedAt": "2026-12-23T18:45:34Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "8a1c10d730630a29b8dc",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "134 comments on Hacker News.",
+      "summary": "151 comments on Hacker News.",
       "publishedAt": "2026-12-23T13:19:20Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 465,
-          "comments": 134,
-          "observedAt": "2026-12-23T18:18:46Z"
+          "points": 504,
+          "comments": 151,
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "609 comments on Hacker News.",
+      "summary": "639 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1434,
-          "comments": 609,
-          "observedAt": "2026-12-23T18:18:46Z"
+          "points": 1485,
+          "comments": 639,
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "97 comments on Hacker News.",
+      "summary": "99 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -119,9 +119,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 767,
-          "comments": 97,
-          "observedAt": "2026-12-23T18:18:46Z"
+          "points": 780,
+          "comments": 99,
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "points": 469,
-          "comments": 241,
-          "observedAt": "2026-12-23T18:18:46Z"
+          "points": 470,
+          "comments": 243,
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
@@ -189,7 +189,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "528 comments on Hacker News.",
+      "summary": "530 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -201,9 +201,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 520,
-          "comments": 528,
-          "observedAt": "2026-12-23T18:18:46Z"
+          "points": 522,
+          "comments": 530,
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
@@ -265,9 +265,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1351,
+          "points": 1352,
           "comments": 541,
-          "observedAt": "2026-12-23T17:45:08Z"
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
@@ -286,9 +286,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1728,
+          "points": 1731,
           "comments": 519,
-          "observedAt": "2026-12-23T18:18:46Z"
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
@@ -309,7 +309,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "645 comments on Hacker News.",
+      "summary": "646 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -320,9 +320,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1213,
-          "comments": 645,
-          "observedAt": "2026-12-23T18:18:46Z"
+          "points": 1214,
+          "comments": 646,
+          "observedAt": "2026-12-23T18:45:34Z"
         }
       ],
       "featured": false
