@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:44:53Z",
+  "updatedAt": "2026-12-23T04:17:52Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -116,7 +116,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "492 comments on Hacker News.",
+      "summary": "500 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -129,8 +129,8 @@
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
           "points": 492,
-          "comments": 492,
-          "observedAt": "2026-12-23T03:44:53Z"
+          "comments": 500,
+          "observedAt": "2026-12-23T04:17:52Z"
         }
       ],
       "featured": false
@@ -138,7 +138,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "269 comments on Hacker News.",
+      "summary": "270 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -149,9 +149,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 633,
-          "comments": 269,
-          "observedAt": "2026-12-23T03:44:53Z"
+          "points": 637,
+          "comments": 270,
+          "observedAt": "2026-12-23T04:17:52Z"
         }
       ],
       "featured": false
@@ -170,9 +170,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1354,
+          "points": 1376,
           "comments": 273,
-          "observedAt": "2026-12-23T03:44:53Z"
+          "observedAt": "2026-12-23T04:17:52Z"
         }
       ],
       "featured": false
@@ -192,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1290,
+          "points": 1296,
           "comments": 525,
-          "observedAt": "2026-12-23T03:44:53Z"
+          "observedAt": "2026-12-23T04:17:52Z"
         }
       ],
       "featured": false
@@ -202,7 +202,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "512 comments on Hacker News.",
+      "summary": "514 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -213,9 +213,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1691,
-          "comments": 512,
-          "observedAt": "2026-12-23T03:44:53Z"
+          "points": 1696,
+          "comments": 514,
+          "observedAt": "2026-12-23T04:17:52Z"
         }
       ],
       "featured": false
@@ -236,7 +236,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "629 comments on Hacker News.",
+      "summary": "630 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -247,9 +247,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1191,
-          "comments": 629,
-          "observedAt": "2026-12-23T03:44:53Z"
+          "points": 1193,
+          "comments": 630,
+          "observedAt": "2026-12-23T04:17:52Z"
         }
       ],
       "featured": false
@@ -289,9 +289,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 704,
+          "points": 705,
           "comments": 112,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "observedAt": "2026-12-23T04:17:52Z"
         }
       ],
       "featured": false
