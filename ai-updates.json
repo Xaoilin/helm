@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:16:46Z",
+  "updatedAt": "2026-12-23T15:44:47Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "384 comments on Hacker News.",
+      "summary": "421 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 990,
-          "comments": 384,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "points": 1077,
+          "comments": 421,
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -86,7 +86,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "78 comments on Hacker News.",
+      "summary": "82 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -98,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 687,
-          "comments": 78,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "points": 700,
+          "comments": 82,
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -160,7 +160,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "521 comments on Hacker News.",
+      "summary": "522 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -173,8 +173,8 @@
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
           "points": 514,
-          "comments": 521,
-          "observedAt": "2026-12-23T14:45:18Z"
+          "comments": 522,
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -182,7 +182,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "275 comments on Hacker News.",
+      "summary": "276 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -194,8 +194,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 654,
-          "comments": 275,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "comments": 276,
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -203,7 +203,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "314 comments on Hacker News.",
+      "summary": "315 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -214,9 +214,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1538,
-          "comments": 314,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "points": 1539,
+          "comments": 315,
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -224,7 +224,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "538 comments on Hacker News.",
+      "summary": "539 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -236,9 +236,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1343,
-          "comments": 538,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "points": 1344,
+          "comments": 539,
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -257,9 +257,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1720,
+          "points": 1721,
           "comments": 517,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -291,9 +291,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1207,
+          "points": 1209,
           "comments": 643,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -312,9 +312,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 919,
+          "points": 920,
           "comments": 183,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -322,7 +322,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "113 comments on Hacker News.",
+      "summary": "114 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -334,8 +334,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
           "points": 709,
-          "comments": 113,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "comments": 114,
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
@@ -394,9 +394,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 937,
+          "points": 938,
           "comments": 267,
-          "observedAt": "2026-12-23T15:16:46Z"
+          "observedAt": "2026-12-23T15:44:47Z"
         }
       ],
       "featured": false
