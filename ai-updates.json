@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:17:27Z",
+  "updatedAt": "2026-12-23T07:44:51Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -128,9 +128,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 504,
+          "points": 505,
           "comments": 506,
-          "observedAt": "2026-12-23T07:17:27Z"
+          "observedAt": "2026-12-23T07:44:51Z"
         }
       ],
       "featured": false
@@ -159,7 +159,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "294 comments on Hacker News.",
+      "summary": "299 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -170,9 +170,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1451,
-          "comments": 294,
-          "observedAt": "2026-12-23T07:17:27Z"
+          "points": 1459,
+          "comments": 299,
+          "observedAt": "2026-12-23T07:44:51Z"
         }
       ],
       "featured": false
@@ -180,7 +180,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "526 comments on Hacker News.",
+      "summary": "527 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -192,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1315,
-          "comments": 526,
-          "observedAt": "2026-12-23T07:17:27Z"
+          "points": 1319,
+          "comments": 527,
+          "observedAt": "2026-12-23T07:44:51Z"
         }
       ],
       "featured": false
@@ -213,9 +213,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1704,
+          "points": 1705,
           "comments": 515,
-          "observedAt": "2026-12-23T07:17:27Z"
+          "observedAt": "2026-12-23T07:44:51Z"
         }
       ],
       "featured": false
@@ -247,9 +247,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1199,
+          "points": 1200,
           "comments": 637,
-          "observedAt": "2026-12-23T07:17:27Z"
+          "observedAt": "2026-12-23T07:44:51Z"
         }
       ],
       "featured": false
@@ -268,9 +268,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 901,
+          "points": 902,
           "comments": 177,
-          "observedAt": "2026-12-23T07:17:27Z"
+          "observedAt": "2026-12-23T07:44:51Z"
         }
       ],
       "featured": false
@@ -350,9 +350,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 933,
+          "points": 934,
           "comments": 267,
-          "observedAt": "2026-12-23T06:24:12Z"
+          "observedAt": "2026-12-23T07:44:51Z"
         }
       ],
       "featured": false
