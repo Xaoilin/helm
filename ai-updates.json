@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:17:20Z",
+  "updatedAt": "2026-12-23T14:45:18Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "321 comments on Hacker News.",
+      "summary": "351 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 850,
-          "comments": 321,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "points": 931,
+          "comments": 351,
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
@@ -86,7 +86,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "74 comments on Hacker News.",
+      "summary": "77 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -98,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 649,
-          "comments": 74,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "points": 672,
+          "comments": 77,
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
@@ -172,9 +172,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 513,
+          "points": 514,
           "comments": 521,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
@@ -203,7 +203,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "315 comments on Hacker News.",
+      "summary": "314 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -214,9 +214,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1529,
-          "comments": 315,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "points": 1534,
+          "comments": 314,
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
@@ -224,7 +224,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "536 comments on Hacker News.",
+      "summary": "537 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -236,9 +236,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1334,
-          "comments": 536,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "points": 1337,
+          "comments": 537,
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
@@ -246,7 +246,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "515 comments on Hacker News.",
+      "summary": "516 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -257,9 +257,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1717,
-          "comments": 515,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "points": 1718,
+          "comments": 516,
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
@@ -291,9 +291,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1206,
+          "points": 1207,
           "comments": 642,
-          "observedAt": "2026-12-23T13:45:03Z"
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
@@ -301,7 +301,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "182 comments on Hacker News.",
+      "summary": "183 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -313,8 +313,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
           "points": 918,
-          "comments": 182,
-          "observedAt": "2026-12-23T14:17:20Z"
+          "comments": 183,
+          "observedAt": "2026-12-23T14:45:18Z"
         }
       ],
       "featured": false
