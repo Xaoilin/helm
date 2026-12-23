@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:44:57Z",
+  "updatedAt": "2026-12-23T12:21:34Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -49,6 +49,28 @@
       "featured": false
     },
     {
+      "id": "bf0b0fed3c4178ccbc49",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "summary": "168 comments on Hacker News.",
+      "publishedAt": "2026-12-23T08:07:08Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51019938"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51019938",
+          "points": 470,
+          "comments": 168,
+          "observedAt": "2026-12-23T12:21:34Z",
+          "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "74dfb01fcec61866252e",
       "title": "Claude Code v2.1.357",
       "summary": "Bug fixes and reliability improvements",
@@ -64,7 +86,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "62 comments on Hacker News.",
+      "summary": "64 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -76,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 576,
-          "comments": 62,
-          "observedAt": "2026-12-23T11:44:57Z"
+          "points": 594,
+          "comments": 64,
+          "observedAt": "2026-12-23T12:21:34Z"
         }
       ],
       "featured": false
@@ -138,7 +160,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "514 comments on Hacker News.",
+      "summary": "517 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -150,9 +172,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 508,
-          "comments": 514,
-          "observedAt": "2026-12-23T11:44:57Z"
+          "points": 509,
+          "comments": 517,
+          "observedAt": "2026-12-23T12:21:34Z"
         }
       ],
       "featured": false
@@ -192,9 +214,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1512,
+          "points": 1515,
           "comments": 311,
-          "observedAt": "2026-12-23T11:44:57Z"
+          "observedAt": "2026-12-23T12:21:34Z"
         }
       ],
       "featured": false
@@ -202,7 +224,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "535 comments on Hacker News.",
+      "summary": "534 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -215,8 +237,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1328,
-          "comments": 535,
-          "observedAt": "2026-12-23T11:44:57Z"
+          "comments": 534,
+          "observedAt": "2026-12-23T12:21:34Z"
         }
       ],
       "featured": false
@@ -476,27 +498,6 @@
         "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "cfe41e9e26c3a7774de3",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "summary": "248 comments on Hacker News.",
-      "publishedAt": "2026-12-20T19:52:05Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50980867",
-          "points": 851,
-          "comments": 248,
-          "observedAt": "2026-12-23T06:24:12Z"
-        }
-      ],
       "featured": false
     }
   ]
