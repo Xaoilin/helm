@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:17:52Z",
+  "updatedAt": "2026-12-23T03:44:53Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -116,7 +116,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "490 comments on Hacker News.",
+      "summary": "492 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -128,9 +128,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 489,
-          "comments": 490,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "points": 492,
+          "comments": 492,
+          "observedAt": "2026-12-23T03:44:53Z"
         }
       ],
       "featured": false
@@ -149,9 +149,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 631,
+          "points": 633,
           "comments": 269,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "observedAt": "2026-12-23T03:44:53Z"
         }
       ],
       "featured": false
@@ -159,7 +159,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "271 comments on Hacker News.",
+      "summary": "273 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -170,9 +170,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1339,
-          "comments": 271,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "points": 1354,
+          "comments": 273,
+          "observedAt": "2026-12-23T03:44:53Z"
         }
       ],
       "featured": false
@@ -192,9 +192,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1284,
+          "points": 1290,
           "comments": 525,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "observedAt": "2026-12-23T03:44:53Z"
         }
       ],
       "featured": false
@@ -213,9 +213,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1688,
+          "points": 1691,
           "comments": 512,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "observedAt": "2026-12-23T03:44:53Z"
         }
       ],
       "featured": false
@@ -247,9 +247,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1189,
+          "points": 1191,
           "comments": 629,
-          "observedAt": "2026-12-23T03:17:52Z"
+          "observedAt": "2026-12-23T03:44:53Z"
         }
       ],
       "featured": false
@@ -407,7 +407,7 @@
     {
       "id": "c45cb8287e2c7bdd78e1",
       "title": "Claude Platform: Structured outputs later models",
-      "summary": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason…",
+      "summary": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the…",
       "publishedAt": "2026-12-21T00:00:00Z",
       "category": "models",
       "source": {
