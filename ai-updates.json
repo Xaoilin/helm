@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:21:34Z",
+  "updatedAt": "2026-12-23T12:44:59Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "168 comments on Hacker News.",
+      "summary": "199 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -62,10 +62,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
-          "points": 470,
-          "comments": 168,
-          "observedAt": "2026-12-23T12:21:34Z",
-          "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…"
+          "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
+          "points": 555,
+          "comments": 199,
+          "observedAt": "2026-12-23T12:44:59Z"
         }
       ],
       "featured": false
@@ -86,7 +86,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "64 comments on Hacker News.",
+      "summary": "65 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -98,9 +98,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 594,
-          "comments": 64,
-          "observedAt": "2026-12-23T12:21:34Z"
+          "points": 611,
+          "comments": 65,
+          "observedAt": "2026-12-23T12:44:59Z"
         }
       ],
       "featured": false
@@ -172,9 +172,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 509,
+          "points": 510,
           "comments": 517,
-          "observedAt": "2026-12-23T12:21:34Z"
+          "observedAt": "2026-12-23T12:44:59Z"
         }
       ],
       "featured": false
@@ -182,7 +182,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "273 comments on Hacker News.",
+      "summary": "274 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -194,8 +194,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 652,
-          "comments": 273,
-          "observedAt": "2026-12-23T10:44:52Z"
+          "comments": 274,
+          "observedAt": "2026-12-23T12:44:59Z"
         }
       ],
       "featured": false
@@ -214,9 +214,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1515,
+          "points": 1519,
           "comments": 311,
-          "observedAt": "2026-12-23T12:21:34Z"
+          "observedAt": "2026-12-23T12:44:59Z"
         }
       ],
       "featured": false
@@ -236,9 +236,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1328,
+          "points": 1329,
           "comments": 534,
-          "observedAt": "2026-12-23T12:21:34Z"
+          "observedAt": "2026-12-23T12:44:59Z"
         }
       ],
       "featured": false
@@ -257,9 +257,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1711,
+          "points": 1714,
           "comments": 515,
-          "observedAt": "2026-12-23T10:17:09Z"
+          "observedAt": "2026-12-23T12:44:59Z"
         }
       ],
       "featured": false
