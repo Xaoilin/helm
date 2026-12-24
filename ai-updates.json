@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:45:35Z",
+  "updatedAt": "2026-12-24T23:14:44Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -85,7 +85,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "735 comments on Hacker News.",
+      "summary": "736 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -98,8 +98,8 @@
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
           "points": 1629,
-          "comments": 735,
-          "observedAt": "2026-12-24T22:45:35Z"
+          "comments": 736,
+          "observedAt": "2026-12-24T23:14:44Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 833,
+          "points": 836,
           "comments": 114,
-          "observedAt": "2026-12-24T20:44:47Z"
+          "observedAt": "2026-12-24T23:14:44Z"
         }
       ],
       "featured": false
@@ -385,7 +385,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "184 comments on Hacker News.",
+      "summary": "185 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -397,8 +397,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
           "points": 935,
-          "comments": 184,
-          "observedAt": "2026-12-24T22:45:35Z"
+          "comments": 185,
+          "observedAt": "2026-12-24T23:14:44Z"
         }
       ],
       "featured": false
