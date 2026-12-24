@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:44:47Z",
+  "updatedAt": "2026-12-24T21:14:46Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -64,7 +64,7 @@
     {
       "id": "8a1c10d730630a29b8dc",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "186 comments on Hacker News.",
+      "summary": "187 comments on Hacker News.",
       "publishedAt": "2026-12-23T13:19:20Z",
       "category": "models",
       "source": {
@@ -76,8 +76,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
           "points": 592,
-          "comments": 186,
-          "observedAt": "2026-12-24T19:15:21Z"
+          "comments": 187,
+          "observedAt": "2026-12-24T21:14:46Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "189 comments on Hacker News.",
+      "summary": "190 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -119,8 +119,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 529,
-          "comments": 189,
-          "observedAt": "2026-12-24T20:44:47Z"
+          "comments": 190,
+          "observedAt": "2026-12-24T21:14:46Z"
         }
       ],
       "featured": false
@@ -187,9 +187,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51014479",
-          "points": 414,
+          "points": 415,
           "comments": 128,
-          "observedAt": "2026-12-24T17:44:47Z"
+          "observedAt": "2026-12-24T21:14:46Z"
         }
       ],
       "featured": false
@@ -287,7 +287,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "333 comments on Hacker News.",
+      "summary": "334 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -299,8 +299,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
           "points": 1582,
-          "comments": 333,
-          "observedAt": "2026-12-24T17:15:03Z"
+          "comments": 334,
+          "observedAt": "2026-12-24T21:14:46Z"
         }
       ],
       "featured": false
@@ -320,9 +320,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1385,
+          "points": 1386,
           "comments": 557,
-          "observedAt": "2026-12-24T20:44:47Z"
+          "observedAt": "2026-12-24T21:14:46Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1758,
+          "points": 1759,
           "comments": 523,
-          "observedAt": "2026-12-24T20:16:54Z"
+          "observedAt": "2026-12-24T21:14:46Z"
         }
       ],
       "featured": false
@@ -396,9 +396,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 933,
+          "points": 934,
           "comments": 184,
-          "observedAt": "2026-12-24T17:15:03Z"
+          "observedAt": "2026-12-24T21:14:46Z"
         }
       ],
       "featured": false
