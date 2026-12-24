@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:20:31Z",
+  "updatedAt": "2026-12-24T08:45:14Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -64,7 +64,7 @@
     {
       "id": "8a1c10d730630a29b8dc",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "185 comments on Hacker News.",
+      "summary": "186 comments on Hacker News.",
       "publishedAt": "2026-12-23T13:19:20Z",
       "category": "models",
       "source": {
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 581,
-          "comments": 185,
-          "observedAt": "2026-12-24T08:20:31Z"
+          "points": 582,
+          "comments": 186,
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1601,
+          "points": 1603,
           "comments": 723,
-          "observedAt": "2026-12-24T08:20:31Z"
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 514,
+          "points": 515,
           "comments": 177,
-          "observedAt": "2026-12-24T08:20:31Z"
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 821,
+          "points": 822,
           "comments": 110,
-          "observedAt": "2026-12-24T08:20:31Z"
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -187,9 +187,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "points": 484,
-          "comments": 254,
-          "observedAt": "2026-12-24T08:20:31Z"
+          "points": 485,
+          "comments": 255,
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -256,9 +256,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 664,
+          "points": 666,
           "comments": 281,
-          "observedAt": "2026-12-24T07:16:52Z"
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -299,9 +299,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1379,
+          "points": 1380,
           "comments": 550,
-          "observedAt": "2026-12-24T08:20:31Z"
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -320,9 +320,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1752,
+          "points": 1753,
           "comments": 522,
-          "observedAt": "2026-12-24T08:20:31Z"
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
@@ -396,9 +396,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 716,
+          "points": 717,
           "comments": 117,
-          "observedAt": "2026-12-24T06:48:01Z"
+          "observedAt": "2026-12-24T08:45:14Z"
         }
       ],
       "featured": false
