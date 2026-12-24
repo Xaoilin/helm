@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:44:54Z",
+  "updatedAt": "2026-12-24T10:15:52Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 582,
+          "points": 585,
           "comments": 186,
-          "observedAt": "2026-12-24T08:45:14Z"
+          "observedAt": "2026-12-24T10:15:52Z"
         }
       ],
       "featured": false
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1604,
+          "points": 1605,
           "comments": 724,
-          "observedAt": "2026-12-24T09:44:54Z"
+          "observedAt": "2026-12-24T10:15:52Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "177 comments on Hacker News.",
+      "summary": "179 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 515,
-          "comments": 177,
-          "observedAt": "2026-12-24T08:45:14Z"
+          "points": 517,
+          "comments": 179,
+          "observedAt": "2026-12-24T10:15:52Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 824,
+          "points": 825,
           "comments": 110,
-          "observedAt": "2026-12-24T09:44:54Z"
+          "observedAt": "2026-12-24T10:15:52Z"
         }
       ],
       "featured": false
@@ -299,9 +299,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1381,
+          "points": 1382,
           "comments": 550,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "observedAt": "2026-12-24T10:15:52Z"
         }
       ],
       "featured": false
@@ -309,7 +309,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "522 comments on Hacker News.",
+      "summary": "523 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -321,8 +321,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
           "points": 1755,
-          "comments": 522,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "comments": 523,
+          "observedAt": "2026-12-24T10:15:52Z"
         }
       ],
       "featured": false
