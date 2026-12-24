@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:44:52Z",
+  "updatedAt": "2026-12-24T02:20:17Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 567,
+          "points": 568,
           "comments": 185,
-          "observedAt": "2026-12-24T01:44:52Z"
+          "observedAt": "2026-12-24T02:20:17Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "708 comments on Hacker News.",
+      "summary": "711 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1582,
-          "comments": 708,
-          "observedAt": "2026-12-24T01:44:52Z"
+          "points": 1585,
+          "comments": 711,
+          "observedAt": "2026-12-24T02:20:17Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 481,
+          "points": 484,
           "comments": 167,
-          "observedAt": "2026-12-24T01:44:52Z"
+          "observedAt": "2026-12-24T02:20:17Z"
         }
       ],
       "featured": false
@@ -128,7 +128,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "105 comments on Hacker News.",
+      "summary": "106 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -140,9 +140,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 812,
-          "comments": 105,
-          "observedAt": "2026-12-24T01:44:52Z"
+          "points": 813,
+          "comments": 106,
+          "observedAt": "2026-12-24T02:20:17Z"
         }
       ],
       "featured": false
@@ -264,9 +264,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1563,
+          "points": 1564,
           "comments": 328,
-          "observedAt": "2026-12-24T00:50:25Z"
+          "observedAt": "2026-12-24T02:20:17Z"
         }
       ],
       "featured": false
@@ -274,7 +274,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "544 comments on Hacker News.",
+      "summary": "546 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -287,8 +287,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1368,
-          "comments": 544,
-          "observedAt": "2026-12-24T00:33:05Z"
+          "comments": 546,
+          "observedAt": "2026-12-24T02:20:17Z"
         }
       ],
       "featured": false
@@ -383,9 +383,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 715,
+          "points": 716,
           "comments": 116,
-          "observedAt": "2026-12-24T00:50:25Z"
+          "observedAt": "2026-12-24T02:20:17Z"
         }
       ],
       "featured": false
