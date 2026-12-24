@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:44:56Z",
+  "updatedAt": "2026-12-24T19:15:21Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 591,
+          "points": 592,
           "comments": 186,
-          "observedAt": "2026-12-24T16:45:13Z"
+          "observedAt": "2026-12-24T19:15:21Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "186 comments on Hacker News.",
+      "summary": "187 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -119,8 +119,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 528,
-          "comments": 186,
-          "observedAt": "2026-12-24T18:44:56Z"
+          "comments": 187,
+          "observedAt": "2026-12-24T19:15:21Z"
         }
       ],
       "featured": false
@@ -244,7 +244,7 @@
     {
       "id": "3923293acab2373beca5",
       "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "534 comments on Hacker News.",
+      "summary": "535 comments on Hacker News.",
       "publishedAt": "2026-12-22T18:13:58Z",
       "category": "models",
       "source": {
@@ -257,8 +257,8 @@
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
           "points": 532,
-          "comments": 534,
-          "observedAt": "2026-12-24T11:15:24Z"
+          "comments": 535,
+          "observedAt": "2026-12-24T19:15:21Z"
         }
       ],
       "featured": false
