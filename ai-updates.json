@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:45:19Z",
+  "updatedAt": "2026-12-24T16:17:07Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "183 comments on Hacker News.",
+      "summary": "185 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 526,
-          "comments": 183,
-          "observedAt": "2026-12-24T15:16:15Z"
+          "points": 527,
+          "comments": 185,
+          "observedAt": "2026-12-24T16:17:07Z"
         }
       ],
       "featured": false
@@ -299,9 +299,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1383,
+          "points": 1384,
           "comments": 554,
-          "observedAt": "2026-12-24T15:16:15Z"
+          "observedAt": "2026-12-24T16:17:07Z"
         }
       ],
       "featured": false
