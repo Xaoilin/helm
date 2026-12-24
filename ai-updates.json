@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:20:17Z",
+  "updatedAt": "2026-12-24T02:45:16Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1585,
+          "points": 1586,
           "comments": 711,
-          "observedAt": "2026-12-24T02:20:17Z"
+          "observedAt": "2026-12-24T02:45:16Z"
         }
       ],
       "featured": false
@@ -140,9 +140,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 813,
+          "points": 815,
           "comments": 106,
-          "observedAt": "2026-12-24T02:20:17Z"
+          "observedAt": "2026-12-24T02:45:16Z"
         }
       ],
       "featured": false
@@ -286,9 +286,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1368,
+          "points": 1369,
           "comments": 546,
-          "observedAt": "2026-12-24T02:20:17Z"
+          "observedAt": "2026-12-24T02:45:16Z"
         }
       ],
       "featured": false
