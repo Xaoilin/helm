@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:16:15Z",
+  "updatedAt": "2026-12-24T15:45:19Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 589,
+          "points": 590,
           "comments": 186,
-          "observedAt": "2026-12-24T14:16:35Z"
+          "observedAt": "2026-12-24T15:45:19Z"
         }
       ],
       "featured": false
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1618,
+          "points": 1621,
           "comments": 730,
-          "observedAt": "2026-12-24T15:16:15Z"
+          "observedAt": "2026-12-24T15:45:19Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 828,
+          "points": 829,
           "comments": 114,
-          "observedAt": "2026-12-24T13:16:04Z"
+          "observedAt": "2026-12-24T15:45:19Z"
         }
       ],
       "featured": false
@@ -266,7 +266,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "333 comments on Hacker News.",
+      "summary": "332 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -278,8 +278,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
           "points": 1581,
-          "comments": 333,
-          "observedAt": "2026-12-24T15:16:15Z"
+          "comments": 332,
+          "observedAt": "2026-12-24T15:45:19Z"
         }
       ],
       "featured": false
