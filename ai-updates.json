@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-24T10:15:52Z",
+  "updatedAt": "2026-12-24T10:45:10Z",
   "stories": [
+    {
+      "id": "2bc1010a1a584c0066bd",
+      "title": "Codex CLI Release: 0.180.0",
+      "summary": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378) Control…",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "category": "coding",
+      "source": {
+        "label": "Codex",
+        "url": "https://developers.openai.com/codex/changelog/#github-release-493867928"
+      },
+      "discussions": [],
+      "featured": true
+    },
     {
       "id": "0c7300ed7ce46c3dfeae",
       "title": "Claude Platform: Claude Sonnet 5.6",
@@ -85,7 +98,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "724 comments on Hacker News.",
+      "summary": "726 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -97,9 +110,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1605,
-          "comments": 724,
-          "observedAt": "2026-12-24T10:15:52Z"
+          "points": 1607,
+          "comments": 726,
+          "observedAt": "2026-12-24T10:45:10Z"
         }
       ],
       "featured": false
@@ -107,7 +120,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "179 comments on Hacker News.",
+      "summary": "180 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -118,9 +131,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 517,
-          "comments": 179,
-          "observedAt": "2026-12-24T10:15:52Z"
+          "points": 520,
+          "comments": 180,
+          "observedAt": "2026-12-24T10:45:10Z"
         }
       ],
       "featured": false
@@ -158,19 +171,6 @@
           "observedAt": "2026-12-24T10:15:52Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "2bc1010a1a584c0066bd",
-      "title": "Codex CLI Release: 0.180.0",
-      "summary": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378) Control…",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-493867928"
-      },
-      "discussions": [],
       "featured": false
     },
     {
