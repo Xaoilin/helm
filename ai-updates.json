@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:16:04Z",
+  "updatedAt": "2026-12-24T13:44:47Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 587,
+          "points": 588,
           "comments": 186,
-          "observedAt": "2026-12-24T12:21:00Z"
+          "observedAt": "2026-12-24T13:44:47Z"
         }
       ],
       "featured": false
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1613,
+          "points": 1614,
           "comments": 729,
-          "observedAt": "2026-12-24T13:16:04Z"
+          "observedAt": "2026-12-24T13:44:47Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 523,
+          "points": 524,
           "comments": 182,
-          "observedAt": "2026-12-24T13:16:04Z"
+          "observedAt": "2026-12-24T13:44:47Z"
         }
       ],
       "featured": false
@@ -287,7 +287,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "551 comments on Hacker News.",
+      "summary": "552 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -300,8 +300,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1383,
-          "comments": 551,
-          "observedAt": "2026-12-24T12:21:00Z"
+          "comments": 552,
+          "observedAt": "2026-12-24T13:44:47Z"
         }
       ],
       "featured": false
@@ -320,9 +320,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1755,
+          "points": 1756,
           "comments": 523,
-          "observedAt": "2026-12-24T10:15:52Z"
+          "observedAt": "2026-12-24T13:44:47Z"
         }
       ],
       "featured": false
