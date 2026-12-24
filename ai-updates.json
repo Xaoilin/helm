@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:44:44Z",
+  "updatedAt": "2026-12-24T13:16:04Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1611,
+          "points": 1613,
           "comments": 729,
-          "observedAt": "2026-12-24T12:44:44Z"
+          "observedAt": "2026-12-24T13:16:04Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 522,
+          "points": 523,
           "comments": 182,
-          "observedAt": "2026-12-24T12:21:00Z"
+          "observedAt": "2026-12-24T13:16:04Z"
         }
       ],
       "featured": false
@@ -141,7 +141,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "113 comments on Hacker News.",
+      "summary": "114 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 827,
-          "comments": 113,
-          "observedAt": "2026-12-24T12:21:00Z"
+          "points": 828,
+          "comments": 114,
+          "observedAt": "2026-12-24T13:16:04Z"
         }
       ],
       "featured": false
@@ -277,9 +277,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1577,
+          "points": 1578,
           "comments": 330,
-          "observedAt": "2026-12-24T12:44:44Z"
+          "observedAt": "2026-12-24T13:16:04Z"
         }
       ],
       "featured": false
@@ -354,9 +354,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1230,
+          "points": 1231,
           "comments": 657,
-          "observedAt": "2026-12-24T12:21:00Z"
+          "observedAt": "2026-12-24T13:16:04Z"
         }
       ],
       "featured": false
