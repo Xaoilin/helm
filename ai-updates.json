@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:45:00Z",
+  "updatedAt": "2026-12-24T20:16:54Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "188 comments on Hacker News.",
+      "summary": "189 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -119,8 +119,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 528,
-          "comments": 188,
-          "observedAt": "2026-12-24T19:45:00Z"
+          "comments": 189,
+          "observedAt": "2026-12-24T20:16:54Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 831,
+          "points": 832,
           "comments": 114,
-          "observedAt": "2026-12-24T18:17:43Z"
+          "observedAt": "2026-12-24T20:16:54Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1757,
+          "points": 1758,
           "comments": 523,
-          "observedAt": "2026-12-24T17:15:03Z"
+          "observedAt": "2026-12-24T20:16:54Z"
         }
       ],
       "featured": false
