@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:15:24Z",
+  "updatedAt": "2026-12-24T11:45:22Z",
   "stories": [
     {
       "id": "2bc1010a1a584c0066bd",
@@ -98,7 +98,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "728 comments on Hacker News.",
+      "summary": "729 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -111,8 +111,8 @@
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
           "points": 1608,
-          "comments": 728,
-          "observedAt": "2026-12-24T11:15:24Z"
+          "comments": 729,
+          "observedAt": "2026-12-24T11:45:22Z"
         }
       ],
       "featured": false
@@ -131,9 +131,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 521,
+          "points": 522,
           "comments": 181,
-          "observedAt": "2026-12-24T11:15:24Z"
+          "observedAt": "2026-12-24T11:45:22Z"
         }
       ],
       "featured": false
@@ -245,7 +245,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "281 comments on Hacker News.",
+      "summary": "282 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -257,8 +257,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 667,
-          "comments": 281,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "comments": 282,
+          "observedAt": "2026-12-24T11:45:22Z"
         }
       ],
       "featured": false
