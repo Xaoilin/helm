@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:44:47Z",
+  "updatedAt": "2026-12-24T14:16:35Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 588,
+          "points": 589,
           "comments": 186,
-          "observedAt": "2026-12-24T13:44:47Z"
+          "observedAt": "2026-12-24T14:16:35Z"
         }
       ],
       "featured": false
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1614,
+          "points": 1615,
           "comments": 729,
-          "observedAt": "2026-12-24T13:44:47Z"
+          "observedAt": "2026-12-24T14:16:35Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "182 comments on Hacker News.",
+      "summary": "183 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 524,
-          "comments": 182,
-          "observedAt": "2026-12-24T13:44:47Z"
+          "points": 525,
+          "comments": 183,
+          "observedAt": "2026-12-24T14:16:35Z"
         }
       ],
       "featured": false
@@ -266,7 +266,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "330 comments on Hacker News.",
+      "summary": "331 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -277,9 +277,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1578,
-          "comments": 330,
-          "observedAt": "2026-12-24T13:16:04Z"
+          "points": 1580,
+          "comments": 331,
+          "observedAt": "2026-12-24T14:16:35Z"
         }
       ],
       "featured": false
@@ -364,7 +364,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "183 comments on Hacker News.",
+      "summary": "184 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -375,9 +375,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 931,
-          "comments": 183,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "points": 932,
+          "comments": 184,
+          "observedAt": "2026-12-24T14:16:35Z"
         }
       ],
       "featured": false
