@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:23:58Z",
+  "updatedAt": "2026-12-24T06:48:01Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1597,
+          "points": 1598,
           "comments": 722,
-          "observedAt": "2026-12-24T06:23:58Z"
+          "observedAt": "2026-12-24T06:48:01Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "173 comments on Hacker News.",
+      "summary": "174 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 502,
-          "comments": 173,
-          "observedAt": "2026-12-24T06:23:58Z"
+          "points": 505,
+          "comments": 174,
+          "observedAt": "2026-12-24T06:48:01Z"
         }
       ],
       "featured": false
@@ -141,7 +141,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "108 comments on Hacker News.",
+      "summary": "109 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -154,8 +154,8 @@
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
           "points": 819,
-          "comments": 108,
-          "observedAt": "2026-12-24T06:23:58Z"
+          "comments": 109,
+          "observedAt": "2026-12-24T06:48:01Z"
         }
       ],
       "featured": false
@@ -277,9 +277,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1567,
+          "points": 1570,
           "comments": 328,
-          "observedAt": "2026-12-24T06:23:58Z"
+          "observedAt": "2026-12-24T06:48:01Z"
         }
       ],
       "featured": false
@@ -299,9 +299,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1374,
+          "points": 1376,
           "comments": 548,
-          "observedAt": "2026-12-24T06:23:58Z"
+          "observedAt": "2026-12-24T06:48:01Z"
         }
       ],
       "featured": false
@@ -320,9 +320,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1747,
+          "points": 1748,
           "comments": 522,
-          "observedAt": "2026-12-24T06:23:58Z"
+          "observedAt": "2026-12-24T06:48:01Z"
         }
       ],
       "featured": false
@@ -385,7 +385,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "116 comments on Hacker News.",
+      "summary": "117 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -397,8 +397,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
           "points": 716,
-          "comments": 116,
-          "observedAt": "2026-12-24T02:20:17Z"
+          "comments": 117,
+          "observedAt": "2026-12-24T06:48:01Z"
         }
       ],
       "featured": false
