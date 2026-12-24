@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:15:03Z",
+  "updatedAt": "2026-12-24T17:44:47Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1622,
+          "points": 1624,
           "comments": 730,
-          "observedAt": "2026-12-24T16:45:13Z"
+          "observedAt": "2026-12-24T17:44:47Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "185 comments on Hacker News.",
+      "summary": "186 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -119,8 +119,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 527,
-          "comments": 185,
-          "observedAt": "2026-12-24T16:17:07Z"
+          "comments": 186,
+          "observedAt": "2026-12-24T17:44:47Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 829,
+          "points": 830,
           "comments": 114,
-          "observedAt": "2026-12-24T15:45:19Z"
+          "observedAt": "2026-12-24T17:44:47Z"
         }
       ],
       "featured": false
@@ -171,6 +171,27 @@
         "url": "https://developers.openai.com/codex/changelog/#github-release-493867928"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "3ee7f1651226c2d70f63",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "128 comments on Hacker News.",
+      "publishedAt": "2026-12-22T22:02:33Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://mistral.ai/pricing/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51014479",
+          "points": 414,
+          "comments": 128,
+          "observedAt": "2026-12-24T17:44:47Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -256,9 +277,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 667,
+          "points": 668,
           "comments": 283,
-          "observedAt": "2026-12-24T15:16:15Z"
+          "observedAt": "2026-12-24T17:44:47Z"
         }
       ],
       "featured": false
@@ -287,7 +308,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "554 comments on Hacker News.",
+      "summary": "555 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -300,8 +321,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1384,
-          "comments": 554,
-          "observedAt": "2026-12-24T16:17:07Z"
+          "comments": 555,
+          "observedAt": "2026-12-24T17:44:47Z"
         }
       ],
       "featured": false
@@ -478,6 +499,27 @@
       "featured": false
     },
     {
+      "id": "b9ccceb15a6d9094e80f",
+      "title": "Claude sabotaged latest Strata release?",
+      "summary": "92 comments on Hacker News.",
+      "publishedAt": "2026-12-21T18:40:23Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50994725",
+          "points": 410,
+          "comments": 92,
+          "observedAt": "2026-12-24T17:44:47Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "62e65a4b46fb01261a59",
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "summary": "137 comments on Hacker News.",
@@ -496,32 +538,6 @@
           "observedAt": "2026-12-24T06:23:58Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "c48f58392883d6228641",
-      "title": "Claude Platform: Thinking titles",
-      "summary": "We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claude is…",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#thinking-titles"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "c45cb8287e2c7bdd78e1",
-      "title": "Claude Platform: Structured outputs later models",
-      "summary": "In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the…",
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
