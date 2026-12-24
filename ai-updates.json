@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:45:16Z",
+  "updatedAt": "2026-12-24T03:17:58Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 568,
+          "points": 569,
           "comments": 185,
-          "observedAt": "2026-12-24T02:20:17Z"
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1586,
+          "points": 1589,
           "comments": 711,
-          "observedAt": "2026-12-24T02:45:16Z"
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "167 comments on Hacker News.",
+      "summary": "169 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 484,
-          "comments": 167,
-          "observedAt": "2026-12-24T02:20:17Z"
+          "points": 488,
+          "comments": 169,
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -140,9 +140,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 815,
+          "points": 816,
           "comments": 106,
-          "observedAt": "2026-12-24T02:45:16Z"
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -175,8 +175,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
           "points": 480,
-          "comments": 250,
-          "observedAt": "2026-12-24T01:44:52Z"
+          "comments": 251,
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -243,9 +243,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 662,
+          "points": 663,
           "comments": 278,
-          "observedAt": "2026-12-24T00:50:25Z"
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -286,9 +286,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1369,
+          "points": 1370,
           "comments": 546,
-          "observedAt": "2026-12-24T02:45:16Z"
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -362,9 +362,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 928,
+          "points": 929,
           "comments": 183,
-          "observedAt": "2026-12-24T00:50:25Z"
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
@@ -444,9 +444,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 941,
+          "points": 942,
           "comments": 267,
-          "observedAt": "2026-12-23T21:45:28Z"
+          "observedAt": "2026-12-24T03:17:58Z"
         }
       ],
       "featured": false
