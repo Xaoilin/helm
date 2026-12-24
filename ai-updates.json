@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:45:17Z",
+  "updatedAt": "2026-12-24T05:16:32Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 572,
+          "points": 573,
           "comments": 185,
-          "observedAt": "2026-12-24T04:45:17Z"
+          "observedAt": "2026-12-24T05:16:32Z"
         }
       ],
       "featured": false
@@ -85,7 +85,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "712 comments on Hacker News.",
+      "summary": "713 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -98,8 +98,8 @@
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
           "points": 1593,
-          "comments": 712,
-          "observedAt": "2026-12-24T04:17:59Z"
+          "comments": 713,
+          "observedAt": "2026-12-24T05:16:32Z"
         }
       ],
       "featured": false
@@ -107,7 +107,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "169 comments on Hacker News.",
+      "summary": "170 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 494,
-          "comments": 169,
-          "observedAt": "2026-12-24T04:45:17Z"
+          "points": 496,
+          "comments": 170,
+          "observedAt": "2026-12-24T05:16:32Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 816,
+          "points": 817,
           "comments": 107,
-          "observedAt": "2026-12-24T04:17:59Z"
+          "observedAt": "2026-12-24T05:16:32Z"
         }
       ],
       "featured": false
@@ -187,9 +187,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
-          "points": 480,
+          "points": 481,
           "comments": 253,
-          "observedAt": "2026-12-24T03:45:11Z"
+          "observedAt": "2026-12-24T05:16:32Z"
         }
       ],
       "featured": false
@@ -245,7 +245,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "279 comments on Hacker News.",
+      "summary": "281 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -257,8 +257,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 663,
-          "comments": 279,
-          "observedAt": "2026-12-24T04:17:59Z"
+          "comments": 281,
+          "observedAt": "2026-12-24T05:16:32Z"
         }
       ],
       "featured": false
