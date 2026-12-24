@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:14:44Z",
+  "updatedAt": "2026-12-24T23:44:53Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -44,6 +44,27 @@
           "points": 829,
           "comments": 674,
           "observedAt": "2026-12-24T19:45:00Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "99c1cc26f3ee8195d0b3",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "summary": "180 comments on Hacker News.",
+      "publishedAt": "2026-12-24T20:02:13Z",
+      "category": "coding",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/openai/codex/issues/70477"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51042083",
+          "points": 426,
+          "comments": 180,
+          "observedAt": "2026-12-24T23:44:53Z"
         }
       ],
       "featured": false
@@ -97,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1629,
+          "points": 1630,
           "comments": 736,
-          "observedAt": "2026-12-24T23:14:44Z"
+          "observedAt": "2026-12-24T23:44:53Z"
         }
       ],
       "featured": false
@@ -118,9 +139,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 530,
+          "points": 531,
           "comments": 190,
-          "observedAt": "2026-12-24T21:44:56Z"
+          "observedAt": "2026-12-24T23:44:53Z"
         }
       ],
       "featured": false
@@ -364,7 +385,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "657 comments on Hacker News.",
+      "summary": "658 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -376,8 +397,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
           "points": 1233,
-          "comments": 657,
-          "observedAt": "2026-12-24T22:45:35Z"
+          "comments": 658,
+          "observedAt": "2026-12-24T23:44:53Z"
         }
       ],
       "featured": false
@@ -515,27 +536,6 @@
           "points": 410,
           "comments": 92,
           "observedAt": "2026-12-24T17:44:47Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "62e65a4b46fb01261a59",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "summary": "137 comments on Hacker News.",
-      "publishedAt": "2026-12-21T01:30:52Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50984048",
-          "points": 569,
-          "comments": 137,
-          "observedAt": "2026-12-24T06:23:58Z"
         }
       ],
       "featured": false
