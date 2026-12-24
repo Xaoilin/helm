@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:16:39Z",
+  "updatedAt": "2026-12-24T09:44:54Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1603,
+          "points": 1604,
           "comments": 724,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "observedAt": "2026-12-24T09:44:54Z"
         }
       ],
       "featured": false
@@ -153,9 +153,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 823,
+          "points": 824,
           "comments": 110,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "observedAt": "2026-12-24T09:44:54Z"
         }
       ],
       "featured": false
@@ -277,9 +277,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1575,
+          "points": 1576,
           "comments": 330,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "observedAt": "2026-12-24T09:44:54Z"
         }
       ],
       "featured": false
@@ -385,7 +385,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "117 comments on Hacker News.",
+      "summary": "119 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -397,8 +397,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
           "points": 718,
-          "comments": 117,
-          "observedAt": "2026-12-24T09:16:39Z"
+          "comments": 119,
+          "observedAt": "2026-12-24T09:44:54Z"
         }
       ],
       "featured": false
