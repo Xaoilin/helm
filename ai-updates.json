@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:50:25Z",
+  "updatedAt": "2026-12-24T01:17:07Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1578,
+          "points": 1580,
           "comments": 708,
-          "observedAt": "2026-12-24T00:50:25Z"
+          "observedAt": "2026-12-24T01:17:07Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "164 comments on Hacker News.",
+      "summary": "165 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
-          "points": 475,
-          "comments": 164,
-          "observedAt": "2026-12-24T00:50:25Z"
+          "points": 479,
+          "comments": 165,
+          "observedAt": "2026-12-24T01:17:07Z"
         }
       ],
       "featured": false
@@ -140,9 +140,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 810,
+          "points": 811,
           "comments": 105,
-          "observedAt": "2026-12-24T00:50:25Z"
+          "observedAt": "2026-12-24T01:17:07Z"
         }
       ],
       "featured": false
@@ -222,9 +222,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 527,
+          "points": 528,
           "comments": 532,
-          "observedAt": "2026-12-23T23:44:53Z"
+          "observedAt": "2026-12-24T01:17:07Z"
         }
       ],
       "featured": false
@@ -307,9 +307,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1741,
+          "points": 1742,
           "comments": 521,
-          "observedAt": "2026-12-24T00:33:05Z"
+          "observedAt": "2026-12-24T01:17:07Z"
         }
       ],
       "featured": false
