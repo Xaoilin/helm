@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:21:00Z",
+  "updatedAt": "2026-12-24T12:44:44Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -97,9 +97,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1610,
+          "points": 1611,
           "comments": 729,
-          "observedAt": "2026-12-24T12:21:00Z"
+          "observedAt": "2026-12-24T12:44:44Z"
         }
       ],
       "featured": false
@@ -277,9 +277,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1576,
+          "points": 1577,
           "comments": 330,
-          "observedAt": "2026-12-24T09:44:54Z"
+          "observedAt": "2026-12-24T12:44:44Z"
         }
       ],
       "featured": false
@@ -445,7 +445,7 @@
     {
       "id": "bd43c2a54a5ff8992b1b",
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "267 comments on Hacker News.",
+      "summary": "269 comments on Hacker News.",
       "publishedAt": "2026-12-21T19:52:37Z",
       "category": "research",
       "source": {
@@ -458,8 +458,8 @@
           "url": "https://news.ycombinator.com/item?id=50996047",
           "preview": "See also https://www.jonat.li/writing/share-your-traces",
           "points": 943,
-          "comments": 267,
-          "observedAt": "2026-12-24T06:23:58Z"
+          "comments": 269,
+          "observedAt": "2026-12-24T12:44:44Z"
         }
       ],
       "featured": false
