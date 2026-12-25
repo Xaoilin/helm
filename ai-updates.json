@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:45:22Z",
+  "updatedAt": "2026-12-25T09:16:37Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 483,
+          "points": 487,
           "comments": 210,
-          "observedAt": "2026-12-25T08:45:22Z"
+          "observedAt": "2026-12-25T09:16:37Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1636,
+          "points": 1639,
           "comments": 737,
-          "observedAt": "2026-12-25T08:19:11Z"
+          "observedAt": "2026-12-25T09:16:37Z"
         }
       ],
       "featured": false
@@ -128,7 +128,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "192 comments on Hacker News.",
+      "summary": "193 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -140,8 +140,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 532,
-          "comments": 192,
-          "observedAt": "2026-12-25T06:23:59Z"
+          "comments": 193,
+          "observedAt": "2026-12-25T09:16:37Z"
         }
       ],
       "featured": false
@@ -319,9 +319,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1584,
+          "points": 1585,
           "comments": 335,
-          "observedAt": "2026-12-25T07:45:17Z"
+          "observedAt": "2026-12-25T09:16:37Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1398,
+          "points": 1399,
           "comments": 558,
-          "observedAt": "2026-12-25T08:45:22Z"
+          "observedAt": "2026-12-25T09:16:37Z"
         }
       ],
       "featured": false
