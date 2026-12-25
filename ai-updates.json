@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:20:34Z",
+  "updatedAt": "2026-12-25T02:44:48Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 450,
+          "points": 458,
           "comments": 194,
-          "observedAt": "2026-12-25T02:20:34Z"
+          "observedAt": "2026-12-25T02:44:48Z"
         }
       ],
       "featured": false
@@ -128,7 +128,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "190 comments on Hacker News.",
+      "summary": "191 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -140,8 +140,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 531,
-          "comments": 190,
-          "observedAt": "2026-12-24T23:44:53Z"
+          "comments": 191,
+          "observedAt": "2026-12-25T02:44:48Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1390,
+          "points": 1391,
           "comments": 557,
-          "observedAt": "2026-12-24T22:45:35Z"
+          "observedAt": "2026-12-25T02:44:48Z"
         }
       ],
       "featured": false
@@ -362,9 +362,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1760,
+          "points": 1761,
           "comments": 523,
-          "observedAt": "2026-12-25T01:16:35Z"
+          "observedAt": "2026-12-25T02:44:48Z"
         }
       ],
       "featured": false
@@ -396,9 +396,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1233,
+          "points": 1234,
           "comments": 659,
-          "observedAt": "2026-12-25T01:44:49Z"
+          "observedAt": "2026-12-25T02:44:48Z"
         }
       ],
       "featured": false
@@ -438,9 +438,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 719,
+          "points": 720,
           "comments": 119,
-          "observedAt": "2026-12-24T16:45:13Z"
+          "observedAt": "2026-12-25T02:44:48Z"
         }
       ],
       "featured": false
