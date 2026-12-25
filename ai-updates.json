@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:45:21Z",
+  "updatedAt": "2026-12-25T10:15:38Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "211 comments on Hacker News.",
+      "summary": "215 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -63,8 +63,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
           "points": 487,
-          "comments": 211,
-          "observedAt": "2026-12-25T09:45:21Z"
+          "comments": 215,
+          "observedAt": "2026-12-25T10:15:38Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1400,
+          "points": 1401,
           "comments": 558,
-          "observedAt": "2026-12-25T09:45:21Z"
+          "observedAt": "2026-12-25T10:15:38Z"
         }
       ],
       "featured": false
@@ -385,7 +385,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "660 comments on Hacker News.",
+      "summary": "661 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -397,8 +397,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
           "points": 1238,
-          "comments": 660,
-          "observedAt": "2026-12-25T08:19:11Z"
+          "comments": 661,
+          "observedAt": "2026-12-25T10:15:38Z"
         }
       ],
       "featured": false
