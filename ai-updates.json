@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:45:06Z",
+  "updatedAt": "2026-12-25T18:18:01Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 507,
+          "points": 508,
           "comments": 228,
-          "observedAt": "2026-12-25T17:45:06Z"
+          "observedAt": "2026-12-25T18:18:01Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "740 comments on Hacker News.",
+      "summary": "741 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -119,8 +119,8 @@
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
           "points": 1642,
-          "comments": 740,
-          "observedAt": "2026-12-25T16:45:22Z"
+          "comments": 741,
+          "observedAt": "2026-12-25T18:18:01Z"
         }
       ],
       "featured": false
@@ -277,9 +277,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 535,
+          "points": 536,
           "comments": 538,
-          "observedAt": "2026-12-25T15:14:58Z"
+          "observedAt": "2026-12-25T18:18:01Z"
         }
       ],
       "featured": false
