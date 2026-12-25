@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:44:56Z",
+  "updatedAt": "2026-12-25T21:15:24Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "230 comments on Hacker News.",
+      "summary": "231 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -63,8 +63,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
           "points": 514,
-          "comments": 230,
-          "observedAt": "2026-12-25T20:44:56Z"
+          "comments": 231,
+          "observedAt": "2026-12-25T21:15:24Z"
         }
       ],
       "featured": false
@@ -162,7 +162,7 @@
     {
       "id": "4a827bcadd8a6edf0138",
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "114 comments on Hacker News.",
+      "summary": "115 comments on Hacker News.",
       "publishedAt": "2026-12-23T00:28:03Z",
       "category": "research",
       "source": {
@@ -175,8 +175,8 @@
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
           "points": 839,
-          "comments": 114,
-          "observedAt": "2026-12-25T14:16:04Z"
+          "comments": 115,
+          "observedAt": "2026-12-25T21:15:24Z"
         }
       ],
       "featured": false
@@ -406,7 +406,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "186 comments on Hacker News.",
+      "summary": "187 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -418,8 +418,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
           "points": 936,
-          "comments": 186,
-          "observedAt": "2026-12-25T14:16:04Z"
+          "comments": 187,
+          "observedAt": "2026-12-25T21:15:24Z"
         }
       ],
       "featured": false
