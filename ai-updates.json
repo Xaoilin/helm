@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:15:46Z",
+  "updatedAt": "2026-12-25T13:44:56Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "221 comments on Hacker News.",
+      "summary": "222 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 493,
-          "comments": 221,
-          "observedAt": "2026-12-25T13:15:46Z"
+          "points": 496,
+          "comments": 222,
+          "observedAt": "2026-12-25T13:44:56Z"
         }
       ],
       "featured": false
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 598,
+          "points": 599,
           "comments": 188,
-          "observedAt": "2026-12-25T13:15:46Z"
+          "observedAt": "2026-12-25T13:44:56Z"
         }
       ],
       "featured": false
@@ -208,9 +208,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51014479",
-          "points": 416,
+          "points": 417,
           "comments": 128,
-          "observedAt": "2026-12-24T22:15:05Z"
+          "observedAt": "2026-12-25T13:44:56Z"
         }
       ],
       "featured": false
@@ -277,9 +277,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51010756",
           "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 533,
+          "points": 534,
           "comments": 537,
-          "observedAt": "2026-12-25T04:45:23Z"
+          "observedAt": "2026-12-25T13:44:56Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1406,
+          "points": 1407,
           "comments": 558,
-          "observedAt": "2026-12-25T13:15:46Z"
+          "observedAt": "2026-12-25T13:44:56Z"
         }
       ],
       "featured": false
