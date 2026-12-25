@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:44:48Z",
+  "updatedAt": "2026-12-25T03:17:58Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "194 comments on Hacker News.",
+      "summary": "196 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 458,
-          "comments": 194,
-          "observedAt": "2026-12-25T02:44:48Z"
+          "points": 463,
+          "comments": 196,
+          "observedAt": "2026-12-25T03:17:58Z"
         }
       ],
       "featured": false
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 594,
+          "points": 595,
           "comments": 188,
-          "observedAt": "2026-12-25T02:20:34Z"
+          "observedAt": "2026-12-25T03:17:58Z"
         }
       ],
       "featured": false
@@ -308,7 +308,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "334 comments on Hacker News.",
+      "summary": "335 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -320,8 +320,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
           "points": 1583,
-          "comments": 334,
-          "observedAt": "2026-12-25T02:20:34Z"
+          "comments": 335,
+          "observedAt": "2026-12-25T03:17:58Z"
         }
       ],
       "featured": false
