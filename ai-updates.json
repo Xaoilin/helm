@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:45:00Z",
+  "updatedAt": "2026-12-25T06:23:59Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "204 comments on Hacker News.",
+      "summary": "208 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 473,
-          "comments": 204,
-          "observedAt": "2026-12-25T05:45:00Z"
+          "points": 474,
+          "comments": 208,
+          "observedAt": "2026-12-25T06:23:59Z"
         }
       ],
       "featured": false
@@ -128,7 +128,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "191 comments on Hacker News.",
+      "summary": "192 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -140,8 +140,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 532,
-          "comments": 191,
-          "observedAt": "2026-12-25T05:16:41Z"
+          "comments": 192,
+          "observedAt": "2026-12-25T06:23:59Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1394,
+          "points": 1398,
           "comments": 557,
-          "observedAt": "2026-12-25T05:16:41Z"
+          "observedAt": "2026-12-25T06:23:59Z"
         }
       ],
       "featured": false
@@ -351,7 +351,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "523 comments on Hacker News.",
+      "summary": "524 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -363,8 +363,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
           "points": 1761,
-          "comments": 523,
-          "observedAt": "2026-12-25T02:44:48Z"
+          "comments": 524,
+          "observedAt": "2026-12-25T06:23:59Z"
         }
       ],
       "featured": false
