@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:20:08Z",
+  "updatedAt": "2026-12-25T12:45:09Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 491,
+          "points": 492,
           "comments": 219,
-          "observedAt": "2026-12-25T12:20:08Z"
+          "observedAt": "2026-12-25T12:45:09Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1404,
+          "points": 1405,
           "comments": 558,
-          "observedAt": "2026-12-25T12:20:08Z"
+          "observedAt": "2026-12-25T12:45:09Z"
         }
       ],
       "featured": false
