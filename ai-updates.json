@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:17:58Z",
+  "updatedAt": "2026-12-25T03:45:27Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "196 comments on Hacker News.",
+      "summary": "197 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -63,8 +63,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
           "points": 463,
-          "comments": 196,
-          "observedAt": "2026-12-25T03:17:58Z"
+          "comments": 197,
+          "observedAt": "2026-12-25T03:45:27Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1631,
+          "points": 1632,
           "comments": 737,
-          "observedAt": "2026-12-25T01:44:49Z"
+          "observedAt": "2026-12-25T03:45:27Z"
         }
       ],
       "featured": false
@@ -287,7 +287,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "284 comments on Hacker News.",
+      "summary": "285 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -299,8 +299,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 669,
-          "comments": 284,
-          "observedAt": "2026-12-25T00:33:48Z"
+          "comments": 285,
+          "observedAt": "2026-12-25T03:45:27Z"
         }
       ],
       "featured": false
@@ -341,9 +341,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1391,
+          "points": 1392,
           "comments": 557,
-          "observedAt": "2026-12-25T02:44:48Z"
+          "observedAt": "2026-12-25T03:45:27Z"
         }
       ],
       "featured": false
@@ -396,9 +396,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1234,
+          "points": 1235,
           "comments": 659,
-          "observedAt": "2026-12-25T02:44:48Z"
+          "observedAt": "2026-12-25T03:45:27Z"
         }
       ],
       "featured": false
