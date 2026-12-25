@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:47:24Z",
+  "updatedAt": "2026-12-25T07:17:16Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 477,
+          "points": 478,
           "comments": 208,
-          "observedAt": "2026-12-25T06:47:24Z"
+          "observedAt": "2026-12-25T07:17:16Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1634,
+          "points": 1635,
           "comments": 737,
-          "observedAt": "2026-12-25T05:45:00Z"
+          "observedAt": "2026-12-25T07:17:16Z"
         }
       ],
       "featured": false
@@ -385,7 +385,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "659 comments on Hacker News.",
+      "summary": "660 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -397,8 +397,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
           "points": 1236,
-          "comments": 659,
-          "observedAt": "2026-12-25T05:16:41Z"
+          "comments": 660,
+          "observedAt": "2026-12-25T07:17:16Z"
         }
       ],
       "featured": false
