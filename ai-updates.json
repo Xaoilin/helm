@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:16:35Z",
+  "updatedAt": "2026-12-25T01:44:49Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "193 comments on Hacker News.",
+      "summary": "194 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 442,
-          "comments": 193,
-          "observedAt": "2026-12-25T01:16:35Z"
+          "points": 444,
+          "comments": 194,
+          "observedAt": "2026-12-25T01:44:49Z"
         }
       ],
       "featured": false
@@ -106,7 +106,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "736 comments on Hacker News.",
+      "summary": "737 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1630,
-          "comments": 736,
-          "observedAt": "2026-12-24T23:44:53Z"
+          "points": 1631,
+          "comments": 737,
+          "observedAt": "2026-12-25T01:44:49Z"
         }
       ],
       "featured": false
@@ -385,7 +385,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "658 comments on Hacker News.",
+      "summary": "659 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -397,8 +397,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
           "points": 1233,
-          "comments": 658,
-          "observedAt": "2026-12-24T23:44:53Z"
+          "comments": 659,
+          "observedAt": "2026-12-25T01:44:49Z"
         }
       ],
       "featured": false
