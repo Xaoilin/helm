@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:44:53Z",
+  "updatedAt": "2026-12-25T00:33:48Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "180 comments on Hacker News.",
+      "summary": "189 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 426,
-          "comments": 180,
-          "observedAt": "2026-12-24T23:44:53Z"
+          "points": 438,
+          "comments": 189,
+          "observedAt": "2026-12-25T00:33:48Z"
         }
       ],
       "featured": false
@@ -287,7 +287,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "283 comments on Hacker News.",
+      "summary": "284 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -299,8 +299,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 669,
-          "comments": 283,
-          "observedAt": "2026-12-24T22:15:05Z"
+          "comments": 284,
+          "observedAt": "2026-12-25T00:33:48Z"
         }
       ],
       "featured": false
