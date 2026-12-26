@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:50:17Z",
+  "updatedAt": "2026-12-26T01:15:57Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -230,8 +230,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51012173",
           "points": 490,
-          "comments": 256,
-          "observedAt": "2026-12-25T19:45:01Z"
+          "comments": 258,
+          "observedAt": "2026-12-26T01:15:57Z"
         }
       ],
       "featured": false
@@ -319,9 +319,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1591,
+          "points": 1592,
           "comments": 335,
-          "observedAt": "2026-12-25T21:45:15Z"
+          "observedAt": "2026-12-26T01:15:57Z"
         }
       ],
       "featured": false
@@ -362,9 +362,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1765,
+          "points": 1766,
           "comments": 524,
-          "observedAt": "2026-12-26T00:32:56Z"
+          "observedAt": "2026-12-26T01:15:57Z"
         }
       ],
       "featured": false
