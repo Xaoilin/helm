@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:15:21Z",
+  "updatedAt": "2026-12-26T15:44:45Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "136 comments on Hacker News.",
+      "summary": "138 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 403,
-          "comments": 136,
-          "observedAt": "2026-12-26T15:15:21Z"
+          "points": 405,
+          "comments": 138,
+          "observedAt": "2026-12-26T15:44:45Z"
         }
       ],
       "featured": false
@@ -406,7 +406,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "666 comments on Hacker News.",
+      "summary": "667 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -418,8 +418,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
           "points": 1241,
-          "comments": 666,
-          "observedAt": "2026-12-26T13:14:52Z"
+          "comments": 667,
+          "observedAt": "2026-12-26T15:44:45Z"
         }
       ],
       "featured": false
