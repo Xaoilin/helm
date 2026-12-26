@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:14:53Z",
+  "updatedAt": "2026-12-26T11:45:07Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "128 comments on Hacker News.",
+      "summary": "129 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 378,
-          "comments": 128,
-          "observedAt": "2026-12-26T11:14:53Z"
+          "points": 381,
+          "comments": 129,
+          "observedAt": "2026-12-26T11:45:07Z"
         }
       ],
       "featured": false
@@ -350,7 +350,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "560 comments on Hacker News.",
+      "summary": "562 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -363,8 +363,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1409,
-          "comments": 560,
-          "observedAt": "2026-12-26T04:17:21Z"
+          "comments": 562,
+          "observedAt": "2026-12-26T11:45:07Z"
         }
       ],
       "featured": false
