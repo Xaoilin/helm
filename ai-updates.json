@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:17:21Z",
+  "updatedAt": "2026-12-26T05:15:37Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -106,7 +106,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "741 comments on Hacker News.",
+      "summary": "742 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -119,8 +119,8 @@
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
           "points": 1645,
-          "comments": 741,
-          "observedAt": "2026-12-26T04:17:21Z"
+          "comments": 742,
+          "observedAt": "2026-12-26T05:15:37Z"
         }
       ],
       "featured": false
