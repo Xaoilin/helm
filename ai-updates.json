@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:16:53Z",
+  "updatedAt": "2026-12-26T03:45:27Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -85,7 +85,7 @@
     {
       "id": "8a1c10d730630a29b8dc",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "188 comments on Hacker News.",
+      "summary": "189 comments on Hacker News.",
       "publishedAt": "2026-12-23T13:19:20Z",
       "category": "models",
       "source": {
@@ -97,8 +97,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
           "points": 601,
-          "comments": 188,
-          "observedAt": "2026-12-25T20:44:56Z"
+          "comments": 189,
+          "observedAt": "2026-12-26T03:45:27Z"
         }
       ],
       "featured": false
@@ -438,9 +438,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
-          "points": 720,
+          "points": 721,
           "comments": 119,
-          "observedAt": "2026-12-25T02:44:48Z"
+          "observedAt": "2026-12-26T03:45:27Z"
         }
       ],
       "featured": false
