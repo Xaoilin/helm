@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:45:27Z",
+  "updatedAt": "2026-12-26T04:17:21Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 518,
+          "points": 519,
           "comments": 231,
-          "observedAt": "2026-12-26T02:45:22Z"
+          "observedAt": "2026-12-26T04:17:21Z"
         }
       ],
       "featured": false
@@ -118,9 +118,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1644,
+          "points": 1645,
           "comments": 741,
-          "observedAt": "2026-12-25T23:15:04Z"
+          "observedAt": "2026-12-26T04:17:21Z"
         }
       ],
       "featured": false
@@ -329,7 +329,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "559 comments on Hacker News.",
+      "summary": "560 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -342,8 +342,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1409,
-          "comments": 559,
-          "observedAt": "2026-12-25T16:45:22Z"
+          "comments": 560,
+          "observedAt": "2026-12-26T04:17:21Z"
         }
       ],
       "featured": false
