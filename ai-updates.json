@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:44:45Z",
+  "updatedAt": "2026-12-26T16:14:47Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "138 comments on Hacker News.",
+      "summary": "139 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 405,
-          "comments": 138,
-          "observedAt": "2026-12-26T15:44:45Z"
+          "points": 406,
+          "comments": 139,
+          "observedAt": "2026-12-26T16:14:47Z"
         }
       ],
       "featured": false
@@ -83,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
-          "points": 525,
+          "points": 526,
           "comments": 231,
-          "observedAt": "2026-12-26T15:15:21Z"
+          "observedAt": "2026-12-26T16:14:47Z"
         }
       ],
       "featured": false
@@ -139,9 +139,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1646,
+          "points": 1647,
           "comments": 743,
-          "observedAt": "2026-12-26T15:15:21Z"
+          "observedAt": "2026-12-26T16:14:47Z"
         }
       ],
       "featured": false
