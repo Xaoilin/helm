@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:45:22Z",
+  "updatedAt": "2026-12-26T03:16:53Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -128,7 +128,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "194 comments on Hacker News.",
+      "summary": "195 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -140,8 +140,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 532,
-          "comments": 194,
-          "observedAt": "2026-12-25T17:14:55Z"
+          "comments": 195,
+          "observedAt": "2026-12-26T03:16:53Z"
         }
       ],
       "featured": false
