@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:45:06Z",
+  "updatedAt": "2026-12-26T18:16:31Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 416,
+          "points": 419,
           "comments": 141,
-          "observedAt": "2026-12-26T17:45:06Z"
+          "observedAt": "2026-12-26T18:16:31Z"
         }
       ],
       "featured": false
@@ -308,7 +308,7 @@
     {
       "id": "679a6df9f788a238df09",
       "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "285 comments on Hacker News.",
+      "summary": "288 comments on Hacker News.",
       "publishedAt": "2026-12-22T17:21:32Z",
       "category": "models",
       "source": {
@@ -320,8 +320,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51009951",
           "points": 670,
-          "comments": 285,
-          "observedAt": "2026-12-25T16:45:22Z"
+          "comments": 288,
+          "observedAt": "2026-12-26T18:16:31Z"
         }
       ],
       "featured": false
