@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:44:50Z",
+  "updatedAt": "2026-12-26T10:14:46Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "124 comments on Hacker News.",
+      "summary": "125 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 369,
-          "comments": 124,
-          "observedAt": "2026-12-26T09:44:50Z"
+          "points": 373,
+          "comments": 125,
+          "observedAt": "2026-12-26T10:14:46Z"
         }
       ],
       "featured": false
