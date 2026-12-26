@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:18:57Z",
+  "updatedAt": "2026-12-26T12:45:25Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "130 comments on Hacker News.",
+      "summary": "134 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 387,
-          "comments": 130,
-          "observedAt": "2026-12-26T12:18:57Z"
+          "points": 388,
+          "comments": 134,
+          "observedAt": "2026-12-26T12:45:25Z"
         }
       ],
       "featured": false
@@ -149,7 +149,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "196 comments on Hacker News.",
+      "summary": "198 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -161,8 +161,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 532,
-          "comments": 196,
-          "observedAt": "2026-12-26T12:18:57Z"
+          "comments": 198,
+          "observedAt": "2026-12-26T12:45:25Z"
         }
       ],
       "featured": false
@@ -448,7 +448,7 @@
     {
       "id": "96f349ad0804e67be952",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summary": "119 comments on Hacker News.",
+      "summary": "121 comments on Hacker News.",
       "publishedAt": "2026-12-22T00:09:39Z",
       "category": "models",
       "source": {
@@ -460,8 +460,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50999634",
           "points": 721,
-          "comments": 119,
-          "observedAt": "2026-12-26T03:45:27Z"
+          "comments": 121,
+          "observedAt": "2026-12-26T12:45:25Z"
         }
       ],
       "featured": false
