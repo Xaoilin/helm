@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:45:15Z",
+  "updatedAt": "2026-12-26T08:17:17Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -44,6 +44,27 @@
           "points": 829,
           "comments": 674,
           "observedAt": "2026-12-24T19:45:00Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "7f368674fb07eba2b256",
+      "title": "Inference Cooperative",
+      "summary": "121 comments on Hacker News.",
+      "publishedAt": "2026-12-25T15:49:54Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://docs.inference.coop/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050669",
+          "points": 358,
+          "comments": 121,
+          "observedAt": "2026-12-26T08:17:17Z"
         }
       ],
       "featured": false
@@ -517,27 +538,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "b9ccceb15a6d9094e80f",
-      "title": "Claude sabotaged latest Strata release?",
-      "summary": "92 comments on Hacker News.",
-      "publishedAt": "2026-12-21T18:40:23Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50994725",
-          "points": 411,
-          "comments": 92,
-          "observedAt": "2026-12-26T02:45:22Z"
-        }
-      ],
       "featured": false
     }
   ]
