@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:44:45Z",
+  "updatedAt": "2026-12-27T06:21:53Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -362,9 +362,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1412,
+          "points": 1413,
           "comments": 562,
-          "observedAt": "2026-12-27T05:15:20Z"
+          "observedAt": "2026-12-27T06:21:53Z"
         }
       ],
       "featured": false
