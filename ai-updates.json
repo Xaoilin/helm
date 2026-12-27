@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:44:53Z",
+  "updatedAt": "2026-12-27T15:15:03Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -46,6 +46,19 @@
           "observedAt": "2026-12-24T19:45:00Z"
         }
       ],
+      "featured": false
+    },
+    {
+      "id": "626a9cf1fa76876d35b8",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-27T14:50:31Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "discussions": [],
       "featured": false
     },
     {
@@ -470,7 +483,7 @@
     {
       "id": "a90d0a8a8fc9e892cea7",
       "title": "Kimi K3.2 Flash",
-      "summary": "187 comments on Hacker News.",
+      "summary": "189 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:10:43Z",
       "category": "models",
       "source": {
@@ -482,8 +495,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000756",
           "points": 936,
-          "comments": 187,
-          "observedAt": "2026-12-25T21:15:24Z"
+          "comments": 189,
+          "observedAt": "2026-12-27T15:15:03Z"
         }
       ],
       "featured": false
@@ -531,19 +544,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "c1221597e3446fc500de",
-      "title": "Claude Platform: Analytics api rows without model or product",
-      "summary": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1…",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product"
       },
       "discussions": [],
       "featured": false
