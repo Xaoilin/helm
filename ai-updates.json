@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:15:03Z",
+  "updatedAt": "2026-12-27T15:45:12Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -195,9 +195,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1648,
+          "points": 1649,
           "comments": 746,
-          "observedAt": "2026-12-27T07:45:11Z"
+          "observedAt": "2026-12-27T15:45:12Z"
         }
       ],
       "featured": false
@@ -418,9 +418,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1414,
+          "points": 1415,
           "comments": 562,
-          "observedAt": "2026-12-27T11:44:53Z"
+          "observedAt": "2026-12-27T15:45:12Z"
         }
       ],
       "featured": false
