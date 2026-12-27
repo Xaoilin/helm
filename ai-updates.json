@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:20:15Z",
+  "updatedAt": "2026-12-27T03:19:01Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -139,9 +139,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1647,
+          "points": 1648,
           "comments": 745,
-          "observedAt": "2026-12-26T20:45:08Z"
+          "observedAt": "2026-12-27T03:19:01Z"
         }
       ],
       "featured": false
@@ -383,9 +383,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1770,
+          "points": 1771,
           "comments": 528,
-          "observedAt": "2026-12-27T01:44:56Z"
+          "observedAt": "2026-12-27T03:19:01Z"
         }
       ],
       "featured": false
