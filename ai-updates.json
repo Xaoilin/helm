@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:44:53Z",
+  "updatedAt": "2026-12-27T12:19:28Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -192,7 +192,7 @@
     {
       "id": "c2adbc2301fa76692365",
       "title": "Moonshot Kimi 3.2 Flash",
-      "summary": "198 comments on Hacker News.",
+      "summary": "199 comments on Hacker News.",
       "publishedAt": "2026-12-23T06:27:34Z",
       "category": "models",
       "source": {
@@ -204,8 +204,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019176",
           "points": 532,
-          "comments": 198,
-          "observedAt": "2026-12-26T12:45:25Z"
+          "comments": 199,
+          "observedAt": "2026-12-27T12:19:28Z"
         }
       ],
       "featured": false
@@ -372,7 +372,7 @@
     {
       "id": "2a519ed88fc78ce24f5d",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "335 comments on Hacker News.",
+      "summary": "337 comments on Hacker News.",
       "publishedAt": "2026-12-22T15:58:09Z",
       "category": "models",
       "source": {
@@ -384,8 +384,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
           "points": 1594,
-          "comments": 335,
-          "observedAt": "2026-12-27T09:15:46Z"
+          "comments": 337,
+          "observedAt": "2026-12-27T12:19:28Z"
         }
       ],
       "featured": false
@@ -460,9 +460,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1242,
+          "points": 1243,
           "comments": 664,
-          "observedAt": "2026-12-27T07:45:11Z"
+          "observedAt": "2026-12-27T12:19:28Z"
         }
       ],
       "featured": false
