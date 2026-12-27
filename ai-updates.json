@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:45:07Z",
+  "updatedAt": "2026-12-27T18:16:33Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -418,9 +418,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1415,
+          "points": 1416,
           "comments": 562,
-          "observedAt": "2026-12-27T15:45:12Z"
+          "observedAt": "2026-12-27T18:16:33Z"
         }
       ],
       "featured": false
@@ -428,7 +428,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "528 comments on Hacker News.",
+      "summary": "529 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -440,8 +440,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
           "points": 1773,
-          "comments": 528,
-          "observedAt": "2026-12-27T09:15:46Z"
+          "comments": 529,
+          "observedAt": "2026-12-27T18:16:33Z"
         }
       ],
       "featured": false
