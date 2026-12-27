@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:45:10Z",
+  "updatedAt": "2026-12-27T20:15:02Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -428,7 +428,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "529 comments on Hacker News.",
+      "summary": "530 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -440,8 +440,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
           "points": 1773,
-          "comments": 529,
-          "observedAt": "2026-12-27T18:16:33Z"
+          "comments": 530,
+          "observedAt": "2026-12-27T20:15:02Z"
         }
       ],
       "featured": false
