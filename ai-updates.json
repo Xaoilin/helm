@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:15:02Z",
+  "updatedAt": "2026-12-27T22:14:54Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -406,7 +406,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "562 comments on Hacker News.",
+      "summary": "563 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -419,8 +419,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1416,
-          "comments": 562,
-          "observedAt": "2026-12-27T18:16:33Z"
+          "comments": 563,
+          "observedAt": "2026-12-27T22:14:54Z"
         }
       ],
       "featured": false
