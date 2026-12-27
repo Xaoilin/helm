@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:15:46Z",
+  "updatedAt": "2026-12-27T09:45:08Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -72,7 +72,7 @@
     {
       "id": "99c1cc26f3ee8195d0b3",
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "231 comments on Hacker News.",
+      "summary": "232 comments on Hacker News.",
       "publishedAt": "2026-12-24T20:02:13Z",
       "category": "coding",
       "source": {
@@ -84,8 +84,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51042083",
           "points": 528,
-          "comments": 231,
-          "observedAt": "2026-12-26T21:45:17Z"
+          "comments": 232,
+          "observedAt": "2026-12-27T09:45:08Z"
         }
       ],
       "featured": false
