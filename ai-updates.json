@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:15:32Z",
+  "updatedAt": "2026-12-27T07:45:11Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -127,7 +127,7 @@
     {
       "id": "bf0b0fed3c4178ccbc49",
       "title": "Tell HN: Claude is stopping my everything",
-      "summary": "745 comments on Hacker News.",
+      "summary": "746 comments on Hacker News.",
       "publishedAt": "2026-12-23T08:07:08Z",
       "category": "models",
       "source": {
@@ -140,8 +140,8 @@
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
           "points": 1648,
-          "comments": 745,
-          "observedAt": "2026-12-27T03:19:01Z"
+          "comments": 746,
+          "observedAt": "2026-12-27T07:45:11Z"
         }
       ],
       "featured": false
@@ -195,9 +195,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 839,
+          "points": 840,
           "comments": 116,
-          "observedAt": "2026-12-25T23:15:04Z"
+          "observedAt": "2026-12-27T07:45:11Z"
         }
       ],
       "featured": false
@@ -417,9 +417,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1241,
+          "points": 1242,
           "comments": 664,
-          "observedAt": "2026-12-27T07:15:32Z"
+          "observedAt": "2026-12-27T07:45:11Z"
         }
       ],
       "featured": false
