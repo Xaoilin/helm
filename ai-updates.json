@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:14:54Z",
+  "updatedAt": "2026-12-27T22:44:56Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -75,9 +75,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 428,
+          "points": 429,
           "comments": 145,
-          "observedAt": "2026-12-27T19:45:10Z"
+          "observedAt": "2026-12-27T22:44:56Z"
         }
       ],
       "featured": false
@@ -396,9 +396,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1594,
+          "points": 1595,
           "comments": 337,
-          "observedAt": "2026-12-27T12:19:28Z"
+          "observedAt": "2026-12-27T22:44:56Z"
         }
       ],
       "featured": false
@@ -418,9 +418,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1416,
+          "points": 1417,
           "comments": 563,
-          "observedAt": "2026-12-27T22:14:54Z"
+          "observedAt": "2026-12-27T22:44:56Z"
         }
       ],
       "featured": false
@@ -473,9 +473,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
-          "points": 1243,
+          "points": 1244,
           "comments": 664,
-          "observedAt": "2026-12-27T12:19:28Z"
+          "observedAt": "2026-12-27T22:44:56Z"
         }
       ],
       "featured": false
