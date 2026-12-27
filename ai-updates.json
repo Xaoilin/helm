@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:44:57Z",
+  "updatedAt": "2026-12-27T11:16:20Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -65,6 +65,28 @@
           "points": 426,
           "comments": 145,
           "observedAt": "2026-12-27T09:15:46Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "977dd5f6b313084e6740",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "summary": "243 comments on Hacker News.",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51050528"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "points": 348,
+          "comments": 243,
+          "observedAt": "2026-12-27T11:16:20Z",
+          "preview": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research…"
         }
       ],
       "featured": false
@@ -216,9 +238,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "preview": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so…",
-          "points": 840,
+          "points": 841,
           "comments": 116,
-          "observedAt": "2026-12-27T07:45:11Z"
+          "observedAt": "2026-12-27T11:16:20Z"
         }
       ],
       "featured": false
@@ -524,28 +546,6 @@
         "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "bd43c2a54a5ff8992b1b",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "summary": "269 comments on Hacker News.",
-      "publishedAt": "2026-12-21T19:52:37Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://commontraces.org/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50996047",
-          "preview": "See also https://www.jonat.li/writing/share-your-traces",
-          "points": 946,
-          "comments": 269,
-          "observedAt": "2026-12-27T10:44:57Z"
-        }
-      ],
       "featured": false
     }
   ]
