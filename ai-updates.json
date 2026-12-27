@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:19:01Z",
+  "updatedAt": "2026-12-27T05:15:20Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "143 comments on Hacker News.",
+      "summary": "144 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -63,8 +63,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
           "points": 425,
-          "comments": 143,
-          "observedAt": "2026-12-27T00:35:40Z"
+          "comments": 144,
+          "observedAt": "2026-12-27T05:15:20Z"
         }
       ],
       "featured": false
@@ -362,9 +362,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1411,
+          "points": 1412,
           "comments": 562,
-          "observedAt": "2026-12-26T21:45:17Z"
+          "observedAt": "2026-12-27T05:15:20Z"
         }
       ],
       "featured": false
