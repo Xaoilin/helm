@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:44:57Z",
+  "updatedAt": "2026-12-28T00:36:17Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -406,7 +406,7 @@
     {
       "id": "7b8f6bed15377215c3c7",
       "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "563 comments on Hacker News.",
+      "summary": "564 comments on Hacker News.",
       "publishedAt": "2026-12-22T07:21:28Z",
       "category": "coding",
       "source": {
@@ -419,8 +419,8 @@
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
           "points": 1417,
-          "comments": 563,
-          "observedAt": "2026-12-27T22:44:56Z"
+          "comments": 564,
+          "observedAt": "2026-12-28T00:36:17Z"
         }
       ],
       "featured": false
@@ -462,7 +462,7 @@
     {
       "id": "768fca9ff48d45f5ec3f",
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "summary": "664 comments on Hacker News.",
+      "summary": "665 comments on Hacker News.",
       "publishedAt": "2026-12-22T02:18:16Z",
       "category": "models",
       "source": {
@@ -474,8 +474,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51000839",
           "points": 1244,
-          "comments": 664,
-          "observedAt": "2026-12-27T22:44:56Z"
+          "comments": 665,
+          "observedAt": "2026-12-28T00:36:17Z"
         }
       ],
       "featured": false
