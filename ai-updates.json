@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:45:08Z",
+  "updatedAt": "2026-12-28T22:47:05Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -25,6 +25,27 @@
         "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6"
       },
       "discussions": [],
+      "featured": false
+    },
+    {
+      "id": "0032b46613aaad4dca2c",
+      "title": "Check if Claude's trojan ran on your device",
+      "summary": "119 comments on Hacker News.",
+      "publishedAt": "2026-12-28T20:36:56Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51093851",
+          "points": 365,
+          "comments": 119,
+          "observedAt": "2026-12-28T22:47:05Z"
+        }
+      ],
       "featured": false
     },
     {
@@ -531,19 +552,6 @@
       "source": {
         "label": "Claude Platform",
         "url": "https://platform.claude.com/docs/en/release-notes/overview#resumption"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "49afd908cdaf4f3cf937",
-      "title": "Claude Platform: Claude tag bundle credentials and domains",
-      "summary": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in…",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains"
       },
       "discussions": [],
       "featured": false
