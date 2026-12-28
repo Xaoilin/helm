@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:47:05Z",
+  "updatedAt": "2026-12-28T23:16:38Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude's trojan ran on your device",
-      "summary": "119 comments on Hacker News.",
+      "summary": "139 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 365,
-          "comments": 119,
-          "observedAt": "2026-12-28T22:47:05Z"
+          "points": 425,
+          "comments": 139,
+          "observedAt": "2026-12-28T23:16:38Z"
         }
       ],
       "featured": false
