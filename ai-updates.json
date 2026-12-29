@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:47:07Z",
+  "updatedAt": "2026-12-29T06:24:08Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "297 comments on Hacker News.",
+      "summary": "301 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 837,
-          "comments": 297,
-          "observedAt": "2026-12-29T05:47:07Z"
+          "points": 857,
+          "comments": 301,
+          "observedAt": "2026-12-29T06:24:08Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "226 comments on Hacker News.",
+      "summary": "233 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 428,
-          "comments": 226,
-          "observedAt": "2026-12-29T05:47:07Z"
+          "points": 454,
+          "comments": 233,
+          "observedAt": "2026-12-29T06:24:08Z"
         }
       ],
       "featured": false
@@ -215,9 +215,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
-          "points": 605,
+          "points": 606,
           "comments": 191,
-          "observedAt": "2026-12-29T02:54:59Z"
+          "observedAt": "2026-12-29T06:24:08Z"
         }
       ],
       "featured": false
@@ -237,9 +237,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51019938",
           "preview": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by…",
-          "points": 1650,
+          "points": 1651,
           "comments": 748,
-          "observedAt": "2026-12-28T13:18:26Z"
+          "observedAt": "2026-12-29T06:24:08Z"
         }
       ],
       "featured": false
@@ -460,9 +460,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002896",
           "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1417,
+          "points": 1418,
           "comments": 564,
-          "observedAt": "2026-12-28T00:36:17Z"
+          "observedAt": "2026-12-29T06:24:08Z"
         }
       ],
       "featured": false
