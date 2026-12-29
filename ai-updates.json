@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:51:29Z",
+  "updatedAt": "2026-12-29T02:30:48Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -29,8 +29,8 @@
     },
     {
       "id": "0032b46613aaad4dca2c",
-      "title": "Check if Claude's trojan ran on your device",
-      "summary": "227 comments on Hacker News.",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "summary": "250 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 678,
-          "comments": 227,
-          "observedAt": "2026-12-29T01:51:29Z"
+          "points": 716,
+          "comments": 250,
+          "observedAt": "2026-12-29T02:30:48Z"
         }
       ],
       "featured": false
