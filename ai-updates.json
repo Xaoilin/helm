@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:46:02Z",
+  "updatedAt": "2026-12-29T00:39:56Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude's trojan ran on your device",
-      "summary": "160 comments on Hacker News.",
+      "summary": "180 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 492,
-          "comments": 160,
-          "observedAt": "2026-12-28T23:46:02Z"
+          "points": 581,
+          "comments": 180,
+          "observedAt": "2026-12-29T00:39:56Z"
         }
       ],
       "featured": false
@@ -449,7 +449,7 @@
     {
       "id": "de3e0e2f43ddf24e52cb",
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "530 comments on Hacker News.",
+      "summary": "531 comments on Hacker News.",
       "publishedAt": "2026-12-22T06:05:14Z",
       "category": "models",
       "source": {
@@ -461,8 +461,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51002442",
           "points": 1775,
-          "comments": 530,
-          "observedAt": "2026-12-28T12:21:38Z"
+          "comments": 531,
+          "observedAt": "2026-12-29T00:39:56Z"
         }
       ],
       "featured": false
