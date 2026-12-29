@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:17:33Z",
+  "updatedAt": "2026-12-29T16:45:13Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "a086fe2d2e529233f5ae",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "summary": "298 comments on Hacker News.",
+      "summary": "362 comments on Hacker News.",
       "publishedAt": "2026-12-29T14:16:35Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51104011",
-          "points": 543,
-          "comments": 298,
-          "observedAt": "2026-12-29T16:17:33Z"
+          "points": 641,
+          "comments": 362,
+          "observedAt": "2026-12-29T16:45:13Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "139 comments on Hacker News.",
+      "summary": "148 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
-          "points": 375,
-          "comments": 139,
-          "observedAt": "2026-12-29T16:17:33Z"
+          "points": 393,
+          "comments": 148,
+          "observedAt": "2026-12-29T16:45:13Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "684 comments on Hacker News.",
+      "summary": "694 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -83,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 977,
-          "comments": 684,
-          "observedAt": "2026-12-29T16:17:33Z"
+          "points": 995,
+          "comments": 694,
+          "observedAt": "2026-12-29T16:45:13Z"
         }
       ],
       "featured": false
@@ -93,7 +93,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "361 comments on Hacker News.",
+      "summary": "365 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -104,9 +104,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1081,
-          "comments": 361,
-          "observedAt": "2026-12-29T16:17:33Z"
+          "points": 1089,
+          "comments": 365,
+          "observedAt": "2026-12-29T16:45:13Z"
         }
       ],
       "featured": false
@@ -114,7 +114,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "383 comments on Hacker News.",
+      "summary": "386 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -125,9 +125,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 806,
-          "comments": 383,
-          "observedAt": "2026-12-29T16:17:33Z"
+          "points": 815,
+          "comments": 386,
+          "observedAt": "2026-12-29T16:45:13Z"
         }
       ],
       "featured": false
@@ -168,9 +168,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
-          "points": 342,
+          "points": 343,
           "comments": 112,
-          "observedAt": "2026-12-29T16:17:33Z"
+          "observedAt": "2026-12-29T16:45:13Z"
         }
       ],
       "featured": false
