@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:16:08Z",
+  "updatedAt": "2026-12-29T20:44:58Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -28,6 +28,27 @@
       "featured": false
     },
     {
+      "id": "123a25d231950b9640d9",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "summary": "91 comments on Hacker News.",
+      "publishedAt": "2026-12-29T15:45:09Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/simeronAI/marlin"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51105330",
+          "points": 338,
+          "comments": 91,
+          "observedAt": "2026-12-29T20:44:58Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "a086fe2d2e529233f5ae",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "summary": "575 comments on Hacker News.",
@@ -51,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "225 comments on Hacker News.",
+      "summary": "228 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -63,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 574,
-          "comments": 225,
-          "observedAt": "2026-12-29T20:16:08Z"
+          "points": 585,
+          "comments": 228,
+          "observedAt": "2026-12-29T20:44:58Z"
         }
       ],
       "featured": false
@@ -73,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "742 comments on Hacker News.",
+      "summary": "747 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -84,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1067,
-          "comments": 742,
-          "observedAt": "2026-12-29T20:16:08Z"
+          "points": 1072,
+          "comments": 747,
+          "observedAt": "2026-12-29T20:44:58Z"
         }
       ],
       "featured": false
@@ -94,7 +115,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "380 comments on Hacker News.",
+      "summary": "381 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -105,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1116,
-          "comments": 380,
-          "observedAt": "2026-12-29T20:16:08Z"
+          "points": 1119,
+          "comments": 381,
+          "observedAt": "2026-12-29T20:44:58Z"
         }
       ],
       "featured": false
@@ -115,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "407 comments on Hacker News.",
+      "summary": "409 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -126,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 856,
-          "comments": 407,
-          "observedAt": "2026-12-29T20:16:08Z"
+          "points": 858,
+          "comments": 409,
+          "observedAt": "2026-12-29T20:44:58Z"
         }
       ],
       "featured": false
@@ -225,9 +246,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050528",
           "preview": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research…",
-          "points": 351,
+          "points": 352,
           "comments": 248,
-          "observedAt": "2026-12-29T18:45:25Z"
+          "observedAt": "2026-12-29T20:44:58Z"
         }
       ],
       "featured": false
@@ -548,28 +569,6 @@
           "points": 1597,
           "comments": 338,
           "observedAt": "2026-12-29T12:45:24Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "7b8f6bed15377215c3c7",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "564 comments on Hacker News.",
-      "publishedAt": "2026-12-22T07:21:28Z",
-      "category": "coding",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=51002896"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51002896",
-          "preview": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent…",
-          "points": 1418,
-          "comments": 564,
-          "observedAt": "2026-12-29T06:24:08Z"
         }
       ],
       "featured": false
