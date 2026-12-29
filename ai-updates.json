@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:45:05Z",
+  "updatedAt": "2026-12-29T23:15:08Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "107 comments on Hacker News.",
+      "summary": "110 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 399,
-          "comments": 107,
-          "observedAt": "2026-12-29T22:45:05Z"
+          "points": 412,
+          "comments": 110,
+          "observedAt": "2026-12-29T23:15:08Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1083,
+          "points": 1084,
           "comments": 754,
-          "observedAt": "2026-12-29T22:45:05Z"
+          "observedAt": "2026-12-29T23:15:08Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "413 comments on Hacker News.",
+      "summary": "414 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -148,8 +148,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
           "points": 867,
-          "comments": 413,
-          "observedAt": "2026-12-29T22:45:05Z"
+          "comments": 414,
+          "observedAt": "2026-12-29T23:15:08Z"
         }
       ],
       "featured": false
