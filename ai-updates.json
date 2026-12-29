@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:44:50Z",
+  "updatedAt": "2026-12-29T18:19:41Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "a086fe2d2e529233f5ae",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "summary": "457 comments on Hacker News.",
+      "summary": "522 comments on Hacker News.",
       "publishedAt": "2026-12-29T14:16:35Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51104011",
-          "points": 808,
-          "comments": 457,
-          "observedAt": "2026-12-29T17:44:50Z"
+          "points": 909,
+          "comments": 522,
+          "observedAt": "2026-12-29T18:19:41Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "172 comments on Hacker News.",
+      "summary": "187 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
-          "points": 439,
-          "comments": 172,
-          "observedAt": "2026-12-29T17:44:50Z"
+          "points": 471,
+          "comments": 187,
+          "observedAt": "2026-12-29T18:19:41Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "716 comments on Hacker News.",
+      "summary": "724 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -83,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1019,
-          "comments": 716,
-          "observedAt": "2026-12-29T17:44:50Z"
+          "points": 1031,
+          "comments": 724,
+          "observedAt": "2026-12-29T18:19:41Z"
         }
       ],
       "featured": false
@@ -93,7 +93,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "372 comments on Hacker News.",
+      "summary": "373 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -104,9 +104,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1099,
-          "comments": 372,
-          "observedAt": "2026-12-29T17:44:50Z"
+          "points": 1106,
+          "comments": 373,
+          "observedAt": "2026-12-29T18:19:41Z"
         }
       ],
       "featured": false
@@ -114,7 +114,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "402 comments on Hacker News.",
+      "summary": "405 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -125,9 +125,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 840,
-          "comments": 402,
-          "observedAt": "2026-12-29T17:44:50Z"
+          "points": 841,
+          "comments": 405,
+          "observedAt": "2026-12-29T18:19:41Z"
         }
       ],
       "featured": false
@@ -156,7 +156,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "112 comments on Hacker News.",
+      "summary": "114 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -169,8 +169,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 343,
-          "comments": 112,
-          "observedAt": "2026-12-29T16:45:13Z"
+          "comments": 114,
+          "observedAt": "2026-12-29T18:19:41Z"
         }
       ],
       "featured": false
