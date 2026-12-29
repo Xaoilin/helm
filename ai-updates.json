@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:54:03Z",
+  "updatedAt": "2026-12-29T04:28:00Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "271 comments on Hacker News.",
+      "summary": "281 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -41,9 +41,30 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 770,
-          "comments": 271,
-          "observedAt": "2026-12-29T03:54:03Z"
+          "points": 785,
+          "comments": 281,
+          "observedAt": "2026-12-29T04:28:00Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "b7d6340070ba9924c1ff",
+      "title": "The Mind of a DeepSeek Engineer",
+      "summary": "200 comments on Hacker News.",
+      "publishedAt": "2026-12-28T19:51:59Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51093131",
+          "points": 374,
+          "comments": 200,
+          "observedAt": "2026-12-29T04:28:00Z"
         }
       ],
       "featured": false
@@ -96,9 +117,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 434,
+          "points": 435,
           "comments": 147,
-          "observedAt": "2026-12-29T02:54:59Z"
+          "observedAt": "2026-12-29T04:28:00Z"
         }
       ],
       "featured": false
@@ -541,19 +562,6 @@
           "observedAt": "2026-12-27T00:35:40Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "212289893f35bd28ec4a",
-      "title": "Claude Platform: Resumption",
-      "summary": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or…",
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Claude Platform",
-        "url": "https://platform.claude.com/docs/en/release-notes/overview#resumption"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
