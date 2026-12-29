@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:14:59Z",
+  "updatedAt": "2026-12-29T17:44:50Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "a086fe2d2e529233f5ae",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "summary": "410 comments on Hacker News.",
+      "summary": "457 comments on Hacker News.",
       "publishedAt": "2026-12-29T14:16:35Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51104011",
-          "points": 734,
-          "comments": 410,
-          "observedAt": "2026-12-29T17:14:59Z"
+          "points": 808,
+          "comments": 457,
+          "observedAt": "2026-12-29T17:44:50Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "154 comments on Hacker News.",
+      "summary": "172 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
-          "points": 414,
-          "comments": 154,
-          "observedAt": "2026-12-29T17:14:59Z"
+          "points": 439,
+          "comments": 172,
+          "observedAt": "2026-12-29T17:44:50Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "705 comments on Hacker News.",
+      "summary": "716 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -83,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1013,
-          "comments": 705,
-          "observedAt": "2026-12-29T17:14:59Z"
+          "points": 1019,
+          "comments": 716,
+          "observedAt": "2026-12-29T17:44:50Z"
         }
       ],
       "featured": false
@@ -104,9 +104,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1094,
+          "points": 1099,
           "comments": 372,
-          "observedAt": "2026-12-29T17:14:59Z"
+          "observedAt": "2026-12-29T17:44:50Z"
         }
       ],
       "featured": false
@@ -114,7 +114,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "396 comments on Hacker News.",
+      "summary": "402 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -125,9 +125,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 830,
-          "comments": 396,
-          "observedAt": "2026-12-29T17:14:59Z"
+          "points": 840,
+          "comments": 402,
+          "observedAt": "2026-12-29T17:44:50Z"
         }
       ],
       "featured": false
