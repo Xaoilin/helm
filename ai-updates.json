@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:30:48Z",
+  "updatedAt": "2026-12-29T02:54:59Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "250 comments on Hacker News.",
+      "summary": "257 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 716,
-          "comments": 250,
-          "observedAt": "2026-12-29T02:30:48Z"
+          "points": 730,
+          "comments": 257,
+          "observedAt": "2026-12-29T02:54:59Z"
         }
       ],
       "featured": false
@@ -96,9 +96,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
-          "points": 433,
+          "points": 434,
           "comments": 147,
-          "observedAt": "2026-12-29T01:51:29Z"
+          "observedAt": "2026-12-29T02:54:59Z"
         }
       ],
       "featured": false
@@ -183,7 +183,7 @@
     {
       "id": "8a1c10d730630a29b8dc",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "summary": "190 comments on Hacker News.",
+      "summary": "191 comments on Hacker News.",
       "publishedAt": "2026-12-23T13:19:20Z",
       "category": "models",
       "source": {
@@ -195,8 +195,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51022703",
           "points": 605,
-          "comments": 190,
-          "observedAt": "2026-12-27T23:44:57Z"
+          "comments": 191,
+          "observedAt": "2026-12-29T02:54:59Z"
         }
       ],
       "featured": false
