@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:16:40Z",
+  "updatedAt": "2026-12-29T14:45:01Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "635 comments on Hacker News.",
+      "summary": "651 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 886,
-          "comments": 635,
-          "observedAt": "2026-12-29T14:16:40Z"
+          "points": 910,
+          "comments": 651,
+          "observedAt": "2026-12-29T14:45:01Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "348 comments on Hacker News.",
+      "summary": "350 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1041,
-          "comments": 348,
-          "observedAt": "2026-12-29T14:16:40Z"
+          "points": 1055,
+          "comments": 350,
+          "observedAt": "2026-12-29T14:45:01Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "348 comments on Hacker News.",
+      "summary": "361 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -83,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 760,
-          "comments": 348,
-          "observedAt": "2026-12-29T14:16:40Z"
+          "points": 773,
+          "comments": 361,
+          "observedAt": "2026-12-29T14:45:01Z"
         }
       ],
       "featured": false
@@ -125,10 +125,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51080871",
+          "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 341,
           "comments": 111,
-          "observedAt": "2026-12-29T14:16:40Z",
-          "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)"
+          "observedAt": "2026-12-29T14:16:40Z"
         }
       ],
       "featured": false
