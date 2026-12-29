@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:25:32Z",
+  "updatedAt": "2026-12-29T03:54:03Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "268 comments on Hacker News.",
+      "summary": "271 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 752,
-          "comments": 268,
-          "observedAt": "2026-12-29T03:25:32Z"
+          "points": 770,
+          "comments": 271,
+          "observedAt": "2026-12-29T03:54:03Z"
         }
       ],
       "featured": false
