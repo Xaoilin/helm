@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:45:25Z",
+  "updatedAt": "2026-12-29T19:14:46Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "a086fe2d2e529233f5ae",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "summary": "546 comments on Hacker News.",
+      "summary": "575 comments on Hacker News.",
       "publishedAt": "2026-12-29T14:16:35Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51104011",
-          "points": 978,
-          "comments": 546,
-          "observedAt": "2026-12-29T18:45:25Z"
+          "points": 1069,
+          "comments": 575,
+          "observedAt": "2026-12-29T19:14:46Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "197 comments on Hacker News.",
+      "summary": "207 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
-          "points": 491,
-          "comments": 197,
-          "observedAt": "2026-12-29T18:45:25Z"
+          "points": 515,
+          "comments": 207,
+          "observedAt": "2026-12-29T19:14:46Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "727 comments on Hacker News.",
+      "summary": "737 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -83,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1041,
-          "comments": 727,
-          "observedAt": "2026-12-29T18:45:25Z"
+          "points": 1057,
+          "comments": 737,
+          "observedAt": "2026-12-29T19:14:46Z"
         }
       ],
       "featured": false
@@ -93,7 +93,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "373 comments on Hacker News.",
+      "summary": "378 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -104,9 +104,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1109,
-          "comments": 373,
-          "observedAt": "2026-12-29T18:45:25Z"
+          "points": 1113,
+          "comments": 378,
+          "observedAt": "2026-12-29T19:14:46Z"
         }
       ],
       "featured": false
@@ -114,7 +114,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "406 comments on Hacker News.",
+      "summary": "407 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -125,30 +125,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 846,
-          "comments": 406,
-          "observedAt": "2026-12-29T18:45:25Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "bbc9f70e777a5d3f8d06",
-      "title": "Introducing Gemini Helium",
-      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-      "publishedAt": "2026-12-18T16:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50953587",
-          "points": 829,
-          "comments": 674,
-          "observedAt": "2026-12-24T19:45:00Z"
+          "points": 850,
+          "comments": 407,
+          "observedAt": "2026-12-29T19:14:46Z"
         }
       ],
       "featured": false
@@ -176,6 +155,27 @@
       "featured": false
     },
     {
+      "id": "bbc9f70e777a5d3f8d06",
+      "title": "Introducing Gemini Helium",
+      "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "category": "models",
+      "source": {
+        "label": "Google Gemini",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50953587",
+          "points": 829,
+          "comments": 674,
+          "observedAt": "2026-12-24T19:45:00Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "626a9cf1fa76876d35b8",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "summary": "Details in the Google DeepMind release notes.",
@@ -191,7 +191,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "147 comments on Hacker News.",
+      "summary": "148 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -203,8 +203,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
           "points": 441,
-          "comments": 147,
-          "observedAt": "2026-12-29T13:16:05Z"
+          "comments": 148,
+          "observedAt": "2026-12-29T19:14:46Z"
         }
       ],
       "featured": false
