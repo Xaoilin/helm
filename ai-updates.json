@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:45:20Z",
+  "updatedAt": "2026-12-29T14:16:40Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "618 comments on Hacker News.",
+      "summary": "635 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 853,
-          "comments": 618,
-          "observedAt": "2026-12-29T13:45:20Z"
+          "points": 886,
+          "comments": 635,
+          "observedAt": "2026-12-29T14:16:40Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "345 comments on Hacker News.",
+      "summary": "348 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -62,9 +62,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1028,
-          "comments": 345,
-          "observedAt": "2026-12-29T13:45:20Z"
+          "points": 1041,
+          "comments": 348,
+          "observedAt": "2026-12-29T14:16:40Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "341 comments on Hacker News.",
+      "summary": "348 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -83,9 +83,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 737,
-          "comments": 341,
-          "observedAt": "2026-12-29T13:45:20Z"
+          "points": 760,
+          "comments": 348,
+          "observedAt": "2026-12-29T14:16:40Z"
         }
       ],
       "featured": false
@@ -107,6 +107,28 @@
           "points": 829,
           "comments": 674,
           "observedAt": "2026-12-24T19:45:00Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "5985dd2823f835e19976",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "summary": "111 comments on Hacker News.",
+      "publishedAt": "2026-12-28T02:37:09Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51080871"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51080871",
+          "points": 341,
+          "comments": 111,
+          "observedAt": "2026-12-29T14:16:40Z",
+          "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)"
         }
       ],
       "featured": false
@@ -539,27 +561,6 @@
           "points": 1244,
           "comments": 665,
           "observedAt": "2026-12-28T00:36:17Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "a90d0a8a8fc9e892cea7",
-      "title": "Kimi K3.2 Flash",
-      "summary": "189 comments on Hacker News.",
-      "publishedAt": "2026-12-22T02:10:43Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51000756",
-          "points": 937,
-          "comments": 189,
-          "observedAt": "2026-12-27T23:14:52Z"
         }
       ],
       "featured": false
