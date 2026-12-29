@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:14:46Z",
+  "updatedAt": "2026-12-29T19:45:01Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "207 comments on Hacker News.",
+      "summary": "221 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -62,9 +62,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
-          "points": 515,
-          "comments": 207,
-          "observedAt": "2026-12-29T19:14:46Z"
+          "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
+          "points": 544,
+          "comments": 221,
+          "observedAt": "2026-12-29T19:45:01Z"
         }
       ],
       "featured": false
@@ -72,7 +73,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "737 comments on Hacker News.",
+      "summary": "739 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -83,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1057,
-          "comments": 737,
-          "observedAt": "2026-12-29T19:14:46Z"
+          "points": 1062,
+          "comments": 739,
+          "observedAt": "2026-12-29T19:45:01Z"
         }
       ],
       "featured": false
@@ -93,7 +94,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "378 comments on Hacker News.",
+      "summary": "379 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -104,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1113,
-          "comments": 378,
-          "observedAt": "2026-12-29T19:14:46Z"
+          "points": 1115,
+          "comments": 379,
+          "observedAt": "2026-12-29T19:45:01Z"
         }
       ],
       "featured": false
@@ -125,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 850,
+          "points": 854,
           "comments": 407,
-          "observedAt": "2026-12-29T19:14:46Z"
+          "observedAt": "2026-12-29T19:45:01Z"
         }
       ],
       "featured": false
@@ -147,9 +148,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
-          "points": 343,
+          "points": 344,
           "comments": 114,
-          "observedAt": "2026-12-29T18:19:41Z"
+          "observedAt": "2026-12-29T19:45:01Z"
         }
       ],
       "featured": false
