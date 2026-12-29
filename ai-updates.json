@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:45:01Z",
+  "updatedAt": "2026-12-29T20:16:08Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -51,7 +51,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "221 comments on Hacker News.",
+      "summary": "225 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -63,9 +63,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 544,
-          "comments": 221,
-          "observedAt": "2026-12-29T19:45:01Z"
+          "points": 574,
+          "comments": 225,
+          "observedAt": "2026-12-29T20:16:08Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "739 comments on Hacker News.",
+      "summary": "742 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1062,
-          "comments": 739,
-          "observedAt": "2026-12-29T19:45:01Z"
+          "points": 1067,
+          "comments": 742,
+          "observedAt": "2026-12-29T20:16:08Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "379 comments on Hacker News.",
+      "summary": "380 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1115,
-          "comments": 379,
-          "observedAt": "2026-12-29T19:45:01Z"
+          "points": 1116,
+          "comments": 380,
+          "observedAt": "2026-12-29T20:16:08Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 854,
+          "points": 856,
           "comments": 407,
-          "observedAt": "2026-12-29T19:45:01Z"
+          "observedAt": "2026-12-29T20:16:08Z"
         }
       ],
       "featured": false
@@ -283,6 +283,27 @@
           "points": 353,
           "comments": 71,
           "observedAt": "2026-12-29T13:16:05Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "a56637d7990721539c6e",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "summary": "109 comments on Hacker News.",
+      "publishedAt": "2026-12-23T13:43:24Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/erfanzar/inferrex"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51022963",
+          "points": 338,
+          "comments": 109,
+          "observedAt": "2026-12-29T20:16:08Z"
         }
       ],
       "featured": false
@@ -549,27 +570,6 @@
           "points": 1418,
           "comments": 564,
           "observedAt": "2026-12-29T06:24:08Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "de3e0e2f43ddf24e52cb",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "summary": "531 comments on Hacker News.",
-      "publishedAt": "2026-12-22T06:05:14Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51002442",
-          "points": 1776,
-          "comments": 531,
-          "observedAt": "2026-12-29T03:25:32Z"
         }
       ],
       "featured": false
