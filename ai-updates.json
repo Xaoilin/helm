@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:44:54Z",
+  "updatedAt": "2026-12-30T14:17:47Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "140 comments on Hacker News.",
+      "summary": "141 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 559,
-          "comments": 140,
-          "observedAt": "2026-12-30T13:44:54Z"
+          "points": 560,
+          "comments": 141,
+          "observedAt": "2026-12-30T14:17:47Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "770 comments on Hacker News.",
+      "summary": "771 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1100,
-          "comments": 770,
-          "observedAt": "2026-12-30T13:44:54Z"
+          "points": 1102,
+          "comments": 771,
+          "observedAt": "2026-12-30T14:17:47Z"
         }
       ],
       "featured": false
@@ -115,7 +115,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "388 comments on Hacker News.",
+      "summary": "389 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1142,
-          "comments": 388,
-          "observedAt": "2026-12-30T13:15:55Z"
+          "points": 1144,
+          "comments": 389,
+          "observedAt": "2026-12-30T14:17:47Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 889,
+          "points": 890,
           "comments": 424,
-          "observedAt": "2026-12-30T13:44:54Z"
+          "observedAt": "2026-12-30T14:17:47Z"
         }
       ],
       "featured": false
