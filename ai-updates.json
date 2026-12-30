@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:45:22Z",
+  "updatedAt": "2026-12-30T22:16:00Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "244 comments on Hacker News.",
+      "summary": "284 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 340,
-          "comments": 244,
-          "observedAt": "2026-12-30T21:45:22Z"
+          "points": 370,
+          "comments": 284,
+          "observedAt": "2026-12-30T22:16:00Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "97 comments on Hacker News.",
+      "summary": "109 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 494,
-          "comments": 97,
-          "observedAt": "2026-12-30T21:45:22Z"
+          "points": 542,
+          "comments": 109,
+          "observedAt": "2026-12-30T22:16:00Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "153 comments on Hacker News.",
+      "summary": "154 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 592,
-          "comments": 153,
-          "observedAt": "2026-12-30T21:45:22Z"
+          "points": 594,
+          "comments": 154,
+          "observedAt": "2026-12-30T22:16:00Z"
         }
       ],
       "featured": false
@@ -148,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1116,
+          "points": 1119,
           "comments": 780,
-          "observedAt": "2026-12-30T21:45:22Z"
+          "observedAt": "2026-12-30T22:16:00Z"
         }
       ],
       "featured": false
@@ -179,7 +179,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "428 comments on Hacker News.",
+      "summary": "429 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 898,
-          "comments": 428,
-          "observedAt": "2026-12-30T21:45:22Z"
+          "points": 899,
+          "comments": 429,
+          "observedAt": "2026-12-30T22:16:00Z"
         }
       ],
       "featured": false
