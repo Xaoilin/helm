@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:45:16Z",
+  "updatedAt": "2026-12-30T05:16:52Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 481,
+          "points": 489,
           "comments": 123,
-          "observedAt": "2026-12-30T04:45:16Z"
+          "observedAt": "2026-12-30T05:16:52Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 639,
+          "points": 641,
           "comments": 254,
-          "observedAt": "2026-12-30T04:45:16Z"
+          "observedAt": "2026-12-30T05:16:52Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "763 comments on Hacker News.",
+      "summary": "764 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -106,8 +106,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1091,
-          "comments": 763,
-          "observedAt": "2026-12-30T04:18:28Z"
+          "comments": 764,
+          "observedAt": "2026-12-30T05:16:52Z"
         }
       ],
       "featured": false
@@ -234,7 +234,7 @@
     {
       "id": "977dd5f6b313084e6740",
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "summary": "248 comments on Hacker News.",
+      "summary": "249 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:34:21Z",
       "category": "models",
       "source": {
@@ -247,8 +247,8 @@
           "url": "https://news.ycombinator.com/item?id=51050528",
           "preview": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research…",
           "points": 352,
-          "comments": 248,
-          "observedAt": "2026-12-29T20:44:58Z"
+          "comments": 249,
+          "observedAt": "2026-12-30T05:16:52Z"
         }
       ],
       "featured": false
