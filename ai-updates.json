@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:45:19Z",
+  "updatedAt": "2026-12-30T09:16:39Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 514,
+          "points": 519,
           "comments": 133,
-          "observedAt": "2026-12-30T08:45:19Z"
+          "observedAt": "2026-12-30T09:16:39Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 645,
+          "points": 646,
           "comments": 256,
-          "observedAt": "2026-12-30T08:20:05Z"
+          "observedAt": "2026-12-30T09:16:39Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "767 comments on Hacker News.",
+      "summary": "768 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1094,
-          "comments": 767,
-          "observedAt": "2026-12-30T08:20:05Z"
+          "points": 1096,
+          "comments": 768,
+          "observedAt": "2026-12-30T09:16:39Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "418 comments on Hacker News.",
+      "summary": "419 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 880,
-          "comments": 418,
-          "observedAt": "2026-12-30T08:45:19Z"
+          "points": 881,
+          "comments": 419,
+          "observedAt": "2026-12-30T09:16:39Z"
         }
       ],
       "featured": false
