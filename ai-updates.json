@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:18:01Z",
+  "updatedAt": "2026-12-30T18:45:17Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "150 comments on Hacker News.",
+      "summary": "151 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 588,
-          "comments": 150,
-          "observedAt": "2026-12-30T18:18:01Z"
+          "points": 589,
+          "comments": 151,
+          "observedAt": "2026-12-30T18:45:17Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "264 comments on Hacker News.",
+      "summary": "265 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -85,8 +85,8 @@
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
           "points": 659,
-          "comments": 264,
-          "observedAt": "2026-12-30T18:18:01Z"
+          "comments": 265,
+          "observedAt": "2026-12-30T18:45:17Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "424 comments on Hacker News.",
+      "summary": "427 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -148,8 +148,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
           "points": 895,
-          "comments": 424,
-          "observedAt": "2026-12-30T17:45:12Z"
+          "comments": 427,
+          "observedAt": "2026-12-30T18:45:17Z"
         }
       ],
       "featured": false
@@ -177,6 +177,19 @@
       "featured": false
     },
     {
+      "id": "626a9cf1fa76876d35b8",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Details in the Google DeepMind release notes.",
+      "publishedAt": "2026-12-27T14:50:31Z",
+      "category": "models",
+      "source": {
+        "label": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      "discussions": [],
+      "featured": false
+    },
+    {
       "id": "bbc9f70e777a5d3f8d06",
       "title": "Introducing Gemini Helium",
       "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
@@ -198,22 +211,9 @@
       "featured": false
     },
     {
-      "id": "626a9cf1fa76876d35b8",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": "Details in the Google DeepMind release notes.",
-      "publishedAt": "2026-12-27T14:50:31Z",
-      "category": "models",
-      "source": {
-        "label": "Google DeepMind",
-        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "150 comments on Hacker News.",
+      "summary": "151 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -225,8 +225,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
           "points": 442,
-          "comments": 150,
-          "observedAt": "2026-12-30T11:44:59Z"
+          "comments": 151,
+          "observedAt": "2026-12-30T18:45:17Z"
         }
       ],
       "featured": false
