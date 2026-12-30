@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:45:06Z",
+  "updatedAt": "2026-12-30T13:15:55Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "136 comments on Hacker News.",
+      "summary": "138 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 548,
-          "comments": 136,
-          "observedAt": "2026-12-30T12:45:06Z"
+          "points": 551,
+          "comments": 138,
+          "observedAt": "2026-12-30T13:15:55Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "769 comments on Hacker News.",
+      "summary": "770 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -106,8 +106,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1099,
-          "comments": 769,
-          "observedAt": "2026-12-30T12:45:06Z"
+          "comments": 770,
+          "observedAt": "2026-12-30T13:15:55Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1141,
+          "points": 1142,
           "comments": 388,
-          "observedAt": "2026-12-30T12:45:06Z"
+          "observedAt": "2026-12-30T13:15:55Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "423 comments on Hacker News.",
+      "summary": "424 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -148,8 +148,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
           "points": 887,
-          "comments": 423,
-          "observedAt": "2026-12-30T12:45:06Z"
+          "comments": 424,
+          "observedAt": "2026-12-30T13:15:55Z"
         }
       ],
       "featured": false
