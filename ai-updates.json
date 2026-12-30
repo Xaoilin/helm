@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:44:55Z",
+  "updatedAt": "2026-12-30T02:20:38Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "115 comments on Hacker News.",
+      "summary": "117 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 448,
-          "comments": 115,
-          "observedAt": "2026-12-30T01:44:55Z"
+          "points": 457,
+          "comments": 117,
+          "observedAt": "2026-12-30T02:20:38Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "247 comments on Hacker News.",
+      "summary": "250 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 626,
-          "comments": 247,
-          "observedAt": "2026-12-30T01:44:55Z"
+          "points": 628,
+          "comments": 250,
+          "observedAt": "2026-12-30T02:20:38Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "758 comments on Hacker News.",
+      "summary": "760 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -106,8 +106,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1088,
-          "comments": 758,
-          "observedAt": "2026-12-30T01:44:55Z"
+          "comments": 760,
+          "observedAt": "2026-12-30T02:20:38Z"
         }
       ],
       "featured": false
@@ -115,7 +115,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "383 comments on Hacker News.",
+      "summary": "384 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -127,8 +127,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
           "points": 1128,
-          "comments": 383,
-          "observedAt": "2026-12-30T01:44:55Z"
+          "comments": 384,
+          "observedAt": "2026-12-30T02:20:38Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 871,
+          "points": 872,
           "comments": 414,
-          "observedAt": "2026-12-30T01:16:47Z"
+          "observedAt": "2026-12-30T02:20:38Z"
         }
       ],
       "featured": false
@@ -157,7 +157,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "117 comments on Hacker News.",
+      "summary": "118 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -170,8 +170,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 345,
-          "comments": 117,
-          "observedAt": "2026-12-30T00:33:53Z"
+          "comments": 118,
+          "observedAt": "2026-12-30T02:20:38Z"
         }
       ],
       "featured": false
