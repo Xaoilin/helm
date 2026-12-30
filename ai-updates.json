@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:16:39Z",
+  "updatedAt": "2026-12-30T09:45:02Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "133 comments on Hacker News.",
+      "summary": "134 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 519,
-          "comments": 133,
-          "observedAt": "2026-12-30T09:16:39Z"
+          "points": 528,
+          "comments": 134,
+          "observedAt": "2026-12-30T09:45:02Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 646,
+          "points": 647,
           "comments": 256,
-          "observedAt": "2026-12-30T09:16:39Z"
+          "observedAt": "2026-12-30T09:45:02Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "419 comments on Hacker News.",
+      "summary": "421 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 881,
-          "comments": 419,
-          "observedAt": "2026-12-30T09:16:39Z"
+          "points": 882,
+          "comments": 421,
+          "observedAt": "2026-12-30T09:45:02Z"
         }
       ],
       "featured": false
