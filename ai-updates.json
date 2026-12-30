@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:16:05Z",
+  "updatedAt": "2026-12-30T10:44:54Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 530,
+          "points": 533,
           "comments": 135,
-          "observedAt": "2026-12-30T10:16:05Z"
+          "observedAt": "2026-12-30T10:44:54Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 648,
+          "points": 649,
           "comments": 256,
-          "observedAt": "2026-12-30T10:16:05Z"
+          "observedAt": "2026-12-30T10:44:54Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1136,
+          "points": 1137,
           "comments": 386,
-          "observedAt": "2026-12-30T10:16:05Z"
+          "observedAt": "2026-12-30T10:44:54Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "421 comments on Hacker News.",
+      "summary": "423 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 883,
-          "comments": 421,
-          "observedAt": "2026-12-30T10:16:05Z"
+          "points": 884,
+          "comments": 423,
+          "observedAt": "2026-12-30T10:44:54Z"
         }
       ],
       "featured": false
