@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:17:47Z",
+  "updatedAt": "2026-12-30T14:45:19Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 560,
+          "points": 564,
           "comments": 141,
-          "observedAt": "2026-12-30T14:17:47Z"
+          "observedAt": "2026-12-30T14:45:19Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "257 comments on Hacker News.",
+      "summary": "258 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 654,
-          "comments": 257,
-          "observedAt": "2026-12-30T13:44:54Z"
+          "points": 655,
+          "comments": 258,
+          "observedAt": "2026-12-30T14:45:19Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "771 comments on Hacker News.",
+      "summary": "772 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1102,
-          "comments": 771,
-          "observedAt": "2026-12-30T14:17:47Z"
+          "points": 1103,
+          "comments": 772,
+          "observedAt": "2026-12-30T14:45:19Z"
         }
       ],
       "featured": false
