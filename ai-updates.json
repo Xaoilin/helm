@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:44:59Z",
+  "updatedAt": "2026-12-30T12:20:51Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 545,
+          "points": 547,
           "comments": 135,
-          "observedAt": "2026-12-30T11:44:59Z"
+          "observedAt": "2026-12-30T12:20:51Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "256 comments on Hacker News.",
+      "summary": "257 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 650,
-          "comments": 256,
-          "observedAt": "2026-12-30T11:44:59Z"
+          "points": 652,
+          "comments": 257,
+          "observedAt": "2026-12-30T12:20:51Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1097,
+          "points": 1098,
           "comments": 769,
-          "observedAt": "2026-12-30T10:16:05Z"
+          "observedAt": "2026-12-30T12:20:51Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1138,
+          "points": 1141,
           "comments": 387,
-          "observedAt": "2026-12-30T11:44:59Z"
+          "observedAt": "2026-12-30T12:20:51Z"
         }
       ],
       "featured": false
