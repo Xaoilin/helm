@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:15:16Z",
+  "updatedAt": "2026-12-30T17:45:12Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 580,
+          "points": 584,
           "comments": 150,
-          "observedAt": "2026-12-30T17:15:16Z"
+          "observedAt": "2026-12-30T17:45:12Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 657,
+          "points": 658,
           "comments": 264,
-          "observedAt": "2026-12-30T17:15:16Z"
+          "observedAt": "2026-12-30T17:45:12Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1109,
+          "points": 1111,
           "comments": 774,
-          "observedAt": "2026-12-30T17:15:16Z"
+          "observedAt": "2026-12-30T17:45:12Z"
         }
       ],
       "featured": false
@@ -115,7 +115,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "392 comments on Hacker News.",
+      "summary": "393 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -127,8 +127,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
           "points": 1145,
-          "comments": 392,
-          "observedAt": "2026-12-30T17:15:16Z"
+          "comments": 393,
+          "observedAt": "2026-12-30T17:45:12Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 893,
+          "points": 895,
           "comments": 424,
-          "observedAt": "2026-12-30T16:16:53Z"
+          "observedAt": "2026-12-30T17:45:12Z"
         }
       ],
       "featured": false
