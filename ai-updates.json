@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:33:53Z",
+  "updatedAt": "2026-12-30T00:52:05Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "112 comments on Hacker News.",
+      "summary": "113 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 431,
-          "comments": 112,
-          "observedAt": "2026-12-30T00:33:53Z"
+          "points": 436,
+          "comments": 113,
+          "observedAt": "2026-12-30T00:52:05Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1085,
+          "points": 1087,
           "comments": 756,
-          "observedAt": "2026-12-30T00:33:53Z"
+          "observedAt": "2026-12-30T00:52:05Z"
         }
       ],
       "featured": false
