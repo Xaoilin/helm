@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:45:15Z",
+  "updatedAt": "2026-12-30T00:33:53Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "111 comments on Hacker News.",
+      "summary": "112 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 417,
-          "comments": 111,
-          "observedAt": "2026-12-29T23:45:15Z"
+          "points": 431,
+          "comments": 112,
+          "observedAt": "2026-12-30T00:33:53Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 621,
+          "points": 623,
           "comments": 243,
-          "observedAt": "2026-12-29T23:45:15Z"
+          "observedAt": "2026-12-30T00:33:53Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1084,
+          "points": 1085,
           "comments": 756,
-          "observedAt": "2026-12-29T23:45:15Z"
+          "observedAt": "2026-12-30T00:33:53Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1125,
+          "points": 1126,
           "comments": 383,
-          "observedAt": "2026-12-29T23:45:15Z"
+          "observedAt": "2026-12-30T00:33:53Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 867,
+          "points": 870,
           "comments": 414,
-          "observedAt": "2026-12-29T23:15:08Z"
+          "observedAt": "2026-12-30T00:33:53Z"
         }
       ],
       "featured": false
@@ -157,7 +157,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "116 comments on Hacker News.",
+      "summary": "117 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -170,8 +170,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 345,
-          "comments": 116,
-          "observedAt": "2026-12-29T23:45:15Z"
+          "comments": 117,
+          "observedAt": "2026-12-30T00:33:53Z"
         }
       ],
       "featured": false
