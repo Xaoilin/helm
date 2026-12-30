@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:20:05Z",
+  "updatedAt": "2026-12-30T08:45:19Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 510,
+          "points": 514,
           "comments": 133,
-          "observedAt": "2026-12-30T08:20:05Z"
+          "observedAt": "2026-12-30T08:45:19Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1134,
+          "points": 1135,
           "comments": 386,
-          "observedAt": "2026-12-30T07:45:35Z"
+          "observedAt": "2026-12-30T08:45:19Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "416 comments on Hacker News.",
+      "summary": "418 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -148,8 +148,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
           "points": 880,
-          "comments": 416,
-          "observedAt": "2026-12-30T08:20:05Z"
+          "comments": 418,
+          "observedAt": "2026-12-30T08:45:19Z"
         }
       ],
       "featured": false
