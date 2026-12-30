@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:15:41Z",
+  "updatedAt": "2026-12-30T11:44:59Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 539,
+          "points": 545,
           "comments": 135,
-          "observedAt": "2026-12-30T11:15:41Z"
+          "observedAt": "2026-12-30T11:44:59Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 649,
+          "points": 650,
           "comments": 256,
-          "observedAt": "2026-12-30T10:44:54Z"
+          "observedAt": "2026-12-30T11:44:59Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1137,
+          "points": 1138,
           "comments": 387,
-          "observedAt": "2026-12-30T11:15:41Z"
+          "observedAt": "2026-12-30T11:44:59Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 884,
+          "points": 885,
           "comments": 423,
-          "observedAt": "2026-12-30T10:44:54Z"
+          "observedAt": "2026-12-30T11:44:59Z"
         }
       ],
       "featured": false
@@ -213,7 +213,7 @@
     {
       "id": "7f368674fb07eba2b256",
       "title": "Inference Cooperative",
-      "summary": "149 comments on Hacker News.",
+      "summary": "150 comments on Hacker News.",
       "publishedAt": "2026-12-25T15:49:54Z",
       "category": "research",
       "source": {
@@ -225,8 +225,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51050669",
           "points": 442,
-          "comments": 149,
-          "observedAt": "2026-12-30T03:18:30Z"
+          "comments": 150,
+          "observedAt": "2026-12-30T11:44:59Z"
         }
       ],
       "featured": false
