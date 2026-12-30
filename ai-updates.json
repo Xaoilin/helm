@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:18:28Z",
+  "updatedAt": "2026-12-30T04:45:16Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 477,
+          "points": 481,
           "comments": 123,
-          "observedAt": "2026-12-30T04:18:28Z"
+          "observedAt": "2026-12-30T04:45:16Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 638,
+          "points": 639,
           "comments": 254,
-          "observedAt": "2026-12-30T04:18:28Z"
+          "observedAt": "2026-12-30T04:45:16Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 876,
+          "points": 877,
           "comments": 415,
-          "observedAt": "2026-12-30T04:18:28Z"
+          "observedAt": "2026-12-30T04:45:16Z"
         }
       ],
       "featured": false
