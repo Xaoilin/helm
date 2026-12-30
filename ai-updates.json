@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:45:21Z",
+  "updatedAt": "2026-12-30T21:15:29Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -28,9 +28,31 @@
       "featured": false
     },
     {
+      "id": "e3fe89e219e97bef9966",
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "summary": "200 comments on Hacker News.",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "points": 310,
+          "comments": 200,
+          "observedAt": "2026-12-30T21:15:29Z",
+          "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert..."
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "80 comments on Hacker News.",
+      "summary": "92 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -41,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 423,
-          "comments": 80,
-          "observedAt": "2026-12-30T20:45:21Z"
+          "points": 459,
+          "comments": 92,
+          "observedAt": "2026-12-30T21:15:29Z"
         }
       ],
       "featured": false
@@ -62,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 589,
+          "points": 591,
           "comments": 153,
-          "observedAt": "2026-12-30T20:16:23Z"
+          "observedAt": "2026-12-30T21:15:29Z"
         }
       ],
       "featured": false
@@ -147,9 +169,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1147,
+          "points": 1148,
           "comments": 394,
-          "observedAt": "2026-12-30T19:45:00Z"
+          "observedAt": "2026-12-30T21:15:29Z"
         }
       ],
       "featured": false
@@ -548,27 +570,6 @@
           "points": 537,
           "comments": 539,
           "observedAt": "2026-12-25T22:15:44Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "679a6df9f788a238df09",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "289 comments on Hacker News.",
-      "publishedAt": "2026-12-22T17:21:32Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51009951",
-          "points": 671,
-          "comments": 289,
-          "observedAt": "2026-12-29T08:20:33Z"
         }
       ],
       "featured": false
