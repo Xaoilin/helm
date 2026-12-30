@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:15:55Z",
+  "updatedAt": "2026-12-30T13:44:54Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "138 comments on Hacker News.",
+      "summary": "140 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 551,
-          "comments": 138,
-          "observedAt": "2026-12-30T13:15:55Z"
+          "points": 559,
+          "comments": 140,
+          "observedAt": "2026-12-30T13:44:54Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 653,
+          "points": 654,
           "comments": 257,
-          "observedAt": "2026-12-30T12:45:06Z"
+          "observedAt": "2026-12-30T13:44:54Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1099,
+          "points": 1100,
           "comments": 770,
-          "observedAt": "2026-12-30T13:15:55Z"
+          "observedAt": "2026-12-30T13:44:54Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 887,
+          "points": 889,
           "comments": 424,
-          "observedAt": "2026-12-30T13:15:55Z"
+          "observedAt": "2026-12-30T13:44:54Z"
         }
       ],
       "featured": false
