@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:15:44Z",
+  "updatedAt": "2026-12-30T19:45:00Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -28,9 +28,30 @@
       "featured": false
     },
     {
+      "id": "8479509107b0a90a4934",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "55 comments on Hacker News.",
+      "publishedAt": "2026-12-30T16:38:29Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.jonathanlhuang.com/llms/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51120884",
+          "points": 335,
+          "comments": 55,
+          "observedAt": "2026-12-30T19:45:00Z"
+        }
+      ],
+      "featured": false
+    },
+    {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "151 comments on Hacker News.",
+      "summary": "152 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -42,8 +63,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
           "points": 589,
-          "comments": 151,
-          "observedAt": "2026-12-30T18:45:17Z"
+          "comments": 152,
+          "observedAt": "2026-12-30T19:45:00Z"
         }
       ],
       "featured": false
@@ -94,7 +115,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "775 comments on Hacker News.",
+      "summary": "778 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -106,8 +127,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1113,
-          "comments": 775,
-          "observedAt": "2026-12-30T19:15:44Z"
+          "comments": 778,
+          "observedAt": "2026-12-30T19:45:00Z"
         }
       ],
       "featured": false
@@ -126,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1146,
+          "points": 1147,
           "comments": 394,
-          "observedAt": "2026-12-30T19:15:44Z"
+          "observedAt": "2026-12-30T19:45:00Z"
         }
       ],
       "featured": false
@@ -147,9 +168,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 895,
+          "points": 896,
           "comments": 427,
-          "observedAt": "2026-12-30T18:45:17Z"
+          "observedAt": "2026-12-30T19:45:00Z"
         }
       ],
       "featured": false
@@ -548,27 +569,6 @@
           "points": 671,
           "comments": 289,
           "observedAt": "2026-12-29T08:20:33Z"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "id": "2a519ed88fc78ce24f5d",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "338 comments on Hacker News.",
-      "publishedAt": "2026-12-22T15:58:09Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://mistral.ai/news/mistral-discovery/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51008586",
-          "points": 1597,
-          "comments": 338,
-          "observedAt": "2026-12-29T12:45:24Z"
         }
       ],
       "featured": false
