@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:45:00Z",
+  "updatedAt": "2026-12-30T20:16:23Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "55 comments on Hacker News.",
+      "summary": "67 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 335,
-          "comments": 55,
-          "observedAt": "2026-12-30T19:45:00Z"
+          "points": 385,
+          "comments": 67,
+          "observedAt": "2026-12-30T20:16:23Z"
         }
       ],
       "featured": false
@@ -51,7 +51,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "152 comments on Hacker News.",
+      "summary": "153 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -63,8 +63,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
           "points": 589,
-          "comments": 152,
-          "observedAt": "2026-12-30T19:45:00Z"
+          "comments": 153,
+          "observedAt": "2026-12-30T20:16:23Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 659,
+          "points": 661,
           "comments": 265,
-          "observedAt": "2026-12-30T18:45:17Z"
+          "observedAt": "2026-12-30T20:16:23Z"
         }
       ],
       "featured": false
@@ -115,7 +115,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "778 comments on Hacker News.",
+      "summary": "779 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1113,
-          "comments": 778,
-          "observedAt": "2026-12-30T19:45:00Z"
+          "points": 1115,
+          "comments": 779,
+          "observedAt": "2026-12-30T20:16:23Z"
         }
       ],
       "featured": false
@@ -157,7 +157,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "427 comments on Hacker News.",
+      "summary": "428 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -169,8 +169,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
           "points": 896,
-          "comments": 427,
-          "observedAt": "2026-12-30T19:45:00Z"
+          "comments": 428,
+          "observedAt": "2026-12-30T20:16:23Z"
         }
       ],
       "featured": false
