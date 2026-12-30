@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:20:51Z",
+  "updatedAt": "2026-12-30T12:45:06Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "135 comments on Hacker News.",
+      "summary": "136 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 547,
-          "comments": 135,
-          "observedAt": "2026-12-30T12:20:51Z"
+          "points": 548,
+          "comments": 136,
+          "observedAt": "2026-12-30T12:45:06Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 652,
+          "points": 653,
           "comments": 257,
-          "observedAt": "2026-12-30T12:20:51Z"
+          "observedAt": "2026-12-30T12:45:06Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1098,
+          "points": 1099,
           "comments": 769,
-          "observedAt": "2026-12-30T12:20:51Z"
+          "observedAt": "2026-12-30T12:45:06Z"
         }
       ],
       "featured": false
@@ -115,7 +115,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "387 comments on Hacker News.",
+      "summary": "388 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -127,8 +127,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
           "points": 1141,
-          "comments": 387,
-          "observedAt": "2026-12-30T12:20:51Z"
+          "comments": 388,
+          "observedAt": "2026-12-30T12:45:06Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 885,
+          "points": 887,
           "comments": 423,
-          "observedAt": "2026-12-30T11:44:59Z"
+          "observedAt": "2026-12-30T12:45:06Z"
         }
       ],
       "featured": false
