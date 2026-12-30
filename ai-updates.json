@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:45:18Z",
+  "updatedAt": "2026-12-30T17:15:16Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "146 comments on Hacker News.",
+      "summary": "150 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 576,
-          "comments": 146,
-          "observedAt": "2026-12-30T16:45:18Z"
+          "points": 580,
+          "comments": 150,
+          "observedAt": "2026-12-30T17:15:16Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "261 comments on Hacker News.",
+      "summary": "264 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -85,8 +85,8 @@
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
           "points": 657,
-          "comments": 261,
-          "observedAt": "2026-12-30T16:45:18Z"
+          "comments": 264,
+          "observedAt": "2026-12-30T17:15:16Z"
         }
       ],
       "featured": false
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1108,
+          "points": 1109,
           "comments": 774,
-          "observedAt": "2026-12-30T16:45:18Z"
+          "observedAt": "2026-12-30T17:15:16Z"
         }
       ],
       "featured": false
@@ -115,7 +115,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "391 comments on Hacker News.",
+      "summary": "392 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -127,8 +127,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
           "points": 1145,
-          "comments": 391,
-          "observedAt": "2026-12-30T16:16:53Z"
+          "comments": 392,
+          "observedAt": "2026-12-30T17:15:16Z"
         }
       ],
       "featured": false
