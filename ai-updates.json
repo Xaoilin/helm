@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:52:05Z",
+  "updatedAt": "2026-12-30T01:16:47Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "113 comments on Hacker News.",
+      "summary": "115 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 436,
-          "comments": 113,
-          "observedAt": "2026-12-30T00:52:05Z"
+          "points": 442,
+          "comments": 115,
+          "observedAt": "2026-12-30T01:16:47Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "243 comments on Hacker News.",
+      "summary": "244 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 623,
-          "comments": 243,
-          "observedAt": "2026-12-30T00:33:53Z"
+          "points": 625,
+          "comments": 244,
+          "observedAt": "2026-12-30T01:16:47Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "756 comments on Hacker News.",
+      "summary": "757 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -105,9 +105,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1087,
-          "comments": 756,
-          "observedAt": "2026-12-30T00:52:05Z"
+          "points": 1088,
+          "comments": 757,
+          "observedAt": "2026-12-30T01:16:47Z"
         }
       ],
       "featured": false
@@ -126,9 +126,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1126,
+          "points": 1127,
           "comments": 383,
-          "observedAt": "2026-12-30T00:33:53Z"
+          "observedAt": "2026-12-30T01:16:47Z"
         }
       ],
       "featured": false
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 870,
+          "points": 871,
           "comments": 414,
-          "observedAt": "2026-12-30T00:33:53Z"
+          "observedAt": "2026-12-30T01:16:47Z"
         }
       ],
       "featured": false
