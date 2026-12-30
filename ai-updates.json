@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:48:38Z",
+  "updatedAt": "2026-12-30T07:17:24Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 497,
+          "points": 502,
           "comments": 126,
-          "observedAt": "2026-12-30T06:48:38Z"
+          "observedAt": "2026-12-30T07:17:24Z"
         }
       ],
       "featured": false
@@ -72,7 +72,7 @@
     {
       "id": "0895c6e96f7aedd1b73f",
       "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "summary": "254 comments on Hacker News.",
+      "summary": "256 comments on Hacker News.",
       "publishedAt": "2026-12-29T11:12:53Z",
       "category": "models",
       "source": {
@@ -84,9 +84,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 642,
-          "comments": 254,
-          "observedAt": "2026-12-30T05:45:03Z"
+          "points": 644,
+          "comments": 256,
+          "observedAt": "2026-12-30T07:17:24Z"
         }
       ],
       "featured": false
@@ -136,7 +136,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "415 comments on Hacker News.",
+      "summary": "416 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -147,9 +147,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 878,
-          "comments": 415,
-          "observedAt": "2026-12-30T06:24:21Z"
+          "points": 879,
+          "comments": 416,
+          "observedAt": "2026-12-30T07:17:24Z"
         }
       ],
       "featured": false
@@ -157,7 +157,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "120 comments on Hacker News.",
+      "summary": "123 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -170,8 +170,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 345,
-          "comments": 120,
-          "observedAt": "2026-12-30T06:48:38Z"
+          "comments": 123,
+          "observedAt": "2026-12-30T07:17:24Z"
         }
       ],
       "featured": false
