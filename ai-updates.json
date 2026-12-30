@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:16:23Z",
+  "updatedAt": "2026-12-30T20:45:21Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "67 comments on Hacker News.",
+      "summary": "80 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -41,9 +41,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 385,
-          "comments": 67,
-          "observedAt": "2026-12-30T20:16:23Z"
+          "points": 423,
+          "comments": 80,
+          "observedAt": "2026-12-30T20:45:21Z"
         }
       ],
       "featured": false
@@ -115,7 +115,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "779 comments on Hacker News.",
+      "summary": "780 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -127,8 +127,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1115,
-          "comments": 779,
-          "observedAt": "2026-12-30T20:16:23Z"
+          "comments": 780,
+          "observedAt": "2026-12-30T20:45:21Z"
         }
       ],
       "featured": false
@@ -168,9 +168,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 896,
+          "points": 897,
           "comments": 428,
-          "observedAt": "2026-12-30T20:16:23Z"
+          "observedAt": "2026-12-30T20:45:21Z"
         }
       ],
       "featured": false
