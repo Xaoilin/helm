@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:45:29Z",
+  "updatedAt": "2026-12-31T10:16:15Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "418 comments on Hacker News.",
+      "summary": "420 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 518,
-          "comments": 418,
-          "observedAt": "2026-12-31T09:45:29Z"
+          "points": 523,
+          "comments": 420,
+          "observedAt": "2026-12-31T10:16:15Z"
         }
       ],
       "featured": false
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1018,
+          "points": 1025,
           "comments": 220,
-          "observedAt": "2026-12-31T09:45:29Z"
+          "observedAt": "2026-12-31T10:16:15Z"
         }
       ],
       "featured": false
