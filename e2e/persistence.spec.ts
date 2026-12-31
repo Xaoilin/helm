@@ -294,5 +294,5 @@ test('validates, persists, reloads, and resets the account app time zone', async
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Settings', exact: true })).toBeVisible();
   await expect(page.getByLabel('IANA time zone')).toHaveValue('');
-  await expect(page.getByText('Automatic', { exact: true })).toBeVisible();
+  await expect(page.locator('.app-time-zone-heading').getByText('Automatic', { exact: true })).toBeVisible();
 });

@@ -38,7 +38,7 @@ test('restored prayer history fits the dashboard and keeps every correction reac
       const area = grid.getBoundingClientRect();
       const elements = [
         ...grid.children,
-        ...grid.querySelectorAll('.nc-prayer-location, .nc-next-prayer time, .nc-prayer-item, .prayer-challenge-player, .nc-momentum-card, .prayer-history-status'),
+        ...grid.querySelectorAll('.prayer-location, .prayer-location select, .nc-next-prayer time, .nc-prayer-item, .prayer-challenge-player, .nc-momentum-card, .prayer-history-status'),
       ];
       return elements.filter(element => {
         const box = element.getBoundingClientRect();
