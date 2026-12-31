@@ -8,6 +8,7 @@ import { validateIanaTimeZone } from '../services/timeZone';
 import { logWarn } from '../services/logger';
 
 const DEVICE_SETTING_FIELDS = [
+  'prayerLocationManual',
   'googleOAuthClientId',
   'supabaseAnonKey',
   'supabaseUrl',
@@ -74,7 +75,9 @@ export function splitSettings(value: unknown): { device: DeviceSettings; service
 
   for (const [key, entry] of Object.entries(value)) {
     if (RETIRED_SETTING_FIELDS.has(key)) continue;
-    if (DEVICE_SETTING_FIELD_SET.has(key)) {
+    if (key === 'prayerLocationManual') {
+      if (typeof entry === 'boolean') device.prayerLocationManual = entry;
+    } else if (DEVICE_SETTING_FIELD_SET.has(key)) {
       (device as Record<string, unknown>)[key] = entry;
     } else if (key === 'appTimezone') {
       const timeZone = validateIanaTimeZone(entry);

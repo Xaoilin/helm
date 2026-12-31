@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect } from 'react';
 import { LIVE_DOMAINS } from '../../../services/backend/liveDomains';
 import { useLiveRefresh } from '../useLiveRefresh';
 import {
@@ -15,6 +15,8 @@ export interface PrayerPersistenceInput {
   sourcesLoaded: boolean;
   /** The location has come from the profile service, so outcomes can load for it. */
   locationReady: boolean;
+  locationChecks?: number;
+  needsLocationCheck?: () => boolean;
   location: PrayerLocation;
   /** The prayer service refused an outcome for good. */
   onRejected: (rejection: PrayerOutcomeRejection) => void;
@@ -40,6 +42,8 @@ export function usePrayerPersistence({
   store,
   sourcesLoaded,
   locationReady,
+  locationChecks,
+  needsLocationCheck,
   location,
   onRejected,
   onConfirmed,
@@ -56,31 +60,25 @@ export function usePrayerPersistence({
   }, [markLoaded, sourcesLoaded]);
 
   // Reads need only the final location: start them alongside Tasks, whose readiness still gates writes.
-  const hydratedRef = useRef(false);
   useEffect(() => {
-    if (!locationReady || hydratedRef.current) return;
-    hydratedRef.current = true;
-    let cancelled = false;
-    void serviceSync.hydrate(getTracking(), { city, country }).then(hydrated => {
-      if (!cancelled && hydrated !== getTracking()) commitTracking(hydrated);
-    });
-    return () => {
-      cancelled = true;
-    };
-    // The first load uses the final location; later changes reload through the service sync.
+    if (!locationReady) return;
+    // The dashboard establishes today's schedule for reminders and completion checks too.
+    void serviceSync.hydrate(getTracking(), { city, country });
+    // Recheck even if the device still matches, as the page resumed.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [locationReady]);
+  }, [city, country, locationReady, locationChecks]);
 
   useEffect(() => {
     if (!loaded) return;
     const reloadWhenVisible = () => {
-      if (document.visibilityState === 'visible') void serviceSync.rehydrate();
+      // A dashboard read can record misses. Wait for the new city after travelling.
+      if (document.visibilityState === 'visible' && !needsLocationCheck?.()) void serviceSync.rehydrate();
     };
     document.addEventListener('visibilitychange', reloadWhenVisible);
     return () => document.removeEventListener('visibilitychange', reloadWhenVisible);
     // serviceSync.rehydrate is stable.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [loaded]);
+  }, [loaded, needsLocationCheck]);
 
   useEffect(() => {
     if (!loaded) return;

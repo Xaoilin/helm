@@ -83,6 +83,10 @@ changes. Task MCP is unpublished, which blocks external-agent acceptance for
 listing, creating or editing tasks and subtasks. The browser tests use synthetic
 planner fixtures.
 
+## Prayer location
+
+Automatic and manual selection use the existing profile city and country. Device location permission and the manual-mode flag stay in the browser. External inspection and editing of the saved location remain blocked by the missing semantic Prayer MCP interface.
+
 ## Combined prayer completion
 
 Asr completion from Dhuhr and Isha completion from Maghrib use the existing

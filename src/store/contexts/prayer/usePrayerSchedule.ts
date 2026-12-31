@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { samePrayerPlace } from '../../../services/prayerLocation';
 import { getPrayerTimes, type PrayerTimesData } from '../../../services/prayerTimes';
 import {
   assertCurrentPrayerSchedule,
@@ -58,6 +59,7 @@ export function usePrayerSchedule({ city, country, prayerEnabled }: PrayerLocati
       const data = await getPrayerTimes(city, country);
       if (sequence !== refreshSequenceRef.current) return;
       assertCurrentPrayerSchedule(data, new Date());
+      if (!samePrayerPlace(data, { city, country })) throw new Error('The timetable is for a different city.');
       setSchedule(data);
       setReminderSchedules(current => retainReminderSchedules(current, data));
       setStatus('ready');
@@ -78,6 +80,7 @@ export function usePrayerSchedule({ city, country, prayerEnabled }: PrayerLocati
   }, [refresh]);
 
   useEffect(() => {
+    refreshSequenceRef.current += 1;
     setSchedule(null);
     setReminderSchedules({});
     void refresh();
@@ -85,5 +88,9 @@ export function usePrayerSchedule({ city, country, prayerEnabled }: PrayerLocati
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [city, country, prayerEnabled]);
 
+  // The location can change a render before the refresh effect clears the old schedule.
+  if (schedule && !samePrayerPlace(schedule, { city, country })) {
+    return { schedule: null, reminderSchedules: {}, status: 'loading', error: null, retry, reloadForNewDay };
+  }
   return { schedule, reminderSchedules, status, error, retry, reloadForNewDay };
 }

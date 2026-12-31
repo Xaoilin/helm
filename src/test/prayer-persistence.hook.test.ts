@@ -22,13 +22,15 @@ const serviceFajr = {
   recordedAt: '2026-09-26T05:30:00Z', source: 'dashboard', taskId: null, rewarded: true, deadlineAt: null,
 };
 
-function usePersistenceHarness({ sourcesLoaded, locationReady = true }: { sourcesLoaded: boolean; locationReady?: boolean }) {
+function usePersistenceHarness({ sourcesLoaded, locationReady = true, city = 'Bedford' }: {
+  sourcesLoaded: boolean; locationReady?: boolean; city?: string;
+}) {
   const store = usePrayerTracking();
   const persisted = usePrayerPersistence({
     store,
     sourcesLoaded,
     locationReady,
-    location: { city: 'Bedford', country: 'United Kingdom' },
+    location: { city, country: city === 'Dubai' ? 'United Arab Emirates' : 'United Kingdom' },
     onRejected: vi.fn(),
   });
   return { store, ...persisted };
@@ -171,6 +173,25 @@ describe('usePrayerPersistence', () => {
 
     await waitFor(() => expect(result.current.store.tracking.records[`${TODAY}::Dhuhr`]).toBeDefined());
     expect(api.getPrayerDashboard).toHaveBeenCalledTimes(2);
+  });
+
+  it('finishes an in-flight dashboard read before recording a move and reuses the new city on resume', async () => {
+    const pending = Promise.withResolvers<void>();
+    api.getPrayerDashboard.mockImplementationOnce(async () => {
+      await pending.promise;
+      return { today: TODAY, tracking: { trackingStartedAt: '2026-09-01T00:00:00Z', activationPrayers: [] } };
+    });
+    const { rerender, result } = renderHook(usePersistenceHarness, {
+      initialProps: { sourcesLoaded: true, city: 'Bedford' },
+    });
+    rerender({ sourcesLoaded: true, city: 'Dubai' });
+    expect(api.getPrayerDashboard.mock.calls).toEqual([['Bedford', 'United Kingdom']]);
+    await act(async () => { pending.resolve(); });
+    await waitFor(() => expect(result.current.serviceSync.status).toBe('synced'));
+    expect(api.getPrayerDashboard).toHaveBeenLastCalledWith('Dubai', 'United Arab Emirates');
+    await act(async () => { document.dispatchEvent(new Event('visibilitychange')); });
+    expect(api.getPrayerDashboard).toHaveBeenCalledTimes(3);
+    expect(api.getPrayerDashboard).toHaveBeenLastCalledWith('Dubai', 'United Arab Emirates');
   });
 
   it('reload fetches outcomes the service recorded itself, such as a miss', async () => {

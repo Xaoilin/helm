@@ -1,7 +1,7 @@
 /**
  * Location and display time zone are global settings owned by the profile service. Once loaded,
  * the service's values replace the app's; the first time, the app's current values seed it.
- * Later edits in Settings are written back. Failures are logged and retried on the next edit.
+ * Location and time zone edits share one confirmed write path.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Settings } from '../../types/domain';
@@ -40,6 +40,7 @@ function sameLocation(left: Location, right: Location): boolean {
 export interface ProfileSettingsSync {
   /** The profile service has answered (or is not configured), so the location is final. */
   ready: boolean;
+  error: string | null;
   /** Saves a location now and resolves once the profile service has it (a no-op when not configured). */
   saveLocation: (location: Location) => Promise<void>;
 }
@@ -52,7 +53,8 @@ export function useProfileSettingsSync(
   const enabled = isProfileServiceEnabled();
   const [ready, setReady] = useState(false);
   const startedRef = useRef(false);
-  const lastSavedRef = useRef<Location | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const saving = useRef(false);
   const settingsRef = useRef(settings);
 
   useEffect(() => { settingsRef.current = settings; }, [settings]);
@@ -64,13 +66,13 @@ export function useProfileSettingsSync(
       try {
         const remote = await getGlobalSettings();
         if (remote.updatedAt) {
-          lastSavedRef.current = remote;
           applyLocation(remote);
         } else {
           const local = locationFromSettings(settingsRef.current);
-          lastSavedRef.current = await saveGlobalSettings(local);
+          applyLocation(await saveGlobalSettings(local));
         }
       } catch (error) {
+        setError('Could not load your saved city.');
         console.error('Global settings could not be loaded from the profile service', error);
       } finally {
         setReady(true);
@@ -78,21 +80,18 @@ export function useProfileSettingsSync(
     })();
   }, [applyLocation, enabled, loaded]);
 
-  useEffect(() => {
-    if (!enabled || !ready) return;
-    const local = locationFromSettings(settings);
-    if (lastSavedRef.current && sameLocation(local, lastSavedRef.current)) return;
-    lastSavedRef.current = local;
-    void saveGlobalSettings(local).catch(error => {
-      lastSavedRef.current = null;
-      console.error('Global settings could not be saved to the profile service', error);
-    });
-  }, [enabled, ready, settings]);
-
   const saveLocation = useCallback(async (location: Location) => {
     if (!enabled) return;
-    lastSavedRef.current = await saveGlobalSettings(location);
-  }, [enabled]);
+    if (!ready || error) throw new Error('Reload your profile before changing location or time zone.');
+    if (saving.current) throw new Error('Wait for the previous change to finish, then try again.');
+    saving.current = true;
+    try {
+      const confirmed = await saveGlobalSettings(location);
+      if (!sameLocation(location, confirmed)) throw new Error('Your profile did not confirm this location.');
+    } finally {
+      saving.current = false;
+    }
+  }, [enabled, error, ready]);
 
-  return { ready: ready || !enabled, saveLocation };
+  return { ready: ready || !enabled, error, saveLocation };
 }

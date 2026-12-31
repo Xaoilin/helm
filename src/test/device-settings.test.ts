@@ -19,6 +19,13 @@ describe('device-only settings in browser storage', () => {
     expect(JSON.parse(localStorage.getItem('helm:device:deviceSettings')!)).toMatchObject({ deepgramApiKey: 'plaintext' });
   });
 
+  it('stores only a boolean location mode, never a city, country or coordinates', () => {
+    saveDeviceSettings({ prayerLocationManual: true, prayerCity: 'Dubai', prayerCountry: 'United Arab Emirates', latitude: 25 });
+    expect(loadDeviceSettings()).toEqual({ prayerLocationManual: true });
+    saveDeviceSettings({ prayerLocationManual: 'yes' });
+    expect(loadDeviceSettings()).toEqual({});
+  });
+
   it('treats unreadable stored settings as none', () => {
     localStorage.setItem('helm:device:deviceSettings:v2', '{not json');
     expect(loadDeviceSettings()).toEqual({});

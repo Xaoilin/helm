@@ -1,3 +1,4 @@
+import { PrayerLocationPicker } from '../settings/PrayerLocationPicker';
 import { useViewPreference } from '../../store/ViewPreferencesContext';
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import {
@@ -536,9 +537,9 @@ export default function NightCompassDashboard({ prayerActionsReady = false }: Ni
             <span className="nc-eyebrow">Prayer · Tier one</span>
             <h2 id="nc-prayer-title">Prayer</h2>
           </div>
-          <span className="nc-prayer-location">
-            {settings.serviceSettingsReady && <>{settings.settings.prayerCity || 'Prayer location'} · {prayer.schedule?.timezone || prayer.localTimezone}</>}
-          </span>
+          {settings.serviceSettingsReady && settings.prayerLocation && !settings.prayerLocation.profileError && (
+            <PrayerLocationPicker {...settings.prayerLocation} compact timeZone={prayer.schedule?.timezone} />
+          )}
         </div>
 
         {prayer.schedule?.timezone
@@ -549,7 +550,8 @@ export default function NightCompassDashboard({ prayerActionsReady = false }: Ni
         )}
 
         {!prayerReady ? (
-          <DashboardSectionLoading label="Prayer" error={prayerSyncStatus === 'error' ? prayer.serviceSync.error : null} />
+          <DashboardSectionLoading label="Prayer"
+            error={settings.prayerLocation?.profileError ?? (prayerSyncStatus === 'error' ? prayer.serviceSync.error : null)} />
         ) : !prayerEnabled ? (
           <div className="nc-prayer-repair" role="status">
             <strong>Keep Prayer at the centre of Night Compass</strong>
