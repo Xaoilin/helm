@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:44:54Z",
+  "updatedAt": "2026-12-31T00:32:47Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "353 comments on Hacker News.",
+      "summary": "368 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 411,
-          "comments": 353,
-          "observedAt": "2026-12-30T23:44:54Z"
+          "points": 430,
+          "comments": 368,
+          "observedAt": "2026-12-31T00:32:47Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "134 comments on Hacker News.",
+      "summary": "145 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 643,
-          "comments": 134,
-          "observedAt": "2026-12-30T23:44:54Z"
+          "points": 680,
+          "comments": 145,
+          "observedAt": "2026-12-31T00:32:47Z"
         }
       ],
       "featured": false
@@ -137,7 +137,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "781 comments on Hacker News.",
+      "summary": "782 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -148,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1123,
-          "comments": 781,
-          "observedAt": "2026-12-30T23:44:54Z"
+          "points": 1125,
+          "comments": 782,
+          "observedAt": "2026-12-31T00:32:47Z"
         }
       ],
       "featured": false
