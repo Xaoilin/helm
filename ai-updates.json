@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T13:16:43Z",
+  "updatedAt": "2026-12-31T13:44:49Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "219 comments on Hacker News.",
+      "summary": "243 comments on Hacker News.",
       "publishedAt": "2026-12-31T08:50:46Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "points": 589,
-          "comments": 219,
-          "observedAt": "2026-12-31T13:16:43Z"
+          "points": 663,
+          "comments": 243,
+          "observedAt": "2026-12-31T13:44:49Z"
         }
       ],
       "featured": false
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 538,
+          "points": 540,
           "comments": 428,
-          "observedAt": "2026-12-31T13:16:43Z"
+          "observedAt": "2026-12-31T13:44:49Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "228 comments on Hacker News.",
+      "summary": "230 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1074,
-          "comments": 228,
-          "observedAt": "2026-12-31T13:16:43Z"
+          "points": 1079,
+          "comments": 230,
+          "observedAt": "2026-12-31T13:44:49Z"
         }
       ],
       "featured": false
@@ -94,7 +94,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "164 comments on Hacker News.",
+      "summary": "165 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -106,8 +106,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
           "points": 599,
-          "comments": 164,
-          "observedAt": "2026-12-31T13:16:43Z"
+          "comments": 165,
+          "observedAt": "2026-12-31T13:44:49Z"
         }
       ],
       "featured": false
