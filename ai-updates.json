@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:16:15Z",
+  "updatedAt": "2026-12-31T10:45:07Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "420 comments on Hacker News.",
+      "summary": "425 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 523,
-          "comments": 420,
-          "observedAt": "2026-12-31T10:16:15Z"
+          "points": 524,
+          "comments": 425,
+          "observedAt": "2026-12-31T10:45:07Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "220 comments on Hacker News.",
+      "summary": "222 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1025,
-          "comments": 220,
-          "observedAt": "2026-12-31T10:16:15Z"
+          "points": 1032,
+          "comments": 222,
+          "observedAt": "2026-12-31T10:45:07Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "161 comments on Hacker News.",
+      "summary": "162 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -85,8 +85,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
           "points": 599,
-          "comments": 161,
-          "observedAt": "2026-12-31T08:45:21Z"
+          "comments": 162,
+          "observedAt": "2026-12-31T10:45:07Z"
         }
       ],
       "featured": false
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 906,
+          "points": 907,
           "comments": 430,
-          "observedAt": "2026-12-31T09:17:32Z"
+          "observedAt": "2026-12-31T10:45:07Z"
         }
       ],
       "featured": false
