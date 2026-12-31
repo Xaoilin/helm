@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T15:45:17Z",
+  "updatedAt": "2026-12-31T16:17:03Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "358 comments on Hacker News.",
+      "summary": "375 comments on Hacker News.",
       "publishedAt": "2026-12-31T08:50:46Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "points": 941,
-          "comments": 358,
-          "observedAt": "2026-12-31T15:45:17Z"
+          "points": 996,
+          "comments": 375,
+          "observedAt": "2026-12-31T16:17:03Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "435 comments on Hacker News.",
+      "summary": "436 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -38,8 +38,8 @@
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
           "points": 547,
-          "comments": 435,
-          "observedAt": "2026-12-31T15:45:17Z"
+          "comments": 436,
+          "observedAt": "2026-12-31T16:17:03Z"
         }
       ],
       "featured": false
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1097,
+          "points": 1099,
           "comments": 233,
-          "observedAt": "2026-12-31T15:45:17Z"
+          "observedAt": "2026-12-31T16:17:03Z"
         }
       ],
       "featured": false
