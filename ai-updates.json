@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T20:45:20Z",
+  "updatedAt": "2026-12-31T21:15:04Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "483 comments on Hacker News.",
+      "summary": "494 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -15,10 +15,10 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
-          "points": 375,
-          "comments": 483,
-          "observedAt": "2026-12-31T20:45:20Z",
-          "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl..."
+          "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl...",
+          "points": 410,
+          "comments": 494,
+          "observedAt": "2026-12-31T21:15:04Z"
         },
         {
           "label": "Hacker News",
@@ -45,9 +45,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 554,
+          "points": 555,
           "comments": 438,
-          "observedAt": "2026-12-31T20:45:20Z"
+          "observedAt": "2026-12-31T21:15:04Z"
         }
       ],
       "featured": false
@@ -166,7 +166,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "796 comments on Hacker News.",
+      "summary": "799 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -178,8 +178,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1131,
-          "comments": 796,
-          "observedAt": "2026-12-31T20:45:20Z"
+          "comments": 799,
+          "observedAt": "2026-12-31T21:15:04Z"
         }
       ],
       "featured": false
