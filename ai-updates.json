@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:17:32Z",
+  "updatedAt": "2026-12-31T09:45:29Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 515,
+          "points": 518,
           "comments": 418,
-          "observedAt": "2026-12-31T09:17:32Z"
+          "observedAt": "2026-12-31T09:45:29Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "214 comments on Hacker News.",
+      "summary": "220 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1011,
-          "comments": 214,
-          "observedAt": "2026-12-31T09:17:32Z"
+          "points": 1018,
+          "comments": 220,
+          "observedAt": "2026-12-31T09:45:29Z"
         }
       ],
       "featured": false
@@ -137,7 +137,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "787 comments on Hacker News.",
+      "summary": "788 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -149,8 +149,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1126,
-          "comments": 787,
-          "observedAt": "2026-12-31T08:19:45Z"
+          "comments": 788,
+          "observedAt": "2026-12-31T09:45:29Z"
         }
       ],
       "featured": false
