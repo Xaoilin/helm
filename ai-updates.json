@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:18:48Z",
+  "updatedAt": "2026-12-31T03:44:49Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 467,
+          "points": 471,
           "comments": 393,
-          "observedAt": "2026-12-31T03:18:48Z"
+          "observedAt": "2026-12-31T03:44:49Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "171 comments on Hacker News.",
+      "summary": "176 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 792,
-          "comments": 171,
-          "observedAt": "2026-12-31T03:18:48Z"
+          "points": 813,
+          "comments": 176,
+          "observedAt": "2026-12-31T03:44:49Z"
         }
       ],
       "featured": false
@@ -137,7 +137,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "784 comments on Hacker News.",
+      "summary": "785 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -148,9 +148,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1125,
-          "comments": 784,
-          "observedAt": "2026-12-31T02:45:11Z"
+          "points": 1126,
+          "comments": 785,
+          "observedAt": "2026-12-31T03:44:49Z"
         }
       ],
       "featured": false
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 901,
+          "points": 902,
           "comments": 430,
-          "observedAt": "2026-12-31T03:18:48Z"
+          "observedAt": "2026-12-31T03:44:49Z"
         }
       ],
       "featured": false
