@@ -1,10 +1,52 @@
 {
-  "updatedAt": "2026-12-31T21:44:56Z",
+  "updatedAt": "2026-12-31T22:15:47Z",
   "stories": [
+    {
+      "id": "a9bb8718d103af4c3943",
+      "title": "Grok 5",
+      "summary": "264 comments on Hacker News.",
+      "publishedAt": "2026-12-31T20:43:39Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://spacexsi.com/news/grok-5"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51138528",
+          "points": 343,
+          "comments": 264,
+          "observedAt": "2026-12-31T22:15:47Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "37ed4be5160f9311afcd",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "68 comments on Hacker News.",
+      "publishedAt": "2026-12-31T18:35:42Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://river.ai/river-1-base"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51136885",
+          "points": 327,
+          "comments": 68,
+          "observedAt": "2026-12-31T22:15:47Z"
+        }
+      ],
+      "featured": false
+    },
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "502 comments on Hacker News.",
+      "summary": "507 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -16,9 +58,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl...",
-          "points": 450,
-          "comments": 502,
-          "observedAt": "2026-12-31T21:44:56Z"
+          "points": 474,
+          "comments": 507,
+          "observedAt": "2026-12-31T22:15:47Z"
         },
         {
           "label": "Hacker News",
@@ -33,7 +75,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "438 comments on Hacker News.",
+      "summary": "439 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -45,9 +87,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 556,
-          "comments": 438,
-          "observedAt": "2026-12-31T21:44:56Z"
+          "points": 557,
+          "comments": 439,
+          "observedAt": "2026-12-31T22:15:47Z"
         }
       ],
       "featured": false
@@ -553,32 +595,6 @@
           "observedAt": "2026-12-29T18:45:25Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "485b3725f878d0a2ea3e",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial…",
-      "publishedAt": "2026-12-22T19:00:00Z",
-      "category": "models",
-      "source": {
-        "label": "OpenAI",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "bb45041cbcc5558b91ce",
-      "title": "Claude Code v2.1.356",
-      "summary": "Bug fixes and reliability improvements",
-      "publishedAt": "2026-12-22T18:45:18Z",
-      "category": "coding",
-      "source": {
-        "label": "Claude Code",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
