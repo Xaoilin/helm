@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:45:16Z",
+  "updatedAt": "2026-12-31T02:20:25Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "385 comments on Hacker News.",
+      "summary": "390 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 452,
-          "comments": 385,
-          "observedAt": "2026-12-31T01:45:16Z"
+          "points": 455,
+          "comments": 390,
+          "observedAt": "2026-12-31T02:20:25Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "162 comments on Hacker News.",
+      "summary": "165 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 739,
-          "comments": 162,
-          "observedAt": "2026-12-31T01:45:16Z"
+          "points": 755,
+          "comments": 165,
+          "observedAt": "2026-12-31T02:20:25Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "159 comments on Hacker News.",
+      "summary": "160 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -85,8 +85,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
           "points": 595,
-          "comments": 159,
-          "observedAt": "2026-12-31T01:17:10Z"
+          "comments": 160,
+          "observedAt": "2026-12-31T02:20:25Z"
         }
       ],
       "featured": false
@@ -158,7 +158,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "394 comments on Hacker News.",
+      "summary": "395 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -170,8 +170,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
           "points": 1150,
-          "comments": 394,
-          "observedAt": "2026-12-30T23:44:54Z"
+          "comments": 395,
+          "observedAt": "2026-12-31T02:20:25Z"
         }
       ],
       "featured": false
@@ -200,7 +200,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "128 comments on Hacker News.",
+      "summary": "129 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -213,8 +213,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 345,
-          "comments": 128,
-          "observedAt": "2026-12-31T01:45:16Z"
+          "comments": 129,
+          "observedAt": "2026-12-31T02:20:25Z"
         }
       ],
       "featured": false
