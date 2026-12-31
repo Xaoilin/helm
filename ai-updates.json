@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T18:17:44Z",
+  "updatedAt": "2026-12-31T18:45:05Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "407 comments on Hacker News.",
+      "summary": "414 comments on Hacker News.",
       "publishedAt": "2026-12-31T08:50:46Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "points": 1194,
-          "comments": 407,
-          "observedAt": "2026-12-31T18:17:44Z"
+          "points": 1236,
+          "comments": 414,
+          "observedAt": "2026-12-31T18:45:05Z"
         }
       ],
       "featured": false
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 550,
+          "points": 551,
           "comments": 437,
-          "observedAt": "2026-12-31T17:45:27Z"
+          "observedAt": "2026-12-31T18:45:05Z"
         }
       ],
       "featured": false
