@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T21:15:04Z",
+  "updatedAt": "2026-12-31T21:44:56Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "494 comments on Hacker News.",
+      "summary": "502 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -16,9 +16,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl...",
-          "points": 410,
-          "comments": 494,
-          "observedAt": "2026-12-31T21:15:04Z"
+          "points": 450,
+          "comments": 502,
+          "observedAt": "2026-12-31T21:44:56Z"
         },
         {
           "label": "Hacker News",
@@ -45,9 +45,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 555,
+          "points": 556,
           "comments": 438,
-          "observedAt": "2026-12-31T21:15:04Z"
+          "observedAt": "2026-12-31T21:44:56Z"
         }
       ],
       "featured": false
@@ -219,9 +219,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 910,
+          "points": 911,
           "comments": 431,
-          "observedAt": "2026-12-31T20:15:42Z"
+          "observedAt": "2026-12-31T21:44:56Z"
         }
       ],
       "featured": false
