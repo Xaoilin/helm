@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:49:31Z",
+  "updatedAt": "2026-12-31T01:17:10Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "374 comments on Hacker News.",
+      "summary": "381 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 441,
-          "comments": 374,
-          "observedAt": "2026-12-31T00:49:31Z"
+          "points": 449,
+          "comments": 381,
+          "observedAt": "2026-12-31T01:17:10Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "154 comments on Hacker News.",
+      "summary": "159 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 698,
-          "comments": 154,
-          "observedAt": "2026-12-31T00:49:31Z"
+          "points": 722,
+          "comments": 159,
+          "observedAt": "2026-12-31T01:17:10Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "158 comments on Hacker News.",
+      "summary": "159 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -85,8 +85,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
           "points": 595,
-          "comments": 158,
-          "observedAt": "2026-12-30T23:44:54Z"
+          "comments": 159,
+          "observedAt": "2026-12-31T01:17:10Z"
         }
       ],
       "featured": false
@@ -200,7 +200,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "123 comments on Hacker News.",
+      "summary": "125 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -213,8 +213,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 345,
-          "comments": 123,
-          "observedAt": "2026-12-30T07:17:24Z"
+          "comments": 125,
+          "observedAt": "2026-12-31T01:17:10Z"
         }
       ],
       "featured": false
