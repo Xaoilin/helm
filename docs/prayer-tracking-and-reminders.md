@@ -51,6 +51,12 @@ The Spring Boot prayer service is the source of truth for outcomes, the tracking
 
 All UI entry points call the same prayer completion mutation. One completion writes the canonical outcome, synchronizes matching prayer-task state and the compatibility daily log, and awards one-time XP. Repeated completion and task-ID churn cannot award XP again. Historical correction changes the outcome without granting XP.
 
+## Prayer location
+
+The Prayer card and Settings share one location dropdown. Automatic is the default. When prayer tracking is enabled it asks the browser for a position on load and checks again on return after five minutes or a device time zone change. The browser matches a nearby city on the device, using the city-timezones index plus Bedford and Dubai Marina. The app never saves or sends coordinates. An unavailable, imprecise or distant fix falls back to a labelled device time zone estimate or the saved city. A zone can span many cities. Choose a city directly or use **Other city** to enter the city and country if the estimate is off.
+
+The manual mode flag is local to this browser. The profile service still owns the shared city and country and the separate app time zone. A changed city must return a usable timetable for its current date and be confirmed by the profile service before becoming active. A failed initial profile load blocks prayer reads so a placeholder city cannot record missed prayers. Dashboard reads use the confirmed location and run sequentially because the service records the active timetable for each date when it answers. With westbound travel across midnight, reminders can still follow the latest recorded date until that date is reached in the new zone.
+
 ## Schedule Ownership And Freshness
 
 `PrayerProvider` is the sole timetable owner. Dashboard, Focus, Tasks, Profile, Settings, and Debug consume its state instead of fetching separately.

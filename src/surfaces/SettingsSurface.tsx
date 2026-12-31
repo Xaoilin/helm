@@ -1,3 +1,4 @@
+import { PrayerLocationPicker } from '../components/settings/PrayerLocationPicker';
 import { useViewPreference } from '../store/ViewPreferencesContext';
 import { useState, useEffect } from 'react';
 import { useSettingsContext } from "../store/contexts/SettingsContext";
@@ -213,16 +214,13 @@ export default function SettingsSurface() {
               <span className="slider" />
             </label>
           </div>
-          <div style={{ display: 'flex', gap: 12 }}>
-            <div className="form-group" style={{ flex: 1, marginBottom: 0 }}>
-              <label htmlFor="settings-prayer-city">City</label>
-              <input id="settings-prayer-city" className="form-input" value={settings.prayerCity || 'Bedford'} onChange={e => settingsContext.updateSettings({ prayerCity: e.target.value })} />
+          {settingsContext.prayerLocation?.profileError ? (
+            <div className="prayer-settings-timezone-warning" role="alert">
+              {settingsContext.prayerLocation.profileError} Reload to retry.
             </div>
-            <div className="form-group" style={{ flex: 1, marginBottom: 0 }}>
-              <label htmlFor="settings-prayer-country">Country</label>
-              <input id="settings-prayer-country" className="form-input" value={settings.prayerCountry || 'United Kingdom'} onChange={e => settingsContext.updateSettings({ prayerCountry: e.target.value })} />
-            </div>
-          </div>
+          ) : settingsContext.prayerLocation && (
+            <PrayerLocationPicker {...settingsContext.prayerLocation} timeZone={prayer.schedule?.timezone} />
+          )}
           <div className="prayer-settings-reminder-row">
             <div>
               <div className="prayer-settings-title">Warn before the on-time deadline</div>

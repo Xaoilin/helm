@@ -1062,6 +1062,8 @@ export interface Settings {
   supabaseAnonKey?: string;
   goalTags?: string[];
   prayerEnabled?: boolean;
+  /** Only the choice to follow this device is local. The profile holds the city. */
+  prayerLocationManual?: boolean;
   prayerCity?: string;
   prayerCountry?: string;
   prayerReminderEnabled?: boolean;

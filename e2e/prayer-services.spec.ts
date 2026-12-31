@@ -214,6 +214,10 @@ test.describe('prayer and profile services', () => {
       settings: { prayerEnabled: true },
       services: { failureStatus: 503 },
     });
+    // This scenario has a confirmed profile but prayer tracking is unavailable.
+    await page.route('**/api/profile/v1/settings', route => route.fulfill({
+      json: { city: 'Bedford', country: 'United Kingdom', timeZone: null, updatedAt: NOON },
+    }));
     await openApp(page);
     // Let the client's backoff run out; it then stops calling the service for a while.
     await page.clock.fastForward(20_000);

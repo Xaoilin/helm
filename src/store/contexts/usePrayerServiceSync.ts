@@ -4,6 +4,7 @@
  * are reported through `state.error` and retried; the local state keeps working meanwhile.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { samePrayerPlace } from '../../services/prayerLocation';
 import type { PrayerTrackingRecord, PrayerTrackingState } from '../../types/domain';
 import {
   applyOutcomeOperation,
@@ -163,7 +164,6 @@ export function usePrayerServiceSync(
     local: PrayerTrackingState,
     location: PrayerLocation,
   ): Promise<PrayerTrackingState> => {
-    locationRef.current = location;
     setState({ status: 'loading', error: null });
     try {
       const dashboard = await getPrayerDashboard(location.city, location.country);
@@ -188,7 +188,21 @@ export function usePrayerServiceSync(
   /** Concurrent loads (e.g. React's development double effects) share one request. */
   const hydrate = useCallback((local: PrayerTrackingState, location: PrayerLocation): Promise<PrayerTrackingState> => {
     if (!enabled) return Promise.resolve(local);
-    hydratingRef.current ??= load(local, location).finally(() => { hydratingRef.current = null; });
+    locationRef.current = location;
+    // Dashboard reads record the timetable on the server. Serialize them so a slow former
+    // location cannot finish last and reset reminders after a move.
+    const loadLatest = async () => {
+      let next = local;
+      let target = location;
+      while (!unmountedRef.current) {
+        next = await load(next, target);
+        const latest = locationRef.current;
+        if (!latest || samePrayerPlace(latest, target)) break;
+        target = latest;
+      }
+      return next;
+    };
+    hydratingRef.current ??= loadLatest().finally(() => { hydratingRef.current = null; });
     return hydratingRef.current;
   }, [enabled, load]);
 

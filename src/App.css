@@ -5182,6 +5182,10 @@ textarea.form-input {
   pointer-events: none;
 }
 
+.nc-prayer-card:has(.prayer-location__custom) .nc-celestial {
+  display: none;
+}
+
 .nc-celestial-arc {
   position: absolute;
   top: 54px;
@@ -5227,7 +5231,10 @@ textarea.form-input {
 
 .nc-prayer-heading {
   justify-content: space-between;
-  gap: 16px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
 }
 
 .nc-prayer-heading h2,
@@ -5249,18 +5256,12 @@ textarea.form-input {
   text-transform: uppercase;
 }
 
-.nc-prayer-location {
-  color: var(--nc-text-muted);
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-}
-
 .nc-time-zone-boundary {
   position: relative;
   z-index: 1;
   width: fit-content;
   max-width: 100%;
-  margin: 10px auto 0;
+  margin: 0 auto 12px;
   padding: 6px 10px;
   border: 1px solid color-mix(in srgb, var(--nc-emerald-strong) 35%, transparent);
   border-radius: 999px;
@@ -6174,15 +6175,17 @@ textarea.form-input {
   .nc-dashboard-body, .ai-updates-body { padding: 16px; }
   .nc-prayer-card { min-height: 0; padding: 16px; }
   .nc-prayer-heading { align-items: flex-start; }
-  .nc-prayer-location { max-width: 45%; text-align: right; overflow-wrap: anywhere; }
   .nc-next-prayer { min-height: 154px; }
   .nc-next-prayer strong { font-size: 32px; }
   .nc-next-prayer time { font-size: 48px; }
-  .nc-celestial-arc { top: 68px; left: 6%; width: 88%; height: 30%; }
-  .nc-celestial i { display: none; }
+  .nc-celestial { display: none; }
   .nc-prayer-timeline { margin-top: 20px; padding: 12px 0 0; }
   .nc-prayer-rail { margin-bottom: 20px; }
-  .nc-prayer-sequence { gap: 4px; }
+  .nc-prayer-sequence {
+    gap: 4px;
+    font-size: 11px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.4ch), 1fr));
+  }
   .nc-prayer-item { min-height: 156px; padding: 12px 2px; border-radius: 9px; }
   .nc-prayer-name { font-size: 11px; }
   .nc-prayer-arabic { display: none; }

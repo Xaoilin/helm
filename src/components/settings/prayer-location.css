@@ -1,0 +1,88 @@
+.prayer-location {
+  display: grid;
+  justify-items: start;
+  min-width: 0;
+  max-width: 100%;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.prayer-location--compact {
+  justify-items: end;
+  text-align: right;
+}
+
+.prayer-location label {
+  display: grid;
+  gap: 4px;
+  font-weight: 500;
+  text-align: left;
+  min-width: 0;
+}
+
+.prayer-location .form-select {
+  width: fit-content;
+  max-width: 100%;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.prayer-location__status,
+.prayer-location__error {
+  display: grid;
+  font-size: 12px;
+  color: var(--nc-text-muted, #a6abc1);
+}
+
+.prayer-location__error {
+  color: var(--nc-missed, #f99494);
+}
+
+.prayer-location__custom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+  gap: 12px;
+  width: min(100%, 25rem);
+  margin-block: 6px;
+}
+
+.prayer-location__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.prayer-location__actions .btn {
+  padding: 9px 15px;
+  min-height: 36px;
+}
+
+.nc-prayer-heading .prayer-location--compact {
+  margin-left: auto;
+  position: relative;
+  font-variant-numeric: tabular-nums;
+}
+
+.nc-prayer-heading .form-select {
+  color: var(--nc-text);
+  background-color: var(--nc-surface-raised);
+  border-color: #47637a;
+  border-radius: 9px;
+}
+
+.nc-prayer-heading .form-select:focus {
+  border-color: var(--nc-focus);
+}
+
+@media (max-width: 480px) {
+  .nc-prayer-heading .nc-eyebrow {
+    display: none;
+  }
+
+  .nc-prayer-heading h2 {
+    padding-block: 8px;
+  }
+}

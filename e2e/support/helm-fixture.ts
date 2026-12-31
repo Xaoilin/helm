@@ -60,11 +60,8 @@ export interface HelmScenarioOptions {
   email?: string;
   initialSurface?: Surface;
   now?: string;
-  prayer?: {
-    failureStatus?: number;
-    timezone?: string;
-    timings?: Partial<Record<PrayerTimingName, string>>;
-  };
+  prayer?: PrayerRouteOptions;
+  position?: { latitude: number; longitude: number };
   /** The Spring Boot services (always installed, stateful per scenario). */
   services?: FakeServicesOptions;
   settings?: Record<string, unknown>;
@@ -137,6 +134,17 @@ export async function installScenario(page: Page, options: HelmScenarioOptions =
     await page.clock.install({ time: new Date(options.now) });
   }
 
+  // Keep anonymous fixtures deterministic and never request the test machine's real position.
+  if (options.position) {
+    await page.context().grantPermissions(['geolocation']);
+    await page.context().setGeolocation(options.position);
+  } else {
+    await page.addInitScript(() => {
+      navigator.geolocation.getCurrentPosition = (_, reject) => {
+        reject?.({ code: 1, message: 'Permission denied' } as GeolocationPositionError);
+      };
+    });
+  }
   const userId = options.userId || TEST_USER_ID;
   const settings = scenarioSettings(options);
   const authenticated = options.authenticated !== false;
@@ -315,6 +323,7 @@ function servicesFromScenario(options: HelmScenarioOptions, settings: Record<str
 }
 
 interface PrayerRouteOptions {
+  cities?: Record<string, Omit<PrayerRouteOptions, 'cities'>>;
   failureStatus?: number;
   timezone?: string;
   timings?: Partial<Record<PrayerTimingName, string>>;
@@ -323,21 +332,22 @@ interface PrayerRouteOptions {
 /** The prayer service's timetable endpoint, with the scenario's timings. */
 async function installPrayerRoute(page: Page, options?: PrayerRouteOptions): Promise<void> {
   await page.route(`${SERVICES_BASE_URL}/api/prayer/v1/schedule*`, async route => {
-    if (options?.failureStatus) {
+    const url = new URL(route.request().url());
+    const location = options?.cities?.[url.searchParams.get('city') ?? ''] ?? options;
+    if (location?.failureStatus) {
       await route.fulfill({
-        status: options.failureStatus,
+        status: location.failureStatus,
         contentType: 'application/json',
         body: JSON.stringify({ code: 'schedule_unavailable', message: 'Prayer schedule fixture unavailable.' }),
       });
       return;
     }
 
-    const url = new URL(route.request().url());
-    const timezone = options?.timezone || 'Europe/London';
+    const timezone = location?.timezone || 'Europe/London';
     const now = await page.evaluate(() => Date.now()).catch(() => Date.now());
     const date = url.searchParams.get('date')
       ?? new Intl.DateTimeFormat('en-CA', { timeZone: timezone }).format(new Date(now));
-    const timings = { ...DEFAULT_TIMINGS, ...(options?.timings || {}) };
+    const timings = { ...DEFAULT_TIMINGS, ...(location?.timings || {}) };
     await route.fulfill({
       status: 200,
       contentType: 'application/json',

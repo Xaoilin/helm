@@ -1,3 +1,5 @@
+import { usePrayerLocation } from './prayer/usePrayerLocation';
+import { samePrayerPlace, type PrayerPlace } from '../../services/prayerLocation';
 import {
   createContext,
   useCallback,
@@ -70,6 +72,7 @@ export interface SettingsContextValue {
   appTimeZoneLoadWarning: string | null;
   /** Location and prayer preferences have come from their services (or those are not configured). */
   serviceSettingsReady: boolean;
+  prayerLocation?: ReturnType<typeof usePrayerLocation>;
   updateSettings: (updates: Partial<Settings>) => void;
   saveAppTimeZonePreference: (timeZone?: string) => Promise<void>;
   updateIntegration: (id: string, updates: Partial<Integration>) => void;
@@ -126,7 +129,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
       return next;
     });
   }, []);
-  const { ready: locationReady, saveLocation } = useProfileSettingsSync(loaded, settings, applyServiceLocation);
+  const { ready: locationReady, error: profileError, saveLocation } = useProfileSettingsSync(loaded, settings, applyServiceLocation);
 
   const applyServicePrayerPreferences = useCallback((preferences: ServicePreferences) => {
     setSettings(prev => {
@@ -162,6 +165,17 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     });
   }, []);
 
+  const confirmPrayerLocation = useCallback(async (place: PrayerPlace, manual: boolean) => {
+    const previous = locationFromSettings(settingsRef.current);
+    if (!samePrayerPlace(previous, place)) {
+      await saveLocation({ city: place.city, country: place.country, timeZone: previous.timeZone });
+    }
+    updateSettings({ prayerCity: place.city, prayerCountry: place.country, prayerLocationManual: manual });
+  }, [saveLocation, updateSettings]);
+  const prayerLocation = usePrayerLocation({
+    settings, ready: serviceSettingsReady, profileError, confirm: confirmPrayerLocation,
+  });
+
   const saveAppTimeZonePreference = useCallback(async (timeZone?: string) => {
     const rawTimeZone = timeZone?.trim() ?? '';
     const validTimeZone = validateIanaTimeZone(rawTimeZone);
@@ -174,10 +188,9 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     else delete next.appTimezone;
     // The profile service owns the display time zone: confirm it there before showing it.
     await saveLocation(locationFromSettings(next));
-    settingsRef.current = next;
-    setSettings(next);
+    updateSettings({ appTimezone: validTimeZone || undefined });
     setAppTimeZoneLoadWarning(null);
-  }, [saveLocation]);
+  }, [saveLocation, updateSettings]);
 
   const integrationsRef = useRef(integrations);
   useEffect(() => { integrationsRef.current = integrations; }, [integrations]);
@@ -204,6 +217,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
       appTimeZone,
       appTimeZoneLoadWarning,
       serviceSettingsReady,
+      prayerLocation,
       updateSettings,
       saveAppTimeZonePreference,
       updateIntegration,

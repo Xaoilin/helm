@@ -143,7 +143,7 @@ export function PrayerProvider({ children }: { children: ReactNode }) {
   const { settings } = settingsOwner;
   // Prayer preferences and location come from their services: wait for them, so the app never
   // briefly runs prayer features, or fetches a timetable, from defaults.
-  const serviceSettingsReady = settingsOwner.serviceSettingsReady;
+  const serviceSettingsReady = settingsOwner.prayerLocation?.ready ?? settingsOwner.serviceSettingsReady;
   const prayerEnabled = serviceSettingsReady && settings.prayerEnabled !== false;
   const reminderEnabled = settings.prayerReminderEnabled !== false;
   const city = settings.prayerCity || 'Bedford';
@@ -249,6 +249,8 @@ export function PrayerProvider({ children }: { children: ReactNode }) {
     store,
     sourcesLoaded: taskOwner.loaded && settingsOwner.loaded,
     locationReady: serviceSettingsReady,
+    locationChecks: settingsOwner.prayerLocation?.checks,
+    needsLocationCheck: settingsOwner.prayerLocation?.needsCheck,
     location: { city, country },
     onRejected: rejectOutcome,
     onConfirmed: onOutcomeConfirmed,
