@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-31T11:15:26Z",
+  "updatedAt": "2026-12-31T11:44:53Z",
   "stories": [
+    {
+      "id": "d6da1f75ced862066da8",
+      "title": "Claude Sift Beacon Evidence",
+      "summary": "146 comments on Hacker News.",
+      "publishedAt": "2026-12-31T08:50:46Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51130170",
+          "points": 370,
+          "comments": 146,
+          "observedAt": "2026-12-31T11:44:53Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "e3fe89e219e97bef9966",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": "427 comments on Hacker News.",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
+          "points": 530,
+          "comments": 427,
+          "observedAt": "2026-12-31T11:44:53Z"
+        }
+      ],
+      "featured": false
+    },
     {
       "id": "0c7300ed7ce46c3dfeae",
       "title": "Claude Platform: Claude Sonnet 5.6",
@@ -28,31 +71,9 @@
       "featured": false
     },
     {
-      "id": "e3fe89e219e97bef9966",
-      "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "426 comments on Hacker News.",
-      "publishedAt": "2026-12-30T18:09:34Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51121955",
-          "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 525,
-          "comments": 426,
-          "observedAt": "2026-12-31T11:15:26Z"
-        }
-      ],
-      "featured": false
-    },
-    {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "224 comments on Hacker News.",
+      "summary": "225 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1040,
-          "comments": 224,
-          "observedAt": "2026-12-31T11:15:26Z"
+          "points": 1047,
+          "comments": 225,
+          "observedAt": "2026-12-31T11:44:53Z"
         }
       ],
       "featured": false
@@ -169,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1154,
+          "points": 1155,
           "comments": 395,
-          "observedAt": "2026-12-31T09:17:32Z"
+          "observedAt": "2026-12-31T11:44:53Z"
         }
       ],
       "featured": false
@@ -550,28 +571,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "3923293acab2373beca5",
-      "title": "Ask HN: Are you going to stop using Claude at work?",
-      "summary": "539 comments on Hacker News.",
-      "publishedAt": "2026-12-22T18:13:58Z",
-      "category": "models",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=51010756"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51010756",
-          "preview": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from…",
-          "points": 537,
-          "comments": 539,
-          "observedAt": "2026-12-25T22:15:44Z"
-        }
-      ],
       "featured": false
     }
   ]
