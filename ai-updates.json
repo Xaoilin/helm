@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T14:16:42Z",
+  "updatedAt": "2026-12-31T14:44:48Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "282 comments on Hacker News.",
+      "summary": "302 comments on Hacker News.",
       "publishedAt": "2026-12-31T08:50:46Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "points": 734,
-          "comments": 282,
-          "observedAt": "2026-12-31T14:16:42Z"
+          "points": 810,
+          "comments": 302,
+          "observedAt": "2026-12-31T14:44:48Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "431 comments on Hacker News.",
+      "summary": "434 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -37,9 +37,30 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 540,
-          "comments": 431,
-          "observedAt": "2026-12-31T14:16:42Z"
+          "points": 542,
+          "comments": 434,
+          "observedAt": "2026-12-31T14:44:48Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "8479509107b0a90a4934",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "summary": "233 comments on Hacker News.",
+      "publishedAt": "2026-12-30T16:38:29Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://www.jonathanlhuang.com/llms/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51120884",
+          "points": 1094,
+          "comments": 233,
+          "observedAt": "2026-12-31T14:44:48Z"
         }
       ],
       "featured": false
@@ -68,27 +89,6 @@
         "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6"
       },
       "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "8479509107b0a90a4934",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "232 comments on Hacker News.",
-      "publishedAt": "2026-12-30T16:38:29Z",
-      "category": "research",
-      "source": {
-        "label": "Hacker News",
-        "url": "https://www.jonathanlhuang.com/llms/"
-      },
-      "discussions": [
-        {
-          "label": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1092,
-          "comments": 232,
-          "observedAt": "2026-12-31T14:16:42Z"
-        }
-      ],
       "featured": false
     },
     {
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1155,
+          "points": 1156,
           "comments": 395,
-          "observedAt": "2026-12-31T11:44:53Z"
+          "observedAt": "2026-12-31T14:44:48Z"
         }
       ],
       "featured": false
