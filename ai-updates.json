@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:44:49Z",
+  "updatedAt": "2026-12-31T04:18:57Z",
   "stories": [
     {
       "id": "0c7300ed7ce46c3dfeae",
@@ -30,7 +30,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "393 comments on Hacker News.",
+      "summary": "392 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -42,9 +42,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 471,
-          "comments": 393,
-          "observedAt": "2026-12-31T03:44:49Z"
+          "points": 475,
+          "comments": 392,
+          "observedAt": "2026-12-31T04:18:57Z"
         }
       ],
       "featured": false
@@ -52,7 +52,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "176 comments on Hacker News.",
+      "summary": "180 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -63,9 +63,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 813,
-          "comments": 176,
-          "observedAt": "2026-12-31T03:44:49Z"
+          "points": 841,
+          "comments": 180,
+          "observedAt": "2026-12-31T04:18:57Z"
         }
       ],
       "featured": false
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 596,
+          "points": 597,
           "comments": 161,
-          "observedAt": "2026-12-31T03:18:48Z"
+          "observedAt": "2026-12-31T04:18:57Z"
         }
       ],
       "featured": false
@@ -127,9 +127,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51101985",
           "preview": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s...",
-          "points": 661,
+          "points": 662,
           "comments": 265,
-          "observedAt": "2026-12-30T20:16:23Z"
+          "observedAt": "2026-12-31T04:18:57Z"
         }
       ],
       "featured": false
@@ -190,9 +190,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 902,
+          "points": 903,
           "comments": 430,
-          "observedAt": "2026-12-31T03:44:49Z"
+          "observedAt": "2026-12-31T04:18:57Z"
         }
       ],
       "featured": false
