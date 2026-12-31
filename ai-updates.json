@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T12:20:43Z",
+  "updatedAt": "2026-12-31T12:44:51Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "169 comments on Hacker News.",
+      "summary": "191 comments on Hacker News.",
       "publishedAt": "2026-12-31T08:50:46Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "points": 446,
-          "comments": 169,
-          "observedAt": "2026-12-31T12:20:43Z"
+          "points": 507,
+          "comments": 191,
+          "observedAt": "2026-12-31T12:44:51Z"
         }
       ],
       "featured": false
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 534,
+          "points": 535,
           "comments": 427,
-          "observedAt": "2026-12-31T12:20:43Z"
+          "observedAt": "2026-12-31T12:44:51Z"
         }
       ],
       "featured": false
@@ -73,7 +73,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "227 comments on Hacker News.",
+      "summary": "228 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -84,9 +84,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1056,
-          "comments": 227,
-          "observedAt": "2026-12-31T12:20:43Z"
+          "points": 1067,
+          "comments": 228,
+          "observedAt": "2026-12-31T12:44:51Z"
         }
       ],
       "featured": false
@@ -200,7 +200,7 @@
     {
       "id": "b7d6340070ba9924c1ff",
       "title": "The Mind of a DeepSeek Engineer",
-      "summary": "430 comments on Hacker News.",
+      "summary": "431 comments on Hacker News.",
       "publishedAt": "2026-12-28T19:51:59Z",
       "category": "models",
       "source": {
@@ -212,8 +212,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
           "points": 907,
-          "comments": 430,
-          "observedAt": "2026-12-31T10:45:07Z"
+          "comments": 431,
+          "observedAt": "2026-12-31T12:44:51Z"
         }
       ],
       "featured": false
