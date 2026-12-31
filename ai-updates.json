@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T18:45:05Z",
+  "updatedAt": "2026-12-31T19:14:51Z",
   "stories": [
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "414 comments on Hacker News.",
+      "summary": "421 comments on Hacker News.",
       "publishedAt": "2026-12-31T08:50:46Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51130170",
-          "points": 1236,
-          "comments": 414,
-          "observedAt": "2026-12-31T18:45:05Z"
+          "points": 1271,
+          "comments": 421,
+          "observedAt": "2026-12-31T19:14:51Z"
         }
       ],
       "featured": false
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 551,
+          "points": 552,
           "comments": 437,
-          "observedAt": "2026-12-31T18:45:05Z"
+          "observedAt": "2026-12-31T19:14:51Z"
         }
       ],
       "featured": false
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1109,
+          "points": 1111,
           "comments": 234,
-          "observedAt": "2026-12-31T18:17:44Z"
+          "observedAt": "2026-12-31T19:14:51Z"
         }
       ],
       "featured": false
@@ -158,7 +158,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "791 comments on Hacker News.",
+      "summary": "792 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -170,8 +170,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1129,
-          "comments": 791,
-          "observedAt": "2026-12-31T18:17:44Z"
+          "comments": 792,
+          "observedAt": "2026-12-31T19:14:51Z"
         }
       ],
       "featured": false
@@ -179,7 +179,7 @@
     {
       "id": "0032b46613aaad4dca2c",
       "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "395 comments on Hacker News.",
+      "summary": "396 comments on Hacker News.",
       "publishedAt": "2026-12-28T20:36:56Z",
       "category": "models",
       "source": {
@@ -191,8 +191,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
           "points": 1156,
-          "comments": 395,
-          "observedAt": "2026-12-31T14:44:48Z"
+          "comments": 396,
+          "observedAt": "2026-12-31T19:14:51Z"
         }
       ],
       "featured": false
