@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T11:15:13Z",
+  "updatedAt": "2027-01-01T11:45:20Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "summary": "88 comments on Hacker News.",
+      "summary": "113 comments on Hacker News.",
       "publishedAt": "2027-01-01T07:21:10Z",
       "category": "coding",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51143884",
-          "points": 394,
-          "comments": 88,
-          "observedAt": "2027-01-01T11:15:13Z"
+          "points": 444,
+          "comments": 113,
+          "observedAt": "2027-01-01T11:45:20Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "227 comments on Hacker News.",
+      "summary": "241 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 383,
-          "comments": 227,
-          "observedAt": "2027-01-01T11:15:13Z"
+          "points": 392,
+          "comments": 241,
+          "observedAt": "2027-01-01T11:45:20Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "702 comments on Hacker News.",
+      "summary": "711 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1020,
-          "comments": 702,
-          "observedAt": "2027-01-01T11:15:13Z"
+          "points": 1032,
+          "comments": 711,
+          "observedAt": "2027-01-01T11:45:20Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 879,
+          "points": 887,
           "comments": 222,
-          "observedAt": "2027-01-01T11:15:13Z"
+          "observedAt": "2027-01-01T11:45:20Z"
         }
       ],
       "featured": false
@@ -90,7 +90,7 @@
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "609 comments on Hacker News.",
+      "summary": "611 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 908,
-          "comments": 609,
-          "observedAt": "2027-01-01T11:15:13Z"
+          "points": 913,
+          "comments": 611,
+          "observedAt": "2027-01-01T11:45:20Z"
         },
         {
           "label": "Hacker News",
@@ -131,9 +131,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 565,
+          "points": 566,
           "comments": 447,
-          "observedAt": "2027-01-01T10:44:43Z"
+          "observedAt": "2027-01-01T11:45:20Z"
         }
       ],
       "featured": false
@@ -152,9 +152,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1136,
+          "points": 1137,
           "comments": 244,
-          "observedAt": "2027-01-01T09:17:50Z"
+          "observedAt": "2027-01-01T11:45:20Z"
         }
       ],
       "featured": false
@@ -284,9 +284,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1158,
+          "points": 1159,
           "comments": 396,
-          "observedAt": "2027-01-01T09:17:50Z"
+          "observedAt": "2027-01-01T11:45:20Z"
         }
       ],
       "featured": false
