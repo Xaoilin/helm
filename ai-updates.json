@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:14:57Z",
+  "updatedAt": "2027-01-01T23:45:12Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 532,
+          "points": 533,
           "comments": 345,
-          "observedAt": "2027-01-01T22:44:57Z"
+          "observedAt": "2027-01-01T23:45:12Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "836 comments on Hacker News.",
+      "summary": "837 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1201,
-          "comments": 836,
-          "observedAt": "2027-01-01T22:44:57Z"
+          "points": 1202,
+          "comments": 837,
+          "observedAt": "2027-01-01T23:45:12Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1071,
+          "points": 1072,
           "comments": 263,
-          "observedAt": "2027-01-01T23:14:57Z"
+          "observedAt": "2027-01-01T23:45:12Z"
         }
       ],
       "featured": false
@@ -90,7 +90,7 @@
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "618 comments on Hacker News.",
+      "summary": "619 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -103,8 +103,8 @@
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
           "points": 962,
-          "comments": 618,
-          "observedAt": "2027-01-01T22:44:57Z"
+          "comments": 619,
+          "observedAt": "2027-01-01T23:45:12Z"
         },
         {
           "label": "Hacker News",
