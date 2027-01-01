@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T03:19:32Z",
+  "updatedAt": "2027-01-01T03:44:40Z",
   "stories": [
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "549 comments on Hacker News.",
+      "summary": "560 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 758,
-          "comments": 549,
-          "observedAt": "2027-01-01T03:19:32Z"
+          "points": 778,
+          "comments": 560,
+          "observedAt": "2027-01-01T03:44:40Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "158 comments on Hacker News.",
+      "summary": "161 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
-          "points": 645,
-          "comments": 158,
-          "observedAt": "2027-01-01T03:19:32Z"
+          "points": 659,
+          "comments": 161,
+          "observedAt": "2027-01-01T03:44:40Z"
         }
       ],
       "featured": false
@@ -46,7 +46,7 @@
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "542 comments on Hacker News.",
+      "summary": "545 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl...",
-          "points": 710,
-          "comments": 542,
-          "observedAt": "2027-01-01T03:19:32Z"
+          "points": 720,
+          "comments": 545,
+          "observedAt": "2027-01-01T03:44:40Z"
         },
         {
           "label": "Hacker News",
@@ -87,9 +87,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 560,
+          "points": 561,
           "comments": 445,
-          "observedAt": "2027-01-01T02:45:13Z"
+          "observedAt": "2027-01-01T03:44:40Z"
         }
       ],
       "featured": false
@@ -97,7 +97,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "240 comments on Hacker News.",
+      "summary": "242 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -109,8 +109,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
           "points": 1128,
-          "comments": 240,
-          "observedAt": "2027-01-01T03:19:32Z"
+          "comments": 242,
+          "observedAt": "2027-01-01T03:44:40Z"
         }
       ],
       "featured": false
@@ -261,9 +261,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093131",
-          "points": 912,
+          "points": 913,
           "comments": 431,
-          "observedAt": "2026-12-31T22:45:09Z"
+          "observedAt": "2027-01-01T03:44:40Z"
         }
       ],
       "featured": false
