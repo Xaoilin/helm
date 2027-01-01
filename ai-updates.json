@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:44:52Z",
+  "updatedAt": "2027-01-01T21:14:47Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 530,
+          "points": 531,
           "comments": 345,
-          "observedAt": "2027-01-01T20:44:52Z"
+          "observedAt": "2027-01-01T21:14:47Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "833 comments on Hacker News.",
+      "summary": "834 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1193,
-          "comments": 833,
-          "observedAt": "2027-01-01T20:44:52Z"
+          "points": 1196,
+          "comments": 834,
+          "observedAt": "2027-01-01T21:14:47Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1048,
+          "points": 1053,
           "comments": 261,
-          "observedAt": "2027-01-01T20:44:52Z"
+          "observedAt": "2027-01-01T21:14:47Z"
         }
       ],
       "featured": false
@@ -90,7 +90,7 @@
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "617 comments on Hacker News.",
+      "summary": "618 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 952,
-          "comments": 617,
-          "observedAt": "2027-01-01T20:44:52Z"
+          "points": 955,
+          "comments": 618,
+          "observedAt": "2027-01-01T21:14:47Z"
         },
         {
           "label": "Hacker News",
@@ -131,9 +131,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 569,
+          "points": 570,
           "comments": 447,
-          "observedAt": "2027-01-01T17:45:08Z"
+          "observedAt": "2027-01-01T21:14:47Z"
         }
       ],
       "featured": false
@@ -141,7 +141,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "245 comments on Hacker News.",
+      "summary": "246 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -152,9 +152,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1144,
-          "comments": 245,
-          "observedAt": "2027-01-01T18:45:08Z"
+          "points": 1145,
+          "comments": 246,
+          "observedAt": "2027-01-01T21:14:47Z"
         }
       ],
       "featured": false
@@ -263,9 +263,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
-          "points": 1131,
+          "points": 1132,
           "comments": 801,
-          "observedAt": "2027-01-01T14:16:26Z"
+          "observedAt": "2027-01-01T21:14:47Z"
         }
       ],
       "featured": false
