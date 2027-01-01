@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T06:24:48Z",
+  "updatedAt": "2027-01-01T06:48:39Z",
   "stories": [
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "629 comments on Hacker News.",
+      "summary": "636 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 883,
-          "comments": 629,
-          "observedAt": "2027-01-01T06:24:48Z"
+          "points": 891,
+          "comments": 636,
+          "observedAt": "2027-01-01T06:48:39Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "183 comments on Hacker News.",
+      "summary": "184 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 753,
-          "comments": 183,
-          "observedAt": "2027-01-01T06:24:48Z"
+          "points": 771,
+          "comments": 184,
+          "observedAt": "2027-01-01T06:48:39Z"
         }
       ],
       "featured": false
@@ -59,9 +59,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 801,
+          "points": 812,
           "comments": 601,
-          "observedAt": "2027-01-01T06:24:48Z"
+          "observedAt": "2027-01-01T06:48:39Z"
         },
         {
           "label": "Hacker News",
@@ -156,9 +156,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 601,
+          "points": 602,
           "comments": 166,
-          "observedAt": "2027-01-01T02:45:13Z"
+          "observedAt": "2027-01-01T06:48:39Z"
         }
       ],
       "featured": false
