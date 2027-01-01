@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T00:55:50Z",
+  "updatedAt": "2027-01-01T01:16:44Z",
   "stories": [
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "447 comments on Hacker News.",
+      "summary": "467 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 639,
-          "comments": 447,
-          "observedAt": "2027-01-01T00:55:50Z"
+          "points": 666,
+          "comments": 467,
+          "observedAt": "2027-01-01T01:16:44Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "125 comments on Hacker News.",
+      "summary": "129 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
-          "points": 529,
-          "comments": 125,
-          "observedAt": "2027-01-01T00:55:50Z"
+          "points": 550,
+          "comments": 129,
+          "observedAt": "2027-01-01T01:16:44Z"
         }
       ],
       "featured": false
@@ -58,9 +58,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl...",
-          "points": 619,
+          "points": 632,
           "comments": 532,
-          "observedAt": "2027-01-01T00:55:50Z"
+          "observedAt": "2027-01-01T01:16:44Z"
         },
         {
           "label": "Hacker News",
@@ -75,7 +75,7 @@
     {
       "id": "e3fe89e219e97bef9966",
       "title": "SpaceX used Anthropic AI to train Grok",
-      "summary": "442 comments on Hacker News.",
+      "summary": "443 comments on Hacker News.",
       "publishedAt": "2026-12-30T18:09:34Z",
       "category": "models",
       "source": {
@@ -88,8 +88,8 @@
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
           "points": 559,
-          "comments": 442,
-          "observedAt": "2026-12-31T23:14:46Z"
+          "comments": 443,
+          "observedAt": "2027-01-01T01:16:44Z"
         }
       ],
       "featured": false
@@ -108,9 +108,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1125,
+          "points": 1126,
           "comments": 238,
-          "observedAt": "2027-01-01T00:55:50Z"
+          "observedAt": "2027-01-01T01:16:44Z"
         }
       ],
       "featured": false
