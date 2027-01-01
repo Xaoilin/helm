@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:14:48Z",
+  "updatedAt": "2027-01-01T19:44:46Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "332 comments on Hacker News.",
+      "summary": "339 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 520,
-          "comments": 332,
-          "observedAt": "2027-01-01T19:14:48Z"
+          "points": 523,
+          "comments": 339,
+          "observedAt": "2027-01-01T19:44:46Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "828 comments on Hacker News.",
+      "summary": "830 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1182,
-          "comments": 828,
-          "observedAt": "2027-01-01T19:14:48Z"
+          "points": 1185,
+          "comments": 830,
+          "observedAt": "2027-01-01T19:44:46Z"
         }
       ],
       "featured": false
@@ -68,7 +68,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "259 comments on Hacker News.",
+      "summary": "261 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1031,
-          "comments": 259,
-          "observedAt": "2027-01-01T19:14:48Z"
+          "points": 1039,
+          "comments": 261,
+          "observedAt": "2027-01-01T19:44:46Z"
         }
       ],
       "featured": false
@@ -284,9 +284,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51093851",
-          "points": 1159,
+          "points": 1160,
           "comments": 396,
-          "observedAt": "2027-01-01T11:45:20Z"
+          "observedAt": "2027-01-01T19:44:46Z"
         }
       ],
       "featured": false
