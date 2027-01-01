@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:44:57Z",
+  "updatedAt": "2027-01-01T23:14:57Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1070,
+          "points": 1071,
           "comments": 263,
-          "observedAt": "2027-01-01T22:44:57Z"
+          "observedAt": "2027-01-01T23:14:57Z"
         }
       ],
       "featured": false
@@ -141,7 +141,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "246 comments on Hacker News.",
+      "summary": "247 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -153,8 +153,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
           "points": 1146,
-          "comments": 246,
-          "observedAt": "2027-01-01T21:44:42Z"
+          "comments": 247,
+          "observedAt": "2027-01-01T23:14:57Z"
         }
       ],
       "featured": false
