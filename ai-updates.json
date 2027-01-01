@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T05:17:39Z",
+  "updatedAt": "2027-01-01T05:44:52Z",
   "stories": [
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "602 comments on Hacker News.",
+      "summary": "609 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 833,
-          "comments": 602,
-          "observedAt": "2027-01-01T05:17:39Z"
+          "points": 853,
+          "comments": 609,
+          "observedAt": "2027-01-01T05:44:52Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "176 comments on Hacker News.",
+      "summary": "178 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 706,
-          "comments": 176,
-          "observedAt": "2027-01-01T05:17:39Z"
+          "points": 730,
+          "comments": 178,
+          "observedAt": "2027-01-01T05:44:52Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "596 comments on Hacker News.",
+      "summary": "598 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -59,9 +59,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 770,
-          "comments": 596,
-          "observedAt": "2027-01-01T05:17:39Z"
+          "points": 787,
+          "comments": 598,
+          "observedAt": "2027-01-01T05:44:52Z"
         },
         {
           "label": "Hacker News",
@@ -88,9 +88,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 561,
+          "points": 562,
           "comments": 446,
-          "observedAt": "2027-01-01T05:17:39Z"
+          "observedAt": "2027-01-01T05:44:52Z"
         }
       ],
       "featured": false
@@ -272,7 +272,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "129 comments on Hacker News.",
+      "summary": "130 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -285,8 +285,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 346,
-          "comments": 129,
-          "observedAt": "2027-01-01T00:37:19Z"
+          "comments": 130,
+          "observedAt": "2027-01-01T05:44:52Z"
         }
       ],
       "featured": false
