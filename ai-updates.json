@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T13:44:36Z",
+  "updatedAt": "2027-01-01T14:16:26Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "summary": "145 comments on Hacker News.",
+      "summary": "151 comments on Hacker News.",
       "publishedAt": "2027-01-01T07:21:10Z",
       "category": "coding",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51143884",
-          "points": 638,
-          "comments": 145,
-          "observedAt": "2027-01-01T13:44:36Z"
+          "points": 677,
+          "comments": 151,
+          "observedAt": "2027-01-01T14:16:26Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "264 comments on Hacker News.",
+      "summary": "268 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 429,
-          "comments": 264,
-          "observedAt": "2027-01-01T13:44:36Z"
+          "points": 439,
+          "comments": 268,
+          "observedAt": "2027-01-01T14:16:26Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "750 comments on Hacker News.",
+      "summary": "754 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1078,
-          "comments": 750,
-          "observedAt": "2027-01-01T13:44:36Z"
+          "points": 1091,
+          "comments": 754,
+          "observedAt": "2027-01-01T14:16:26Z"
         }
       ],
       "featured": false
@@ -68,7 +68,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "234 comments on Hacker News.",
+      "summary": "239 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 928,
-          "comments": 234,
-          "observedAt": "2027-01-01T13:44:36Z"
+          "points": 931,
+          "comments": 239,
+          "observedAt": "2027-01-01T14:16:26Z"
         }
       ],
       "featured": false
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 921,
+          "points": 922,
           "comments": 613,
-          "observedAt": "2027-01-01T13:44:36Z"
+          "observedAt": "2027-01-01T14:16:26Z"
         },
         {
           "label": "Hacker News",
@@ -252,7 +252,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "800 comments on Hacker News.",
+      "summary": "801 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -264,8 +264,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1131,
-          "comments": 800,
-          "observedAt": "2027-01-01T13:44:36Z"
+          "comments": 801,
+          "observedAt": "2027-01-01T14:16:26Z"
         }
       ],
       "featured": false
