@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:14:44Z",
+  "updatedAt": "2027-01-01T17:45:08Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "313 comments on Hacker News.",
+      "summary": "317 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 504,
-          "comments": 313,
-          "observedAt": "2027-01-01T17:14:44Z"
+          "points": 507,
+          "comments": 317,
+          "observedAt": "2027-01-01T17:45:08Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "813 comments on Hacker News.",
+      "summary": "821 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1170,
-          "comments": 813,
-          "observedAt": "2027-01-01T17:14:44Z"
+          "points": 1174,
+          "comments": 821,
+          "observedAt": "2027-01-01T17:45:08Z"
         }
       ],
       "featured": false
@@ -68,7 +68,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "252 comments on Hacker News.",
+      "summary": "255 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 996,
-          "comments": 252,
-          "observedAt": "2027-01-01T17:14:44Z"
+          "points": 1010,
+          "comments": 255,
+          "observedAt": "2027-01-01T17:45:08Z"
         }
       ],
       "featured": false
@@ -90,7 +90,7 @@
     {
       "id": "d6da1f75ced862066da8",
       "title": "Claude Sift Beacon Evidence",
-      "summary": "614 comments on Hacker News.",
+      "summary": "615 comments on Hacker News.",
       "publishedAt": "2026-12-31T16:22:24Z",
       "category": "models",
       "source": {
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 937,
-          "comments": 614,
-          "observedAt": "2027-01-01T17:14:44Z"
+          "points": 942,
+          "comments": 615,
+          "observedAt": "2027-01-01T17:45:08Z"
         },
         {
           "label": "Hacker News",
@@ -131,9 +131,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 568,
+          "points": 569,
           "comments": 447,
-          "observedAt": "2027-01-01T15:45:10Z"
+          "observedAt": "2027-01-01T17:45:08Z"
         }
       ],
       "featured": false
