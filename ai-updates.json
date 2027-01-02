@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:44:52Z",
+  "updatedAt": "2027-01-02T13:14:48Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "848 comments on Hacker News.",
+      "summary": "849 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -59,8 +59,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
           "points": 1213,
-          "comments": 848,
-          "observedAt": "2027-01-02T08:44:57Z"
+          "comments": 849,
+          "observedAt": "2027-01-02T13:14:48Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1127,
+          "points": 1128,
           "comments": 270,
-          "observedAt": "2027-01-02T12:44:52Z"
+          "observedAt": "2027-01-02T13:14:48Z"
         }
       ],
       "featured": false
@@ -152,9 +152,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1152,
+          "points": 1153,
           "comments": 248,
-          "observedAt": "2027-01-02T11:44:49Z"
+          "observedAt": "2027-01-02T13:14:48Z"
         }
       ],
       "featured": false
