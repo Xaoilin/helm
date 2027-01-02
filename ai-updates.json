@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:16:43Z",
+  "updatedAt": "2027-01-02T03:44:57Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1207,
+          "points": 1209,
           "comments": 843,
-          "observedAt": "2027-01-02T02:45:22Z"
+          "observedAt": "2027-01-02T03:44:57Z"
         }
       ],
       "featured": false
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 964,
+          "points": 965,
           "comments": 621,
-          "observedAt": "2027-01-02T03:16:43Z"
+          "observedAt": "2027-01-02T03:44:57Z"
         },
         {
           "label": "Hacker News",
@@ -188,7 +188,7 @@
     {
       "id": "123a25d231950b9640d9",
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "168 comments on Hacker News.",
+      "summary": "169 comments on Hacker News.",
       "publishedAt": "2026-12-29T15:45:09Z",
       "category": "models",
       "source": {
@@ -200,8 +200,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
           "points": 603,
-          "comments": 168,
-          "observedAt": "2027-01-01T15:45:10Z"
+          "comments": 169,
+          "observedAt": "2027-01-02T03:44:57Z"
         }
       ],
       "featured": false
@@ -252,7 +252,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "802 comments on Hacker News.",
+      "summary": "803 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -264,8 +264,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1132,
-          "comments": 802,
-          "observedAt": "2027-01-02T02:19:07Z"
+          "comments": 803,
+          "observedAt": "2027-01-02T03:44:57Z"
         }
       ],
       "featured": false
