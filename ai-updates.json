@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:14:50Z",
+  "updatedAt": "2027-01-02T07:45:04Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "351 comments on Hacker News.",
+      "summary": "352 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -38,8 +38,8 @@
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
           "points": 542,
-          "comments": 351,
-          "observedAt": "2027-01-02T07:14:50Z"
+          "comments": 352,
+          "observedAt": "2027-01-02T07:45:04Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1105,
+          "points": 1107,
           "comments": 267,
-          "observedAt": "2027-01-02T07:14:50Z"
+          "observedAt": "2027-01-02T07:45:04Z"
         }
       ],
       "featured": false
@@ -199,9 +199,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51105330",
-          "points": 603,
+          "points": 604,
           "comments": 169,
-          "observedAt": "2027-01-02T03:44:57Z"
+          "observedAt": "2027-01-02T07:45:04Z"
         }
       ],
       "featured": false
