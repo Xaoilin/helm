@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2027-01-02T14:14:44Z",
+  "updatedAt": "2027-01-02T14:45:07Z",
   "stories": [
+    {
+      "id": "aafb8bd68d2a675eb3ed",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "171 comments on Hacker News.",
+      "publishedAt": "2027-01-02T01:14:47Z",
+      "category": "research",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "points": 349,
+          "comments": 171,
+          "observedAt": "2027-01-02T14:45:07Z"
+        }
+      ],
+      "featured": false
+    },
     {
       "id": "845a16820c0914c79e58",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
@@ -68,7 +89,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "271 comments on Hacker News.",
+      "summary": "272 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -80,9 +101,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1133,
-          "comments": 271,
-          "observedAt": "2027-01-02T14:14:44Z"
+          "points": 1134,
+          "comments": 272,
+          "observedAt": "2027-01-02T14:45:07Z"
         }
       ],
       "featured": false
@@ -102,9 +123,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 970,
+          "points": 971,
           "comments": 623,
-          "observedAt": "2027-01-02T10:14:52Z"
+          "observedAt": "2027-01-02T14:45:07Z"
         },
         {
           "label": "Hacker News",
@@ -152,9 +173,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1154,
+          "points": 1155,
           "comments": 249,
-          "observedAt": "2027-01-02T14:14:44Z"
+          "observedAt": "2027-01-02T14:45:07Z"
         }
       ],
       "featured": false
@@ -574,19 +595,6 @@
       "source": {
         "label": "Codex",
         "url": "https://developers.openai.com/codex/changelog/#github-release-493867928"
-      },
-      "discussions": [],
-      "featured": false
-    },
-    {
-      "id": "c05100c725de54f9b182",
-      "title": "How we got Gemini back to the frontier",
-      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
-      "publishedAt": "2026-12-22T19:20:00Z",
-      "category": "models",
-      "source": {
-        "label": "Google Gemini",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
       },
       "discussions": [],
       "featured": false
