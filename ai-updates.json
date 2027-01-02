@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T16:44:44Z",
+  "updatedAt": "2027-01-02T17:15:13Z",
   "stories": [
     {
       "id": "aafb8bd68d2a675eb3ed",
       "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "194 comments on Hacker News.",
+      "summary": "201 comments on Hacker News.",
       "publishedAt": "2027-01-02T01:14:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51154827",
-          "points": 392,
-          "comments": 194,
-          "observedAt": "2027-01-02T16:44:44Z"
+          "points": 399,
+          "comments": 201,
+          "observedAt": "2027-01-02T17:15:13Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "ba50380dafc28aa36667",
       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "summary": "80 comments on Hacker News.",
+      "summary": "88 comments on Hacker News.",
       "publishedAt": "2027-01-01T21:44:14Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51152617",
-          "points": 418,
-          "comments": 80,
-          "observedAt": "2027-01-02T16:44:44Z"
+          "points": 448,
+          "comments": 88,
+          "observedAt": "2027-01-02T17:15:13Z"
         }
       ],
       "featured": false
@@ -100,9 +100,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1214,
+          "points": 1215,
           "comments": 853,
-          "observedAt": "2027-01-02T15:44:59Z"
+          "observedAt": "2027-01-02T17:15:13Z"
         }
       ],
       "featured": false
@@ -122,9 +122,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1142,
+          "points": 1145,
           "comments": 274,
-          "observedAt": "2027-01-02T16:44:44Z"
+          "observedAt": "2027-01-02T17:15:13Z"
         }
       ],
       "featured": false
@@ -144,9 +144,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 972,
+          "points": 974,
           "comments": 623,
-          "observedAt": "2027-01-02T16:44:44Z"
+          "observedAt": "2027-01-02T17:15:13Z"
         },
         {
           "label": "Hacker News",
@@ -173,9 +173,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 572,
+          "points": 573,
           "comments": 447,
-          "observedAt": "2027-01-02T15:14:55Z"
+          "observedAt": "2027-01-02T17:15:13Z"
         }
       ],
       "featured": false
