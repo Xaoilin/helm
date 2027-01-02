@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:18:57Z",
+  "updatedAt": "2027-01-02T12:44:52Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "355 comments on Hacker News.",
+      "summary": "356 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -38,8 +38,8 @@
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
           "points": 544,
-          "comments": 355,
-          "observedAt": "2027-01-02T10:14:52Z"
+          "comments": 356,
+          "observedAt": "2027-01-02T12:44:52Z"
         }
       ],
       "featured": false
@@ -68,7 +68,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "269 comments on Hacker News.",
+      "summary": "270 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1123,
-          "comments": 269,
-          "observedAt": "2027-01-02T12:18:57Z"
+          "points": 1127,
+          "comments": 270,
+          "observedAt": "2027-01-02T12:44:52Z"
         }
       ],
       "featured": false
