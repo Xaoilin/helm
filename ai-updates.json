@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T15:14:55Z",
+  "updatedAt": "2027-01-02T15:44:59Z",
   "stories": [
     {
       "id": "aafb8bd68d2a675eb3ed",
       "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "178 comments on Hacker News.",
+      "summary": "187 comments on Hacker News.",
       "publishedAt": "2027-01-02T01:14:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,30 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51154827",
-          "points": 361,
-          "comments": 178,
-          "observedAt": "2027-01-02T15:14:55Z"
+          "points": 375,
+          "comments": 187,
+          "observedAt": "2027-01-02T15:44:59Z"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "ba50380dafc28aa36667",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "summary": "69 comments on Hacker News.",
+      "publishedAt": "2027-01-01T21:44:14Z",
+      "category": "models",
+      "source": {
+        "label": "Hacker News",
+        "url": "https://spacexsi.com/legal/terms-of-service"
+      },
+      "discussions": [
+        {
+          "label": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51152617",
+          "points": 358,
+          "comments": 69,
+          "observedAt": "2027-01-02T15:44:59Z"
         }
       ],
       "featured": false
@@ -68,7 +89,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "852 comments on Hacker News.",
+      "summary": "853 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -80,8 +101,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
           "points": 1214,
-          "comments": 852,
-          "observedAt": "2027-01-02T15:14:55Z"
+          "comments": 853,
+          "observedAt": "2027-01-02T15:44:59Z"
         }
       ],
       "featured": false
@@ -101,9 +122,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1136,
+          "points": 1138,
           "comments": 273,
-          "observedAt": "2027-01-02T15:14:55Z"
+          "observedAt": "2027-01-02T15:44:59Z"
         }
       ],
       "featured": false
@@ -584,19 +605,6 @@
           "observedAt": "2026-12-27T11:16:20Z"
         }
       ],
-      "featured": false
-    },
-    {
-      "id": "2bc1010a1a584c0066bd",
-      "title": "Codex CLI Release: 0.180.0",
-      "summary": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378) Control…",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "category": "coding",
-      "source": {
-        "label": "Codex",
-        "url": "https://developers.openai.com/codex/changelog/#github-release-493867928"
-      },
-      "discussions": [],
       "featured": false
     }
   ]
