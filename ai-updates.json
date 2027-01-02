@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:45:16Z",
+  "updatedAt": "2027-01-02T05:15:22Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 537,
+          "points": 538,
           "comments": 350,
-          "observedAt": "2027-01-02T04:17:04Z"
+          "observedAt": "2027-01-02T05:15:22Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "843 comments on Hacker News.",
+      "summary": "845 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -59,8 +59,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
           "points": 1211,
-          "comments": 843,
-          "observedAt": "2027-01-02T04:17:04Z"
+          "comments": 845,
+          "observedAt": "2027-01-02T05:15:22Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1090,
+          "points": 1091,
           "comments": 265,
-          "observedAt": "2027-01-02T04:45:16Z"
+          "observedAt": "2027-01-02T05:15:22Z"
         }
       ],
       "featured": false
@@ -315,7 +315,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "134 comments on Hacker News.",
+      "summary": "135 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -328,8 +328,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 346,
-          "comments": 134,
-          "observedAt": "2027-01-02T04:45:16Z"
+          "comments": 135,
+          "observedAt": "2027-01-02T05:15:22Z"
         }
       ],
       "featured": false
