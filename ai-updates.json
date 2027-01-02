@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:44:46Z",
+  "updatedAt": "2027-01-02T14:14:44Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -68,7 +68,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "270 comments on Hacker News.",
+      "summary": "271 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1130,
-          "comments": 270,
-          "observedAt": "2027-01-02T13:44:46Z"
+          "points": 1133,
+          "comments": 271,
+          "observedAt": "2027-01-02T14:14:44Z"
         }
       ],
       "featured": false
@@ -152,9 +152,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1153,
+          "points": 1154,
           "comments": 249,
-          "observedAt": "2027-01-02T13:44:46Z"
+          "observedAt": "2027-01-02T14:14:44Z"
         }
       ],
       "featured": false
