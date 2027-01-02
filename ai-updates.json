@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T15:44:59Z",
+  "updatedAt": "2027-01-02T16:14:45Z",
   "stories": [
     {
       "id": "aafb8bd68d2a675eb3ed",
       "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "187 comments on Hacker News.",
+      "summary": "191 comments on Hacker News.",
       "publishedAt": "2027-01-02T01:14:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51154827",
-          "points": 375,
-          "comments": 187,
-          "observedAt": "2027-01-02T15:44:59Z"
+          "points": 383,
+          "comments": 191,
+          "observedAt": "2027-01-02T16:14:45Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "ba50380dafc28aa36667",
       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "summary": "69 comments on Hacker News.",
+      "summary": "75 comments on Hacker News.",
       "publishedAt": "2027-01-01T21:44:14Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51152617",
-          "points": 358,
-          "comments": 69,
-          "observedAt": "2027-01-02T15:44:59Z"
+          "points": 384,
+          "comments": 75,
+          "observedAt": "2027-01-02T16:14:45Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "356 comments on Hacker News.",
+      "summary": "357 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -80,8 +80,8 @@
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
           "points": 544,
-          "comments": 356,
-          "observedAt": "2027-01-02T12:44:52Z"
+          "comments": 357,
+          "observedAt": "2027-01-02T16:14:45Z"
         }
       ],
       "featured": false
@@ -122,9 +122,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1138,
+          "points": 1140,
           "comments": 273,
-          "observedAt": "2027-01-02T15:44:59Z"
+          "observedAt": "2027-01-02T16:14:45Z"
         }
       ],
       "featured": false
@@ -294,7 +294,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "803 comments on Hacker News.",
+      "summary": "804 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -306,8 +306,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1132,
-          "comments": 803,
-          "observedAt": "2027-01-02T03:44:57Z"
+          "comments": 804,
+          "observedAt": "2027-01-02T16:14:45Z"
         }
       ],
       "featured": false
