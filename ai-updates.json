@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:17:04Z",
+  "updatedAt": "2027-01-02T04:45:16Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -68,7 +68,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "264 comments on Hacker News.",
+      "summary": "265 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1089,
-          "comments": 264,
-          "observedAt": "2027-01-02T04:17:04Z"
+          "points": 1090,
+          "comments": 265,
+          "observedAt": "2027-01-02T04:45:16Z"
         }
       ],
       "featured": false
@@ -315,7 +315,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "133 comments on Hacker News.",
+      "summary": "134 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -328,8 +328,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 346,
-          "comments": 133,
-          "observedAt": "2027-01-01T21:44:42Z"
+          "comments": 134,
+          "observedAt": "2027-01-02T04:45:16Z"
         }
       ],
       "featured": false
