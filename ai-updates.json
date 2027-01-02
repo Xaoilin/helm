@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:17:34Z",
+  "updatedAt": "2027-01-02T08:44:57Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "354 comments on Hacker News.",
+      "summary": "355 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -38,8 +38,8 @@
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
           "points": 543,
-          "comments": 354,
-          "observedAt": "2027-01-02T08:17:34Z"
+          "comments": 355,
+          "observedAt": "2027-01-02T08:44:57Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "847 comments on Hacker News.",
+      "summary": "848 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1212,
-          "comments": 847,
-          "observedAt": "2027-01-02T06:21:33Z"
+          "points": 1213,
+          "comments": 848,
+          "observedAt": "2027-01-02T08:44:57Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1108,
+          "points": 1110,
           "comments": 267,
-          "observedAt": "2027-01-02T08:17:34Z"
+          "observedAt": "2027-01-02T08:44:57Z"
         }
       ],
       "featured": false
