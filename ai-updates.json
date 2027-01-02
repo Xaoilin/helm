@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:45:04Z",
+  "updatedAt": "2027-01-02T08:17:34Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "352 comments on Hacker News.",
+      "summary": "354 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 542,
-          "comments": 352,
-          "observedAt": "2027-01-02T07:45:04Z"
+          "points": 543,
+          "comments": 354,
+          "observedAt": "2027-01-02T08:17:34Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1107,
+          "points": 1108,
           "comments": 267,
-          "observedAt": "2027-01-02T07:45:04Z"
+          "observedAt": "2027-01-02T08:17:34Z"
         }
       ],
       "featured": false
@@ -102,9 +102,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51134890",
           "preview": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain: https://www.tomshardware.com/tech-industry/cyber-security/cl... Chat titles and locati",
-          "points": 968,
+          "points": 969,
           "comments": 622,
-          "observedAt": "2027-01-02T07:14:50Z"
+          "observedAt": "2027-01-02T08:17:34Z"
         },
         {
           "label": "Hacker News",
