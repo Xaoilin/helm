@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:44:43Z",
+  "updatedAt": "2027-01-02T02:19:07Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "347 comments on Hacker News.",
+      "summary": "348 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -38,8 +38,8 @@
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
           "points": 536,
-          "comments": 347,
-          "observedAt": "2027-01-02T01:44:43Z"
+          "comments": 348,
+          "observedAt": "2027-01-02T02:19:07Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "842 comments on Hacker News.",
+      "summary": "843 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -58,9 +58,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1203,
-          "comments": 842,
-          "observedAt": "2027-01-02T01:44:43Z"
+          "points": 1206,
+          "comments": 843,
+          "observedAt": "2027-01-02T02:19:07Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1083,
+          "points": 1084,
           "comments": 263,
-          "observedAt": "2027-01-02T01:44:43Z"
+          "observedAt": "2027-01-02T02:19:07Z"
         }
       ],
       "featured": false
@@ -152,9 +152,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1148,
+          "points": 1149,
           "comments": 248,
-          "observedAt": "2027-01-02T01:44:43Z"
+          "observedAt": "2027-01-02T02:19:07Z"
         }
       ],
       "featured": false
@@ -252,7 +252,7 @@
     {
       "id": "e348331de84c7c668327",
       "title": "Removing a fraud prevention test from Claude",
-      "summary": "801 comments on Hacker News.",
+      "summary": "802 comments on Hacker News.",
       "publishedAt": "2026-12-29T01:18:53Z",
       "category": "models",
       "source": {
@@ -264,8 +264,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51097445",
           "points": 1132,
-          "comments": 801,
-          "observedAt": "2027-01-01T21:14:47Z"
+          "comments": 802,
+          "observedAt": "2027-01-02T02:19:07Z"
         }
       ],
       "featured": false
