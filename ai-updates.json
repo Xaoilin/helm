@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:15:45Z",
+  "updatedAt": "2027-01-02T01:44:43Z",
   "stories": [
     {
       "id": "845a16820c0914c79e58",
@@ -25,7 +25,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "346 comments on Hacker News.",
+      "summary": "347 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -37,9 +37,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 535,
-          "comments": 346,
-          "observedAt": "2027-01-02T00:49:08Z"
+          "points": 536,
+          "comments": 347,
+          "observedAt": "2027-01-02T01:44:43Z"
         }
       ],
       "featured": false
@@ -47,7 +47,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "841 comments on Hacker News.",
+      "summary": "842 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -59,8 +59,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
           "points": 1203,
-          "comments": 841,
-          "observedAt": "2027-01-02T01:15:45Z"
+          "comments": 842,
+          "observedAt": "2027-01-02T01:44:43Z"
         }
       ],
       "featured": false
@@ -80,9 +80,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1079,
+          "points": 1083,
           "comments": 263,
-          "observedAt": "2027-01-02T01:15:45Z"
+          "observedAt": "2027-01-02T01:44:43Z"
         }
       ],
       "featured": false
@@ -141,7 +141,7 @@
     {
       "id": "8479509107b0a90a4934",
       "title": "How LLMs work, an intuitive and visual guide",
-      "summary": "247 comments on Hacker News.",
+      "summary": "248 comments on Hacker News.",
       "publishedAt": "2026-12-30T16:38:29Z",
       "category": "research",
       "source": {
@@ -153,8 +153,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
           "points": 1148,
-          "comments": 247,
-          "observedAt": "2027-01-02T00:49:08Z"
+          "comments": 248,
+          "observedAt": "2027-01-02T01:44:43Z"
         }
       ],
       "featured": false
