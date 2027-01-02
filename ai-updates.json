@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T14:45:07Z",
+  "updatedAt": "2027-01-02T15:14:55Z",
   "stories": [
     {
       "id": "aafb8bd68d2a675eb3ed",
       "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "171 comments on Hacker News.",
+      "summary": "178 comments on Hacker News.",
       "publishedAt": "2027-01-02T01:14:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51154827",
-          "points": 349,
-          "comments": 171,
-          "observedAt": "2027-01-02T14:45:07Z"
+          "points": 361,
+          "comments": 178,
+          "observedAt": "2027-01-02T15:14:55Z"
         }
       ],
       "featured": false
@@ -68,7 +68,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "851 comments on Hacker News.",
+      "summary": "852 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -80,8 +80,8 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
           "points": 1214,
-          "comments": 851,
-          "observedAt": "2027-01-02T13:44:46Z"
+          "comments": 852,
+          "observedAt": "2027-01-02T15:14:55Z"
         }
       ],
       "featured": false
@@ -89,7 +89,7 @@
     {
       "id": "37ed4be5160f9311afcd",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "272 comments on Hacker News.",
+      "summary": "273 comments on Hacker News.",
       "publishedAt": "2026-12-31T18:35:42Z",
       "category": "models",
       "source": {
@@ -101,9 +101,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1134,
-          "comments": 272,
-          "observedAt": "2027-01-02T14:45:07Z"
+          "points": 1136,
+          "comments": 273,
+          "observedAt": "2027-01-02T15:14:55Z"
         }
       ],
       "featured": false
@@ -152,9 +152,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 571,
+          "points": 572,
           "comments": 447,
-          "observedAt": "2027-01-02T04:17:04Z"
+          "observedAt": "2027-01-02T15:14:55Z"
         }
       ],
       "featured": false
@@ -336,7 +336,7 @@
     {
       "id": "5985dd2823f835e19976",
       "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "summary": "135 comments on Hacker News.",
+      "summary": "137 comments on Hacker News.",
       "publishedAt": "2026-12-28T02:37:09Z",
       "category": "models",
       "source": {
@@ -349,8 +349,8 @@
           "url": "https://news.ycombinator.com/item?id=51080871",
           "preview": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)",
           "points": 346,
-          "comments": 135,
-          "observedAt": "2027-01-02T05:15:22Z"
+          "comments": 137,
+          "observedAt": "2027-01-02T15:14:55Z"
         }
       ],
       "featured": false
