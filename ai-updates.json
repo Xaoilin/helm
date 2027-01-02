@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-02T17:15:13Z",
+  "updatedAt": "2027-01-02T17:44:54Z",
   "stories": [
     {
       "id": "aafb8bd68d2a675eb3ed",
       "title": "2026 in LLMs: The year of tools in a loop",
-      "summary": "201 comments on Hacker News.",
+      "summary": "209 comments on Hacker News.",
       "publishedAt": "2027-01-02T01:14:47Z",
       "category": "research",
       "source": {
@@ -15,9 +15,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51154827",
-          "points": 399,
-          "comments": 201,
-          "observedAt": "2027-01-02T17:15:13Z"
+          "points": 405,
+          "comments": 209,
+          "observedAt": "2027-01-02T17:44:54Z"
         }
       ],
       "featured": false
@@ -25,7 +25,7 @@
     {
       "id": "ba50380dafc28aa36667",
       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
-      "summary": "88 comments on Hacker News.",
+      "summary": "97 comments on Hacker News.",
       "publishedAt": "2027-01-01T21:44:14Z",
       "category": "models",
       "source": {
@@ -36,9 +36,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51152617",
-          "points": 448,
-          "comments": 88,
-          "observedAt": "2027-01-02T17:15:13Z"
+          "points": 466,
+          "comments": 97,
+          "observedAt": "2027-01-02T17:44:54Z"
         }
       ],
       "featured": false
@@ -67,7 +67,7 @@
     {
       "id": "47bc13f02e6a31c32f7d",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "357 comments on Hacker News.",
+      "summary": "358 comments on Hacker News.",
       "publishedAt": "2026-12-31T22:05:00Z",
       "category": "models",
       "source": {
@@ -79,9 +79,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51139409",
           "preview": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or…",
-          "points": 544,
-          "comments": 357,
-          "observedAt": "2027-01-02T16:14:45Z"
+          "points": 545,
+          "comments": 358,
+          "observedAt": "2027-01-02T17:44:54Z"
         }
       ],
       "featured": false
@@ -89,7 +89,7 @@
     {
       "id": "a9bb8718d103af4c3943",
       "title": "Grok 5",
-      "summary": "853 comments on Hacker News.",
+      "summary": "854 comments on Hacker News.",
       "publishedAt": "2026-12-31T20:43:39Z",
       "category": "models",
       "source": {
@@ -100,9 +100,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51138528",
-          "points": 1215,
-          "comments": 853,
-          "observedAt": "2027-01-02T17:15:13Z"
+          "points": 1217,
+          "comments": 854,
+          "observedAt": "2027-01-02T17:44:54Z"
         }
       ],
       "featured": false
@@ -122,9 +122,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51136885",
           "preview": "https://x.com/river_ai_inc/status/2138699338805301254",
-          "points": 1145,
+          "points": 1147,
           "comments": 274,
-          "observedAt": "2027-01-02T17:15:13Z"
+          "observedAt": "2027-01-02T17:44:54Z"
         }
       ],
       "featured": false
@@ -173,9 +173,9 @@
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51121955",
           "preview": "https://archive.ph/G6gAj, https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...",
-          "points": 573,
+          "points": 574,
           "comments": 447,
-          "observedAt": "2027-01-02T17:15:13Z"
+          "observedAt": "2027-01-02T17:44:54Z"
         }
       ],
       "featured": false
@@ -194,9 +194,9 @@
         {
           "label": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=51120884",
-          "points": 1155,
+          "points": 1156,
           "comments": 249,
-          "observedAt": "2027-01-02T14:45:07Z"
+          "observedAt": "2027-01-02T17:44:54Z"
         }
       ],
       "featured": false
